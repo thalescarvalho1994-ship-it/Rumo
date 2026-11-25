@@ -307,6 +307,15 @@ label.f{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;fo
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .cal .h{font-size:11px;color:var(--muted);text-align:center;font-weight:700}
 .cal .d{aspect-ratio:1;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:700;border:1px solid var(--line2)}
+.pcal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.pcal .h{font-size:10.5px;color:var(--muted);text-align:center;font-weight:700;padding-bottom:2px}
+.pcal .pd{min-height:72px;border-radius:7px;border:1px solid var(--line2);border-top-width:3px;padding:2px;display:flex;flex-direction:column;gap:2px;text-align:left;background:transparent;color:var(--ink);font:inherit;cursor:pointer;overflow:hidden;min-width:0}
+.pcal .pd .n{font-size:10px;font-weight:700;line-height:1.1;padding:0 1px}
+.pcal .pd .c{font-size:7.4px;font-weight:700;line-height:1;padding:2px;border-radius:3px;color:#06101c;white-space:nowrap;overflow:hidden;font-family:'JetBrains Mono',monospace}
+.pcal .pd .c.ok{opacity:.45;text-decoration:line-through}
+.pcal .pd .c.t{background:transparent;color:var(--muted);font-weight:600;font-family:inherit;white-space:normal}
+.pcal .pd.off{opacity:.38}
+.pcal .pd.sun .n{color:var(--muted)}
 .legend{display:flex;gap:12px;font-size:11px;color:var(--muted);margin-top:8px;flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .empty-state{padding:24px 16px;text-align:center;color:var(--muted);font-size:14px;line-height:1.5}
@@ -822,16 +831,71 @@ function faltaHTML(all){const f=faltaDados(all);
      <div class="fchips">${g.xs.map(s=>{const lt=['atrasado','vencida'].includes(statusOf(s));return `<button class="fchip ${lt?'late':''}" data-act="open" data-id="${esc(s.id)}">${esc(f.rot(s))}</button>`;}).join('')}</div></div>`).join('')}
    ${f.rec.length?`<div class="falta"><div class="fh"><span style="color:var(--warn);display:inline-flex">${WARN(15)}</span> <span>Para recuperar</span></div><div class="fchips">${f.rec.map(s=>`<button class="fchip rec" data-act="open" data-id="${esc(s.id)}">${esc(f.rot(s))}</button>`).join('')}</div></div>`:''}
    <div style="font-size:11.5px;color:var(--muted);margin-top:6px">Vermelho = atrasada · amarelo = para recuperar. Toque num item para abrir.</div></div>`;}
+
+/* ---------- calendário do plano: matérias de cada dia ---------- */
+const CIC_HUES=[0.97,0.07,0.13,0.23,0.38,0.50,0.58,0.67,0.75,0.83,0.91];
+const cicloDe=d=>(C.plano?.ciclos||[]).find(c=>d>=c.ini&&d<=c.fim);
+const cicCor=c=>`hsl(${Math.round(CIC_HUES[(c-1)%11]*360)} 75% 55%)`;
+function itensDia(d){
+  const live=sessoes().filter(s=>s.data===d&&s.tipo!=='rev30'),out=[],seen={};
+  const add=o=>{const k=o.t+'|'+(o.disc||o.bg||'');if(seen[k]){seen[k].done=seen[k].done&&o.done;return;}seen[k]=o;out.push(o);};
+  if(live.length){
+    live.forEach(s=>{
+      if(s.tipo==='bloco') add({t:s.unidade+'.'+s.n+(s.meia?'½':''),disc:s.disc,done:done(s),id:s.id,tit:titulo(s)});
+      else if(s.tipo==='ingles') add({t:String(s.aula?.cod||'ING').replace(/\s*◆.*/,'◆'),disc:'ING',done:done(s),id:s.id,tit:titulo(s)});
+      else if(s.tipo==='revisao') add({t:'↻ REV',disc:'REV',done:done(s),id:s.id,tit:titulo(s)});
+      else if(s.tipo==='simulado') add({t:'★ SIM',bg:'#FF4D5E',done:done(s),id:s.id,tit:titulo(s)});
+      else if(s.tipo==='correcao') add({t:'✎ COR',bg:'#FF8A3D',done:done(s),id:s.id,tit:titulo(s)});
+    });
+    return out;
+  }
+  const e=(C.plano?.calendario||{})[addDays(d,-offset())]; if(!e) return out;
+  const T=C.plano?.titulosUnidades||{};
+  (e.i||[]).forEach(x=>{const [u,h]=x.split('~'),cod=u.replace(/\.\d+$/,'');add({t:u+(h?'½':''),disc:u.split('-')[0],tit:(T[cod]||cod)+(h?` (${h}ª metade)`:'')});});
+  if(e.k==='rev') add({t:'↻ REV',disc:'REV',tit:(e.l||'Revisão')+((e.u||[]).length?': '+e.u.join(', '):'')});
+  if(e.k==='sim') add({t:'★ '+String(e.t||'SIM').replace('-',' '),bg:'#FF4D5E',tit:'Simulado do ciclo'+(e.n?' — '+e.n:'')});
+  if(e.k==='cor') add({t:'✎ COR',bg:'#FF8A3D',tit:'Correção do '+(e.t||'simulado')});
+  if(e.k==='buf') add({t:'REPOS.',bg:'#FFD23F',tit:e.n||'Reposição'});
+  if(e.k==='q'||e.k==='qs') add({t:'QUEST.',bg:'#A26BFF',tit:e.k==='qs'?'Correção e erros':'Questões por disciplina'});
+  if(e.k==='sc') add({t:'SIMUL.',bg:'#FF4D5E',tit:'Simulado completo e correção'});
+  if(e.k==='res') add({t:'RESERVA',bg:'#2EE87A',tit:'Reserva: refazer erros e revisar'});
+  if(e.k==='gap'||e.k==='off') add({t:'sem estudo',txt:1,tit:e.n||'Sem estudo'});
+  if(e.k==='free') add({t:'livre',txt:1,tit:e.n||'Dia livre'});
+  if(e.e) add({t:e.e,disc:'ING',tit:'Inglês 30 min — '+e.e});
+  else if(e.et) add({t:'ING ◆',disc:'ING',tit:e.et});
+  return out;
+}
+function calPlano(mes){
+  const [y,m]=mes.split('-').map(Number),first=(new Date(y,m-1,1).getDay()+6)%7,days=new Date(y,m,0).getDate(),all=sessoes();
+  let h=['S','T','Q','Q','S','S','D'].map(x=>`<div class="h">${x}</div>`).join('')+Array(first).fill('<div></div>').join('');
+  for(let i=1;i<=days;i++){
+    const d=`${mes}-${pad(i)}`,its=itensDia(d),wd=(first+i-1)%7,c=cicloDe(d),cu=all.filter(s=>s.data===d&&s.tipo!=='rev30'),
+      late=cu.some(s=>statusOf(s)==='atrasado'),okd=cu.length&&cu.every(done),
+      sem=its.length&&its.every(x=>x.txt),
+      brd=late?'var(--late)':okd?'var(--ok)':'var(--line2)';
+    h+=`<button class="pd ${sem?'off':''} ${wd===6?'sun':''}" data-act="dia" data-v="${d}" style="border-color:${brd};border-top-color:${c?cicCor(c.c):'var(--line2)'};${d===todayISO()?'outline:2px solid var(--neonG);outline-offset:1px;':''}">
+      <span class="n">${i}</span>${its.slice(0,5).map(x=>x.txt?`<span class="c t">${esc(x.t)}</span>`:`<span class="c ${x.done?'ok':''}" style="background:${x.bg||`var(--${x.disc})`}">${esc(x.t)}</span>`).join('')}</button>`;}
+  const cs=(C.plano?.ciclos||[]).filter(c=>c.ini.slice(0,7)<=mes&&c.fim.slice(0,7)>=mes);
+  return `<div class="daynav" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">${cs.map(c=>`<span style="font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;border:2px solid ${cicCor(c.c)}">Ciclo ${c.c}: ${ddmm(c.ini)} → ${ddmm(c.fim)}</span>`).join('')}</div>
+   <div class="pcal">${h}</div>
+   <div class="legend">${['MAN','NAR','AN','MET','LEG','COM','CG','ING'].map(d=>`<span><i style="background:var(--${d})"></i>${d}</span>`).join('')}<span><i style="background:var(--REV)"></i>↻ revisão</span><span><i style="background:#FF4D5E"></i>★ simulado</span><span><i style="background:#FFD23F"></i>reposição</span></div>
+   <div style="font-size:11px;color:var(--muted);margin-top:6px">Faixa de cima = ciclo · código = módulo.sessão (½ = meia sessão) · ING = aula de inglês · riscado = feito · borda vermelha = atrasado. Toque num dia para ver o detalhe.</div>`;
+}
+function sheetDia(d){
+  const its=itensDia(d),c=cicloDe(d),e=(C.plano?.calendario||{})[addDays(d,-offset())];
+  const dt_=new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+  openSheet(`<h3 id="sheetTitle" style="text-transform:capitalize">${esc(dt_)}</h3>
+   <div style="font-size:13px;color:var(--muted);margin-bottom:12px">${c?`Ciclo ${c.c} (${ddmm(c.ini)} → ${ddmm(c.fim)})`:'Fora dos ciclos'}${e?.n?' · '+esc(e.n):''}</div>
+   <div class="list">${its.length?its.map(x=>{const dot=x.txt?'var(--muted)':(x.bg||`var(--${x.disc})`);const inner=`<span class="dot" style="background:${dot}"></span><span class="c"><b class="mono" style="font-size:12px">${esc(x.t)}</b> ${esc(x.tit||'')}${x.done?' ✓':''}</span>`;
+     return x.id?`<button class="wline" data-act="open" data-id="${esc(x.id)}">${inner}</button>`:`<div class="wline">${inner}</div>`;}).join(''):'<div class="card empty-state">Nada planejado neste dia.</div>'}</div>
+   <div style="font-size:12px;color:var(--muted);margin-top:10px">Todo dia útil de estudo tem também 30 min de revisão espaçada.</div>`);
+}
 function viewProgresso(){
   const all=sessoes(),bl=all.filter(s=>s.tipo==='bloco'),hb=horas(bl);
   const rs=respostas().filter(r=>!r.simulado),acc=rs.length?Math.round(100*rs.filter(r=>r.certa).length/rs.length)+'%':'—',ret=retencao();
   const mes=ui.calMes||monthKey(todayISO()<inicioPlano()?inicioPlano():todayISO());
   const [y,m]=mes.split('-').map(Number),first=(new Date(y,m-1,1).getDay()+6)%7,days=new Date(y,m,0).getDate();
   const byDay={};sessoesEstudo().forEach(s=>byDay[s.dia]=(byDay[s.dia]||0)+s.ms);
-  let cal=['S','T','Q','Q','S','S','D'].map(x=>`<div class="h">${x}</div>`).join('')+Array(first).fill('<div></div>').join('');
-  for(let i=1;i<=days;i++){const d=`${mes}-${pad(i)}`,ms=byDay[d]||0,l=ms>=3*36e5?3:ms>=36e5?2:ms>0?1:0;
-    const pend=all.some(s=>s.data===d&&statusOf(s)==='atrasado'),cu=all.filter(s=>s.data===d),ok=cu.length&&cu.every(done);
-    cal+=`<div class="d" title="${fmtHM(ms)}" style="background:${['transparent','rgba(0,194,255,.25)','rgba(0,194,255,.55)','#00C2FF'][l]};color:${l===3?'#03101F':'var(--ink)'};${pend?'border:2px solid var(--late);':ok?'border:2px solid var(--ok);':''}${d===todayISO()?'outline:2px solid var(--neonG);outline-offset:1px':''}">${i}</div>`;}
   const er=respostas().filter(r=>!r.certa),errU={};er.forEach(r=>{const q=allQ().find(x=>x.id===r.q);if(q)errU[q.unidade]=(errU[q.unidade]||0)+1;});
   const sem=Math.max(1,semanaHoje()),ws=all.filter(s=>s.semana===sem),hw=horas(ws);
   const real=sessoesEstudo().reduce((a,s)=>a+s.ms,0)/36e5;
@@ -849,9 +913,8 @@ function viewProgresso(){
     return `<div class="dbar"><span class="mono" style="color:var(--${d}-t);font-weight:700">${d}</span><span class="prog"><i style="width:${p}%;background:var(--${d})"></i></span><span style="text-align:right">${hfmt(hh.feito)}/${hfmt(hh.total)}</span></div>`;}).join('')}</div>
   <div class="sec"><h2>Erros por unidade</h2><button class="act" data-act="goerros">Caderno de erros</button></div>
   <div class="card" style="padding:12px 14px;font-size:14px;line-height:1.7">${Object.keys(errU).length?Object.entries(errU).sort((a,b)=>b[1]-a[1]).map(([u,n])=>`<span class="mono">${u}</span>: ${n}`).join(' · '):'<span style="color:var(--muted)">Sem erros registrados.</span>'}</div>
-  <div class="sec"><h2>${new Date(y,m-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}</h2><div class="daynav"><button data-act="mes" data-v="-1" aria-label="Mês anterior">${ic('chevron-left')}</button><button data-act="mes" data-v="1" aria-label="Próximo mês">${ic('chevron-right')}</button></div></div>
-  <div class="card" style="padding:14px"><div class="cal">${cal}</div>
-   <div class="legend"><span><i style="background:rgba(0,194,255,.25)"></i>&lt;1 h</span><span><i style="background:rgba(0,194,255,.55)"></i>1–3 h</span><span><i style="background:#00C2FF"></i>≥3 h</span><span><i style="border:2px solid var(--ok)"></i>dia cumprido</span><span><i style="border:2px solid var(--late)"></i>pendência</span></div></div>
+  <div class="sec"><h2 style="text-transform:capitalize">${new Date(y,m-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}</h2><div class="daynav"><button data-act="mes" data-v="-1" aria-label="Mês anterior">${ic('chevron-left')}</button><button data-act="mes" data-v="1" aria-label="Próximo mês">${ic('chevron-right')}</button></div></div>
+  <div class="card" style="padding:10px">${calPlano(mes)}</div>
   <p style="font-size:12px;color:var(--muted)">Tempo total registrado: ${real.toFixed(1).replace('.',',')} h.</p>`;
 }
 
@@ -1105,6 +1168,7 @@ document.addEventListener('click',async e=>{
    case 'fcnew': sheetFcEdit(null,ui.fcDeck!=='todos'?ui.fcDeck:'AN'); break;
    case 'fcedit': sheetFcEdit(id,t.dataset.disc); break;
    case 'fcsave': case 'fcdel': await saveCard(a,id,t.dataset.disc); break;
+   case 'dia': sheetDia(v); break;
    case 'mes': {const base=(ui.calMes||monthKey(todayISO()))+'-15';const d=new Date(base+'T12:00:00');d.setMonth(d.getMonth()+(+v));ui.calMes=monthKey(iso(d));render();break;}
   }
 });
