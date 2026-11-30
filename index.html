@@ -56,6 +56,10 @@ html.gapb{--safe-b:0px}
 nav.tabs{display:none!important;flex:none;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:4px 4px max(6px,var(--safe-b))}
 nav.tabs button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--muted);min-height:52px;justify-content:center;border-radius:12px}
 nav.tabs button svg{width:23px;height:23px}
+.tic{width:26px;height:26px;object-fit:contain;flex:none;opacity:.62;filter:saturate(.8);transition:opacity .15s,transform .15s}
+[aria-current="page"] .tic{opacity:1;filter:drop-shadow(0 0 6px rgba(0,194,255,.7));transform:scale(1.08)}
+nav.tabs button .tic{width:28px;height:28px}
+.tic.cron{width:40px;height:40px;opacity:1;flex:none}
 nav.tabs button[aria-current="page"]{color:var(--neonB)}
 nav.tabs button[aria-current="page"] svg{filter:drop-shadow(0 0 6px rgba(0,194,255,.7))}
 @media (min-width:700px){
@@ -558,13 +562,14 @@ async function startTimer(tarefa){
 const TABS=[['hoje','Hoje','compass'],['assuntos','Assuntos','book-open'],['atividades','Atividades','list-checks'],['flash','Flashcards','layers'],['progresso','Progresso','chart-no-axes-column'],['oracao','Oração','heart']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tic=(k,cls='')=>`<img class="tic ${cls}" src="img/ico/${k}.png" alt="" width="26" height="26">`;
 const ic=(n,extra='')=>`<i data-lucide="${n}" ${extra}></i>`;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),2300);}
-const navHTML=()=>TABS.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span></button>`).join('');
+const navHTML=()=>TABS.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('');
 function header(title,sub,extra='',withLogo=false){
   return `<header class="top"><div class="t">${withLogo?`<img class="logo" src="${LOGO}" alt="RUMO">`:''}<div class="sub">${sub}</div><h1>${title}</h1></div>
   <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button><button class="iconbtn menubtn" data-act="menu" aria-label="Menu" aria-expanded="${ui.menu?'true':'false'}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
-  ${ui.menu?`<div class="menupop" role="menu">${TABS.map(([k,l,i])=>`<button role="menuitem" data-tab="${k}" ${tab===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span></button>`).join('')}</div>`:''}
+  ${ui.menu?`<div class="menupop" role="menu">${TABS.map(([k,l,i])=>`<button role="menuitem" data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('')}</div>`:''}
   ${dbOk?'':'<div class="note"><b>Sem banco nesta visualização.</b> Abra o RUMO pelo link do claude.ai para salvar e sincronizar.</div>'}`;
 }
 /* navio cargueiro (porta-contêineres), proa para a direita */
@@ -667,8 +672,8 @@ function viewHoje(){
   <div class="hoje2"><div class="hl"><div class="grid2">
    <section class="card hero" aria-label="Progresso">${voyage('Dia',horas(proprias),emptyDia)}${voyage(`Semana ${semAtual}${antes?' (adiantando)':''}`,hs,'Sem meta nesta semana')}</section>
    <section class="card timer" aria-label="Cronômetro">
-    <div class="trow"><div><div class="clock mono" id="clock">${fmtClock(pomo?target-elapsed():elapsed())}</div>
-     <div class="tasklabel">${pomo?(t.fase==='descanso'?'Descanso':'Foco')+` · ${settings().pomEstudo}/${settings().pomDescanso} min`:'Cronômetro livre'}${tarefaAtual?` · ${esc(codigoSess(tarefaAtual))}`:''}${outro?' · rodando em outro aparelho':''}</div></div>
+    <div class="trow"><div style="display:flex;align-items:center;gap:12px">${tic('cronometro','cron')}<div><div class="clock mono" id="clock">${fmtClock(pomo?target-elapsed():elapsed())}</div>
+     <div class="tasklabel">${pomo?(t.fase==='descanso'?'Descanso':'Foco')+` · ${settings().pomEstudo}/${settings().pomDescanso} min`:'Cronômetro livre'}${tarefaAtual?` · ${esc(codigoSess(tarefaAtual))}`:''}${outro?' · rodando em outro aparelho':''}</div></div></div>
      <div class="mode" role="group" aria-label="Modo"><button aria-pressed="${!pomo}" data-act="mode" data-v="livre">Livre</button><button aria-pressed="${pomo}" data-act="mode" data-v="pomodoro">Pomodoro</button></div></div>
     <div class="btns">
      ${!run&&!paused?`<button class="btn pri block" data-act="tstart">${ic('play')}Iniciar</button>`:''}
