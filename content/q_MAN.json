@@ -1677,6 +1677,636 @@
    },
    "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 2, 2.2–2.3",
    "origem": "inedita"
+  },
+  {
+   "id": "I2-MAN-03.2-01",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "fácil",
+   "enunciado": "Segundo Santos (Cap. 4) e PNA III, qual é a hierarquia crescente dos tipos de estabilidade de movimento?",
+   "alts": {
+    "A": "Posicional < direcional < em linha reta.",
+    "B": "Em linha reta < direcional < posicional.",
+    "C": "Direcional < em linha reta < posicional.",
+    "D": "Em linha reta < posicional < direcional.",
+    "E": "Todas têm o mesmo nível; diferem apenas pelo número de lemes."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Inverte a ordem.",
+    "B": "Correta: a estabilidade em linha reta é a mais fraca (e a meta usual do projetista); a posicional é a mais exigente e requer controle automático.",
+    "C": "A direcional exige mais que a de linha reta, mas a posicional é a mais exigente.",
+    "D": "A posicional é a mais exigente, não fica no meio.",
+    "E": "Há hierarquia ascendente (PNA III S3 §3.1)."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S3 §3.1 (PDF 201)",
+   "origem": "inedita",
+   "s": "MAN-03.2"
+  },
+  {
+   "id": "I2-MAN-03.2-02",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "No plano horizontal, com o leme fixo, qual é a única estabilidade de movimento possível a um navio autopropulsado de superfície?",
+   "alts": {
+    "A": "Posicional.",
+    "B": "Direcional sem oscilação.",
+    "C": "Em linha reta.",
+    "D": "Direcional com índices complexos.",
+    "E": "Nenhuma é possível, em hipótese alguma."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Exigiria atuadores/controle automático.",
+    "B": "Também exige controle.",
+    "C": "Correta: é a única possível, e mesmo ela nem todos os navios possuem (PNA III §3.2).",
+    "D": "Exigiria controle.",
+    "E": "A estabilidade em linha reta é possível; é desejável, não obrigatória."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S3 §3.2 (PDF 202)",
+   "origem": "inedita",
+   "s": "MAN-03.2"
+  },
+  {
+   "id": "I2-MAN-03.2-03",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Na espiral de Dieudonné, o gráfico taxa de guinada × ângulo de leme de um navio forma um laço de histerese. Conclui-se que o navio:",
+   "alts": {
+    "A": "É estável em linha reta e o laço indica boa governabilidade.",
+    "B": "É instável em linha reta; quanto maior o laço, mais instável.",
+    "C": "É estável, e o laço decorre apenas de erro de medição do ângulo de leme.",
+    "D": "Tem estabilidade posicional.",
+    "E": "Só pode ser avaliado com a espiral inversa."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Laço = instável, não estável.",
+    "B": "Correta: laço significa índice de estabilidade positivo; altura e largura medem o grau de instabilidade.",
+    "C": "Pode haver laço espúrio por falta de tempo (Fig. 15), mas o enunciado trata do resultado correto do ensaio.",
+    "D": "Posicional é outra categoria.",
+    "E": "A espiral inversa é alternativa, não obrigatória."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 §4.3 (PDF 208)",
+   "origem": "inedita",
+   "s": "MAN-03.2"
+  },
+  {
+   "id": "I2-MAN-03.2-04",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Segundo Santos (Cap. 4), qual combinação melhora a estabilidade direcional do navio?",
+   "alts": {
+    "A": "Bulbo de proa e trim pela proa.",
+    "B": "Skeg a ré e trim pela popa.",
+    "C": "Bulbo de proa e trim pela popa.",
+    "D": "Retirar o skeg e trim pela proa.",
+    "E": "Aumentar a área vélica a vante."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Ambos pioram.",
+    "B": "Correta.",
+    "C": "Bulbo piora.",
+    "D": "Ambos pioram.",
+    "E": "A área vélica a vante afeta o vento, não é o fator citado."
+   },
+   "atencao": "Skeg a ré e trim pela popa melhoram; bulbo e trim pela proa pioram.",
+   "fonte": "Santos (Manobrabilidade), Cap. 4 (PDF 49-73)",
+   "origem": "inedita",
+   "s": "MAN-03.2"
+  },
+  {
+   "id": "I2-MAN-03.2-05",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "difícil",
+   "enunciado": "Na espiral simplificada (MSC.Circ.1053), um navio com L/V = 30 s tem largura admissível de laço de:",
+   "alts": {
+    "A": "0°.",
+    "B": "3°.",
+    "C": "7°.",
+    "D": "12°.",
+    "E": "−3°."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "0° só vale para L/V < 9 s.",
+    "B": "−3 + 30/3 = 7, não 3.",
+    "C": "Correta: −3 + (1/3)(30) = −3 + 10 = 7°.",
+    "D": "12° vale para L/V > 45 s.",
+    "E": "−3 é o termo constante, não o resultado."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053 (Circ.1053, espiral simplificada)",
+   "origem": "inedita",
+   "s": "MAN-03.2"
+  },
+  {
+   "id": "I2-MAN-03.3-01",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "fácil",
+   "enunciado": "Segundo o PNA III, um navio possui estabilidade em linha reta com controles fixos quando os dois índices de estabilidade σ:",
+   "alts": {
+    "A": "São ambos positivos.",
+    "B": "São ambos negativos.",
+    "C": "Têm sinais opostos.",
+    "D": "São nulos.",
+    "E": "Dependem apenas da velocidade do navio."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Positivo faz v′ e r′ crescerem: instável.",
+    "B": "Correta: v′ e r′ tendem a zero e a trajetória volta a ser retilínea.",
+    "C": "Um σ positivo já torna o navio instável.",
+    "D": "Não é a condição apresentada.",
+    "E": "Em baixo Froude os índices independem da velocidade."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 §4.1 (PDF 205)",
+   "origem": "inedita",
+   "s": "MAN-03.3"
+  },
+  {
+   "id": "I2-MAN-03.3-02",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "A condição prática de estabilidade em linha reta se reduz a C > 0 porque, nos navios:",
+   "alts": {
+    "A": "A é sempre negativo.",
+    "B": "B é sempre positivo.",
+    "C": "Yv′ é sempre positivo.",
+    "D": "N′r é sempre positivo.",
+    "E": "O leme anula o termo B."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "A é grande e positivo.",
+    "B": "Correta: B e A são grandes e positivos para navios, então sobra C como discriminante.",
+    "C": "Yv′ é sempre negativo.",
+    "D": "N′r é negativo (proa e popa somam).",
+    "E": "O leme não anula B."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 §4.2 (PDF 206-207)",
+   "origem": "inedita",
+   "s": "MAN-03.3"
+  },
+  {
+   "id": "I2-MAN-03.3-03",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Um navio estável em linha reta a baixa velocidade, em baixo número de Froude, ao aumentar a velocidade:",
+   "alts": {
+    "A": "Torna-se instável.",
+    "B": "Continua estável, pois os índices independem da velocidade nessa faixa.",
+    "C": "Fica instável apenas com vento.",
+    "D": "Perde a estabilidade posicional.",
+    "E": "Passa a ter estabilidade direcional."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria o texto.",
+    "B": "Correta (PNA III, PDF 208).",
+    "C": "Vento e correntes contínuos estão fora da definição de estabilidade.",
+    "D": "Não tinha.",
+    "E": "Não muda de categoria."
+   },
+   "atencao": "O piloto pode sentir que o navio “governa melhor” em velocidade maior por causa de perturbações contínuas, mas isso não é estabilidade no sentido definido.",
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 (PDF 208)",
+   "origem": "inedita",
+   "s": "MAN-03.3"
+  },
+  {
+   "id": "I2-MAN-03.3-04",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Segundo o PNA III, o comportamento de um navio instável em linha reta é análogo ao de um navio:",
+   "alts": {
+    "A": "Com excesso de borda livre.",
+    "B": "Com GM negativo, que não fica a prumo e toma banda a um bordo.",
+    "C": "Com trim excessivo pela proa.",
+    "D": "Em águas rasas.",
+    "E": "Com propulsão a jato."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Sem relação.",
+    "B": "Correta: Abkowitz (1964).",
+    "C": "Sem relação.",
+    "D": "Sem relação.",
+    "E": "Sem relação."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 (PDF 208-209)",
+   "origem": "inedita",
+   "s": "MAN-03.3"
+  },
+  {
+   "id": "I2-MAN-03.3-05",
+   "unidade": "MAN-03",
+   "disc": "MAN",
+   "dif": "difícil",
+   "enunciado": "Qual afirmativa sobre o laço de histerese da espiral é correta, segundo o PNA III?",
+   "alts": {
+    "A": "A teoria linear prevê as características do laço.",
+    "B": "Um laço implica índice de estabilidade positivo; a teoria não linear é necessária para prever o laço.",
+    "C": "O laço aparece apenas em navios com dois hélices.",
+    "D": "Um laço mostra que o navio tem estabilidade direcional.",
+    "E": "O laço desaparece se o intervalo entre ângulos de leme for reduzido."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "A teoria linear não consegue prever o laço.",
+    "B": "Correta (PDF 208).",
+    "C": "Não há essa restrição.",
+    "D": "Laço = instável.",
+    "E": "Intervalos curtos criam laços espúrios, não os eliminam."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 §4.3 (PDF 208-210)",
+   "origem": "inedita",
+   "s": "MAN-03.3"
+  },
+  {
+   "id": "I2-MAN-04.1-01",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "fácil",
+   "enunciado": "No zig-zag 10°/10° da IMO, o “primeiro overshoot” é:",
+   "alts": {
+    "A": "O desvio de rumo antes do 1º execute.",
+    "B": "O desvio adicional de rumo após o 2º execute.",
+    "C": "O desvio adicional após o 3º execute.",
+    "D": "O avanço no 1º execute.",
+    "E": "O tempo entre execute 1 e 2."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Antes do 1º execute não há desvio.",
+    "B": "Correta (MSC.137(76) 4.2.7).",
+    "C": "Isso é o 2º overshoot.",
+    "D": "Avanço é do círculo de giro.",
+    "E": "Tempo não é ângulo."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053, def. 4.2.6-4.2.8",
+   "origem": "inedita",
+   "s": "MAN-04.1"
+  },
+  {
+   "id": "I2-MAN-04.1-02",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Na equação de Nomoto T·ṙ + r = K·δ, ao aplicar leme δ constante, a taxa de guinada de regime vale:",
+   "alts": {
+    "A": "T·δ",
+    "B": "K·δ",
+    "C": "δ/K",
+    "D": "K/T",
+    "E": "δ/T"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "T só define a rapidez.",
+    "B": "Correta: r → K·δ.",
+    "C": "Invertido.",
+    "D": "Não é a resposta.",
+    "E": "Não."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 §5.4 (PDF 213)",
+   "origem": "inedita",
+   "s": "MAN-04.1"
+  },
+  {
+   "id": "I2-MAN-04.1-03",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Quanto aos índices de Nomoto, assinale a correta:",
+   "alts": {
+    "A": "Maior T′ significa resposta mais rápida ao leme.",
+    "B": "Menor T′ indica melhor estabilidade de curso; maior K′ indica maior capacidade de giro.",
+    "C": "K′ mede a estabilidade de curso.",
+    "D": "T′ negativo indica navio muito estável.",
+    "E": "D/L = K′·δ/2."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "A resposta é 1/T′; maior T′ = mais lento.",
+    "B": "Correta (PDF 214).",
+    "C": "K′ é capacidade de giro.",
+    "D": "T′ negativo = dinamicamente instável.",
+    "E": "O correto é D/L = 2/(K′δ)."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 (PDF 214)",
+   "origem": "inedita",
+   "s": "MAN-04.1"
+  },
+  {
+   "id": "P2006-32",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "prova": "PSCPP 2006 · Q32",
+   "dif": "média",
+   "enunciado": "Segundo o PNA III, qual manobra padrão indica a habilidade do leme em governar o navio?",
+   "alts": {
+    "A": "Giro.",
+    "B": "Kempf “overshoot”.",
+    "C": "Bech.",
+    "D": "Dieudonné.",
+    "E": "“Rudder cycling”."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Giro avalia a capacidade de curvar.",
+    "B": "Correta.",
+    "C": "Bech avalia estabilidade direcional.",
+    "D": "Dieudonné avalia estabilidade direcional.",
+    "E": "Não é a resposta."
+   },
+   "atencao": "Cai em prova: Kempf = habilidade do leme; Dieudonné/Bech = estabilidade direcional; Pull-out = estabilidade em linha reta.",
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability) (prova PSCPP 2006, q32)",
+   "origem": "prova",
+   "s": "MAN-04.1"
+  },
+  {
+   "id": "I2-MAN-04.1-05",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "difícil",
+   "enunciado": "Um navio A tem K′ grande e T′ pequeno; o B tem K′ pequeno e T′ grande. Segundo o PNA III, para o mesmo ângulo de leme, o overshoot (≈ K′T′) pode ser semelhante, mas:",
+   "alts": {
+    "A": "A é pior em controlabilidade.",
+    "B": "A tem K′/T′ maior e é claramente superior em controlabilidade geral.",
+    "C": "B tem melhor giro.",
+    "D": "Overshoot discrimina bem A de B.",
+    "E": "Nada se pode afirmar."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria o texto.",
+    "B": "Correta: o overshoot não discrimina, mas K′/T′ alto indica muito mais manobrabilidade (desde que a estabilidade não seja maior que o necessário).",
+    "C": "B tem K′ menor.",
+    "D": "É justamente a fraqueza do overshoot.",
+    "E": "O texto permite concluir."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 (PDF 214)",
+   "origem": "inedita",
+   "s": "MAN-04.1"
+  },
+  {
+   "id": "I2-MAN-04.2-01",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "fácil",
+   "enunciado": "Segundo os critérios da IMO (MSC.137(76)), o avanço e o diâmetro tático máximos são, respectivamente:",
+   "alts": {
+    "A": "4,5 L e 5 L.",
+    "B": "5 L e 4,5 L.",
+    "C": "3 L e 4 L.",
+    "D": "2,5 L e 5 L.",
+    "E": "4 L e 6 L."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta.",
+    "B": "Invertido.",
+    "C": "Valores não são os da IMO.",
+    "D": "2,5 L é o critério de giro inicial.",
+    "E": "Não são os valores da IMO."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053",
+   "origem": "inedita",
+   "s": "MAN-04.2"
+  },
+  {
+   "id": "I2-MAN-04.2-02",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Um navio de L = 250 m e V = 10 m/s (L/V = 25 s). O limite do 1º overshoot do zig-zag 10°/10° é de:",
+   "alts": {
+    "A": "10°.",
+    "B": "17,5°.",
+    "C": "20°.",
+    "D": "22,5°.",
+    "E": "25°."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "10° vale para L/V < 10 s.",
+    "B": "Correta: 5 + ½·25 = 17,5°.",
+    "C": "20° vale para L/V ≥ 30 s.",
+    "D": "Erro de cálculo.",
+    "E": "25° é o limite do 20°/20°."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053",
+   "origem": "inedita",
+   "s": "MAN-04.2"
+  },
+  {
+   "id": "I2-MAN-04.2-03",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Para o mesmo navio (L/V = 25 s), o limite do 2º overshoot em 10°/10° é, aproximadamente:",
+   "alts": {
+    "A": "25°.",
+    "B": "36,25°.",
+    "C": "40°.",
+    "D": "17,5°.",
+    "E": "30°."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "25° vale para L/V < 10 s.",
+    "B": "Correta: 17,5 + 0,75·25 = 36,25°.",
+    "C": "40° vale para L/V ≥ 30 s.",
+    "D": "17,5° é o limite do 1º overshoot.",
+    "E": "Não corresponde."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053",
+   "origem": "inedita",
+   "s": "MAN-04.2"
+  },
+  {
+   "id": "I2-MAN-04.2-04",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Quanto ao ensaio de parada da IMO, o critério de track reach é:",
+   "alts": {
+    "A": "≤ 5 L.",
+    "B": "≤ 10 L.",
+    "C": "≤ 15 L (aceitável até 20 L em navios muito grandes, a critério da Administração).",
+    "D": "≤ 25 L.",
+    "E": "Sem critério."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Muito restritivo.",
+    "B": "Não é o valor.",
+    "C": "Correta.",
+    "D": "Acima do teto.",
+    "E": "Há critério."
+   },
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053",
+   "origem": "inedita",
+   "s": "MAN-04.2"
+  },
+  {
+   "id": "I2-MAN-04.2-05",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "difícil",
+   "enunciado": "A quais navios se aplicam os padrões de manobrabilidade da MSC.137(76)?",
+   "alts": {
+    "A": "Todos os navios acima de 50 AB.",
+    "B": "Navios de L ≥ 100 m e químicos/gaseiros de qualquer comprimento, de todos os tipos de leme e propulsão.",
+    "C": "Somente navios com hélice único e leme convencional.",
+    "D": "Embarcações de alta velocidade.",
+    "E": "Somente petroleiros acima de 100.000 TPB."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Não é critério da norma.",
+    "B": "Correta (3.1).",
+    "C": "Aplica-se a todos os tipos.",
+    "D": "A norma exclui HSC (3.4).",
+    "E": "Não é restrito a petroleiros."
+   },
+   "atencao": "Condições-padrão: águas profundas, sem vento, plena carga, aproximação estável.",
+   "fonte": "IMO MSC.137(76) / MSC.Circ.1053, 3.1 e 3.4",
+   "origem": "inedita",
+   "s": "MAN-04.2"
+  },
+  {
+   "id": "I2-MAN-04.3-01",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "fácil",
+   "enunciado": "Qual teste dá indicação simples de estabilidade em linha reta devolvendo o leme a meio após uma guinada?",
+   "alts": {
+    "A": "Espiral de Dieudonné.",
+    "B": "Pull-out.",
+    "C": "Zig-zag 20°/20°.",
+    "D": "Círculo de giro.",
+    "E": "Parada com máquina atrás toda."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Exige vários ângulos de leme.",
+    "B": "Correta: taxa decai a zero (estável) ou fica residual (instável).",
+    "C": "Mede overshoot.",
+    "D": "Mede avanço e diâmetro.",
+    "E": "Mede track reach."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S4 §4.4 (PDF 211)",
+   "origem": "inedita",
+   "s": "MAN-04.3"
+  },
+  {
+   "id": "I2-MAN-04.3-02",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Segundo o PNA III, a respeito de K′/T′ (parâmetro de Norrbin), é correto afirmar que:",
+   "alts": {
+    "A": "Garante, por si só, bom governo.",
+    "B": "É indicativo de boa manobrabilidade, mas só de boa controlabilidade geral se a estabilidade não for maior que o necessário.",
+    "C": "Depende apenas do calado.",
+    "D": "É medido na espiral de Dieudonné.",
+    "E": "Quanto menor, melhor."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Texto diz que não é bom indicador de course-keeping isoladamente.",
+    "B": "Correta.",
+    "C": "Depende de L, V e área do leme.",
+    "D": "Vem do zig-zag/ensaios.",
+    "E": "Maior é melhor."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 (PDF 214)",
+   "origem": "inedita",
+   "s": "MAN-04.3"
+  },
+  {
+   "id": "I2-MAN-04.3-03",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "O overshoot do zig-zag é aproximadamente proporcional a:",
+   "alts": {
+    "A": "K′ / T′",
+    "B": "K′ · T′",
+    "C": "T′ / K′",
+    "D": "K′ + T′",
+    "E": "D/L"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Essa razão é o parâmetro de Norrbin.",
+    "B": "Correta (Nomoto, 1966).",
+    "C": "Não.",
+    "D": "Não.",
+    "E": "Relaciona-se a 2/(K′δ)."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 (PDF 214)",
+   "origem": "inedita",
+   "s": "MAN-04.3"
+  },
+  {
+   "id": "I2-MAN-04.3-04",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "média",
+   "enunciado": "Um aumento do tamanho/efetividade do leme, dadas as dimensões do navio:",
+   "alts": {
+    "A": "Piora K′ e T′.",
+    "B": "Melhora ambos os aspectos de controlabilidade (giro e resposta).",
+    "C": "Só melhora o giro.",
+    "D": "Não afeta K′/T′.",
+    "E": "Reduz a estabilidade posicional."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria.",
+    "B": "Correta.",
+    "C": "Também melhora a resposta.",
+    "D": "A relação K′/T′ ∝ A_r·L/∇.",
+    "E": "Não há relação."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), S5 (PDF 214)",
+   "origem": "inedita",
+   "s": "MAN-04.3"
+  },
+  {
+   "id": "I2-MAN-04.3-05",
+   "unidade": "MAN-04",
+   "disc": "MAN",
+   "dif": "difícil",
+   "enunciado": "Um navio em pull-out: a taxa de giro cai a um valor residual não nulo. Conclui-se que o navio:",
+   "alts": {
+    "A": "É estável.",
+    "B": "É moderadamente instável em linha reta.",
+    "C": "Tem estabilidade posicional.",
+    "D": "Tem K′ negativo.",
+    "E": "Precisa de skeg."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Estável decai a zero.",
+    "B": "Correta.",
+    "C": "Não se avalia assim.",
+    "D": "Não é o critério.",
+    "E": "Não é conclusão."
+   },
+   "fonte": "Principles of Naval Architecture III, Cap. IX (Controllability), PDF 211",
+   "origem": "inedita",
+   "s": "MAN-04.3"
   }
  ]
 }

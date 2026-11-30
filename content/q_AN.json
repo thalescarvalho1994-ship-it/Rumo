@@ -1434,6 +1434,431 @@
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 2",
    "origem": "inedita"
+  },
+  {
+   "id": "I2-AN-03.1-01",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "Pela Convenção SOLAS 1974, navio de passageiros é o que transporta mais de:",
+   "alts": {
+    "A": "6 passageiros.",
+    "B": "12 passageiros.",
+    "C": "24 passageiros.",
+    "D": "50 passageiros.",
+    "E": "100 passageiros."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Valor incorreto.",
+    "B": "Correta (art. 3.19).",
+    "C": "Valor incorreto.",
+    "D": "Valor incorreto.",
+    "E": "Valor incorreto."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.19 (PDF 166)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-03.1-02",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "O navio LASH é um navio de carga modular que transporta:",
+   "alts": {
+    "A": "Veículos por rampas.",
+    "B": "Batelões ou barcaças modulares.",
+    "C": "Líquidos a granel.",
+    "D": "Passageiros e carga.",
+    "E": "Carga frigorificada."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Isso é o Ro/Ro.",
+    "B": "Correta: Lighter Aboard Ship.",
+    "C": "Navio-tanque.",
+    "D": "Navio misto.",
+    "E": "Cargueiro frigorífico."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.19 (PDF 167-168)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-03.1-03",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Quanto à potência em marcha a ré, o navio a turbina a vapor, em relação à marcha a vante, tem:",
+   "alts": {
+    "A": "A mesma potência.",
+    "B": "No máximo 50%.",
+    "C": "No máximo 25%.",
+    "D": "O dobro.",
+    "E": "Nenhuma potência."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Isso vale para diesel e máquinas alternativas.",
+    "B": "Correta.",
+    "C": "Valor incorreto.",
+    "D": "Valor incorreto.",
+    "E": "Há potência a ré, limitada."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.28.2 (PDF 178)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-03.1-04",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Quanto ao comportamento sob sobrecarga, é correto afirmar:",
+   "alts": {
+    "A": "O motor diesel é de potência constante.",
+    "B": "A turbina é de conjugado constante.",
+    "C": "O diesel é de conjugado constante e a turbina, de potência constante.",
+    "D": "Ambos perdem a mesma velocidade.",
+    "E": "O navio a diesel perde menos velocidade que o de turbina."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Está invertido.",
+    "B": "Está invertido.",
+    "C": "Correta.",
+    "D": "A turbina perde cerca de 1/3 do que perderia o diesel.",
+    "E": "Está invertido."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.28.3 (PDF 179)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-03.1-05",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Embarcações de porto, segundo o autor, caracterizam-se por:",
+   "alts": {
+    "A": "Poderem navegar em alto-mar.",
+    "B": "Não serem construídas para a navegação no mar, não saindo barra afora, salvo casos especiais.",
+    "C": "Serem exclusivas de passageiros.",
+    "D": "Terem propulsão nuclear.",
+    "E": "Serem sempre sem propulsão."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria o texto.",
+    "B": "Correta (art. 3.21 h).",
+    "C": "Não é critério.",
+    "D": "Não é critério.",
+    "E": "Podem ter propulsão."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.21 (PDF 172)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-03.1-06",
+   "unidade": "AN-03",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Segundo o texto, qual NÃO é vantagem apontada para o casco de aço em relação ao de madeira?",
+   "alts": {
+    "A": "Maior segurança contra alagamento.",
+    "B": "Menor perigo de incêndio.",
+    "C": "Maior capacidade interior.",
+    "D": "Maior durabilidade.",
+    "E": "Menor custo de construção em qualquer porte."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "É vantagem listada.",
+    "B": "É vantagem listada.",
+    "C": "É vantagem listada.",
+    "D": "É vantagem listada.",
+    "E": "Correta: o custo não aparece entre as vantagens do art. 3.24."
+   },
+   "fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3, art. 3.24 (PDF 173)",
+   "origem": "inedita",
+   "s": "AN-03.1"
+  },
+  {
+   "id": "I2-AN-04.1-01",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "O Report 235 da PIANC tem como função principal:",
+   "alts": {
+    "A": "Estabelecer normas obrigatórias para o projeto de portos.",
+    "B": "Prover uma base de dados consistente de parâmetros de navios oceânicos para os relatórios MarCom.",
+    "C": "Regular a praticagem no mundo.",
+    "D": "Fixar limites de velocidade nos canais.",
+    "E": "Cobrir navegação em rios e canais interiores."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "O texto diz que a conformidade não é obrigatória.",
+    "B": "Correta (§1.2).",
+    "C": "Não trata de praticagem.",
+    "D": "Não trata de velocidade.",
+    "E": "Navegação interior está excluída (§1.1)."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)",
+   "origem": "inedita",
+   "s": "AN-04.1"
+  },
+  {
+   "id": "I2-AN-04.1-02",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "Segundo o Cap. 1, o tamanho dos navios de cruzeiro, ferry e pesca é caracterizado por:",
+   "alts": {
+    "A": "DWT.",
+    "B": "TEU.",
+    "C": "GT.",
+    "D": "Deslocamento.",
+    "E": "Calado."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "DWT não é relevante para esses tipos.",
+    "B": "TEU vale para contêineres.",
+    "C": "Correta (§3.1 e §1.3).",
+    "D": "Não é critério de categorização.",
+    "E": "Não é critério de categorização."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)",
+   "origem": "inedita",
+   "s": "AN-04.1"
+  },
+  {
+   "id": "I2-AN-04.1-03",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Quanto aos valores máximos (upper limit) das dimensões nas tabelas do relatório, é correto afirmar:",
+   "alts": {
+    "A": "Correspondem a um navio real existente.",
+    "B": "Não representam um navio real, pois os máximos não ocorrem juntos; servem ao planejamento (berço, alcance de guindastes).",
+    "C": "Devem ser usados no projeto de defensas.",
+    "D": "São sempre iguais aos valores típicos.",
+    "E": "Valem somente para navios-tanque."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria §1.3.",
+    "B": "Correta.",
+    "C": "Para defensas e amarração usam-se valores típicos (§3.1).",
+    "D": "São diferentes.",
+    "E": "Valem para todos os tipos."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)",
+   "origem": "inedita",
+   "s": "AN-04.1"
+  },
+  {
+   "id": "I2-AN-04.1-04",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Qual embarcação está EXCLUÍDA do escopo do Report 235?",
+   "alts": {
+    "A": "Navios porta-contêineres.",
+    "B": "Navios graneleiros.",
+    "C": "Navios de cruzeiro.",
+    "D": "Lakers dos Grandes Lagos e navios de rios e canais.",
+    "E": "Navios-tanque de gás."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Estão cobertos.",
+    "B": "Estão cobertos.",
+    "C": "Estão cobertos.",
+    "D": "Correta (§1.1).",
+    "E": "Estão cobertos."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)",
+   "origem": "inedita",
+   "s": "AN-04.1"
+  },
+  {
+   "id": "I2-AN-04.2-01",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "Segundo o Report 235, o Canal do Panamá (novas eclusas, Neopanamax) admite navios com boca de até:",
+   "alts": {
+    "A": "32,31 m.",
+    "B": "40,00 m.",
+    "C": "51,25 m.",
+    "D": "60,00 m.",
+    "E": "77,50 m."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Eclusas antigas (Panamax).",
+    "B": "Valor não citado.",
+    "C": "Correta (§2.2.1).",
+    "D": "Boca de Malaccamax.",
+    "E": "Maior boca do Suez."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.2.1)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-02",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "fácil",
+   "enunciado": "No Canal de Suez, a seção molhada (boca × calado) do navio é limitada, segundo o relatório, a:",
+   "alts": {
+    "A": "500 m².",
+    "B": "1.006 m².",
+    "C": "1.600 m².",
+    "D": "2.500 m².",
+    "E": "Não há limite."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Valor incorreto.",
+    "B": "Correta (§2.2.2).",
+    "C": "Valor incorreto.",
+    "D": "Valor incorreto.",
+    "E": "Há limite."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.2.2)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-03",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Um navio com boca de 60 m (entre 50 e 77,5 m) deseja transitar o Suez. O calado máximo, pela regra 1.006/boca, é, aproximadamente:",
+   "alts": {
+    "A": "13,0 m.",
+    "B": "16,8 m.",
+    "C": "20,1 m.",
+    "D": "10,0 m.",
+    "E": "12,0 m."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Limite para a maior boca (77,5 m).",
+    "B": "Correta: 1.006/60 ≈ 16,77 m.",
+    "C": "Limite para boca de 50 m.",
+    "D": "Valor incorreto.",
+    "E": "Valor incorreto."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.2.2)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-04",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Segundo o relatório, as dimensões típicas do Panamax são aproximadamente:",
+   "alts": {
+    "A": "Boca 32,31 m; LOA 289,6 m; calado 12,04 m.",
+    "B": "Boca 51,25 m; LOA 370,33 m; calado 15,24 m.",
+    "C": "Boca 60 m; LOA 333 m; calado 20,5 m.",
+    "D": "Boca 50 m; LOA 400 m; calado 20,1 m.",
+    "E": "Boca 77,5 m; LOA 400 m; calado 13 m."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta (§2.2.1).",
+    "B": "Neopanamax.",
+    "C": "Malaccamax.",
+    "D": "Maior calado do Suez.",
+    "E": "Maior boca do Suez."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.2.1)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-05",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Quanto ao Estreito de Malaca, o relatório informa que a profundidade mínima e o Malaccamax típico são, respectivamente:",
+   "alts": {
+    "A": "25 m; calado 20,5 m.",
+    "B": "15 m; calado 12 m.",
+    "C": "30 m; calado 25 m.",
+    "D": "20 m; calado 20,5 m.",
+    "E": "25 m; calado 15 m."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta (§2.2.3).",
+    "B": "Valores incorretos.",
+    "C": "Valores incorretos.",
+    "D": "Profundidade incorreta.",
+    "E": "Calado incorreto."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.2.3)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-06",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Em relação aos navios de cruzeiro, é correto afirmar:",
+   "alts": {
+    "A": "São medidos em DWT.",
+    "B": "A transição Panamax → pós-Panamax ocorre em cerca de 95.000 GT.",
+    "C": "Não têm propulsores transversais.",
+    "D": "Todos têm boca menor que 32,26 m.",
+    "E": "Não têm portas no casco."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "São medidos em GT.",
+    "B": "Correta (§2.3.3).",
+    "C": "Muitos têm bow thrusters.",
+    "D": "Acima de 95.000 GT todos excedem 32,26 m.",
+    "E": "Têm muitas portas de provisão."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.3.3)",
+   "origem": "inedita",
+   "s": "AN-04.2"
+  },
+  {
+   "id": "I2-AN-04.2-07",
+   "unidade": "AN-04",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre carregadores de veículos e RoRo, o relatório afirma que:",
+   "alts": {
+    "A": "Operam sempre no calado de verão máximo.",
+    "B": "Raramente operam no calado de verão máximo; o calado de navegação pode ser 10 a 15% menor.",
+    "C": "Têm baixa área de vento.",
+    "D": "Não têm rampas.",
+    "E": "São medidos em TEU."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "São limitados por volume e raramente atingem o máximo.",
+    "B": "Correta (§2.3.6).",
+    "C": "Têm alta área de vento.",
+    "D": "Possuem rampas.",
+    "E": "RoRo é classificado em DWT."
+   },
+   "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.3.6)",
+   "origem": "inedita",
+   "s": "AN-04.2"
   }
  ]
 }

@@ -599,6 +599,296 @@
 "frente": "Lei 14.813/2024: que nova atribuição a Antaq recebeu?",
 "verso": "Participar da comissão consultiva sobre o preço da praticagem.",
 "fonte": "Lei 14.813/2024, art. 3º"
+},
+{
+"id": "v5.LEG-03.1-01",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Grupos de aquaviários (art. 1º RLESTA)?",
+"verso": "1º Marítimos; 2º Fluviários; 3º Pescadores; 4º Mergulhadores; 5º Práticos (não tripulantes, praticagem embarcada); 6º Agentes de Manobra e Docagem (AMD). Amadores formam grupo único (art. 2º).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-02",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Tipos de navegação (art. 3º)?",
+"verso": "Mar aberto (longo curso, cabotagem, apoio marítimo) e interior (rios, lagos, canais, lagoas, baías, angras, enseadas e áreas marítimas abrigadas). Apoio portuário: exclusivamente em portos e terminais.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-03",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Serviço de praticagem: componentes (art. 6º)?",
+"verso": "Prático, lancha de prático e atalaia (redação do Decreto 7.860/2012).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-04",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "O que é infração (art. 7º)?",
+"verso": "Inobservância de qualquer preceito do Regulamento, de normas complementares da autoridade marítima e de ato internacional ratificado pelo Brasil.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-05",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Quem fixa o valor da multa e o período de suspensão (art. 7º §1º)?",
+"verso": "O representante da autoridade marítima, respeitados os limites do Regulamento. Multas são classificadas em grupos (Anexo II).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-06",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Quem pode ser autor material da infração (art. 7º §3º)?",
+"verso": "Tripulante; proprietário, armador ou preposto; quem constrói/altera embarcação; construtor ou proprietário de obra; pesquisador/explorador de jazida; prático; agente de manobra e docagem.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-07",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "A quem pode ser aplicada a suspensão do certificado (art. 8º)?",
+"verso": "Somente ao aquaviário ou amador embarcados e ao prático.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-08",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "a",
+"frente": "Reincidência (art. 10)?",
+"verso": "Repetição da mesma infração em período igual ou inferior a 12 meses. Multiplica a multa ou a suspensão por 2, 3… conforme as repetições (salvo outro procedimento no artigo).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-09",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Procedimento de aplicação das penalidades (LESTA 22-24)?",
+"verso": "Auto de infração; defesa em 15 dias úteis (revel se não apresentar); decisão em 30 dias; recurso sem efeito suspensivo em 5 dias úteis. O depósito prévio da multa (art. 24 §2º) foi revogado pela Lei 14.813/2024.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-10",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Art. 11: conduzir embarcação ou contratar tripulante sem habilitação?",
+"verso": "Multa do grupo E.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-11",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Art. 12: documentação de habilitação/saúde?",
+"verso": "Não possuir: multa D. Não portar: multa B ou suspensão até 60 dias. Portar desatualizada: multa A ou suspensão até 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-12",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Art. 13: Cartão de Tripulação de Segurança?",
+"verso": "Não possuir: D. Não portar: B ou suspensão até 120 dias. Faltar tripulantes: A × nº de faltas ou suspensão até 12 meses.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-13",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Art. 14: Rol de Equipagem / Rol Portuário?",
+"verso": "Não possuir: D. Em desacordo com o Cartão: C ou suspensão até 30 dias. Não portar: B ou até 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-14",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Arts. 15-16: dotação e registro?",
+"verso": "Sem dotação regulamentar: D ou até 60 dias. Incompleta ou item inoperante/vencido: C ou até 30 dias. Não inscrever/registrar: D. Não portar documento de registro: C ou até 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.1-15",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.1",
+"p": "b",
+"frente": "Arts. 17-19: marcas, alterações e certificados?",
+"verso": "Borda livre em desacordo: D ou 60 dias; sem marcas de borda livre / nome e porto: C ou 30 dias; outras marcações: A ou 30 dias. Alterar características em desacordo: E. Heliponto: D ou 60 dias. Sem certificado: D ou 60 dias; não portar/vencido: C ou 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 1-19, e LESTA (Lei 9.537/1997, compilada), arts. 22-24"
+},
+{
+"id": "v5.LEG-03.2-01",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 20: luzes e equipamentos de navegação?",
+"verso": "Sem luzes: C. Luzes em desacordo: B ou 60 dias. Falta de equipamento de navegação: C ou 60 dias. Equipamento defeituoso: B ou 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-02",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 21: funcionamento de equipamentos?",
+"verso": "Comunicações inoperantes: C ou 30 dias. Combate/proteção a incêndio: C ou 60 dias. Dispositivos de embarque de prático inoperantes: B ou 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-03",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 22: normas de transporte?",
+"verso": "Excesso de carga/linhas de carga submersas: G ou 60 dias. Excesso de passageiros: G ou 60 dias. Carga perigosa e carga no convés em desacordo: F ou 30 dias. Outra regra: E ou 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-04",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 23: normas de tráfego?",
+"verso": "Embriaguez/uso de entorpecente (se não for crime): suspensão até 120 dias e, na reincidência, cancelamento. Deixar de contratar prático quando obrigatório: D ou 60 dias. Descumprir RIPEAM/regras regionais/dano a sinais: D ou 60 dias. Velocidade superior: C ou 30 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-05",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 24: penalidade ao Comandante?",
+"verso": "Descumprir competências do art. 8º da LESTA: multa do grupo G e suspensão até 12 meses.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-06",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 25: infrações do Prático?",
+"verso": "Recusar a prestação do serviço: suspensão até 12 meses ou, na reincidência, cancelamento. Descumprir normas da autoridade marítima sobre praticagem: suspensão até 120 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-07",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Arts. 26-27: obras e dragagem?",
+"verso": "Obra sob/sobre/às margens das águas fora das normas: multa E e demolição se afetar a navegação. Pesquisa, dragagem ou lavra: multa E e retirada da embarcação ou demolição da benfeitoria se afetar a navegação.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-08",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "a",
+"frente": "Art. 28: normas não previstas?",
+"verso": "Sobre tripulantes e tripulação de segurança: E ou suspensão até 12 meses. Sobre casco, instalações e equipamentos: E ou suspensão até 60 dias.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-09",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Anexo II: valores das multas.",
+"verso": "A: R$40-200. B: 40-400. C: 40-800. D: 40-1.600. E: 40-2.200. F: 80-2.800. G: 80-3.200.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-10",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Penalidades (LESTA art. 25)?",
+"verso": "Multa; suspensão; cancelamento do certificado; demolição de obras e benfeitorias. Multa e demolição podem ser cumuladas com qualquer outra.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-11",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Limites e reabilitação?",
+"verso": "Suspensão não pode exceder 12 meses (art. 27). Após 2 anos do cancelamento, o infrator pode requerer reabilitação, cumprindo todos os requisitos de certificação (art. 28).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-12",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Circunstâncias agravantes (art. 30)?",
+"verso": "Reincidência; emprego de embarcação em ato ilícito; embriaguez/substância entorpecente; grave ameaça à integridade física de pessoas.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-13",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Prazo para pagar a multa e solidariedade?",
+"verso": "15 dias corridos da intimação (art. 32). Respondem solidária e isoladamente: proprietário, armador ou preposto; proprietário/construtor da obra; dono ou explorador da jazida; autor material (art. 34).",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
+},
+{
+"id": "v5.LEG-03.2-14",
+"disc": "LEG",
+"unidade": "LEG-03",
+"s": "LEG-03.2",
+"p": "b",
+"frente": "Acidente e fato da navegação (art. 33)?",
+"verso": "Apurados em inquérito administrativo para julgamento pelo Tribunal Marítimo; é vedada a aplicação das sanções da LESTA antes da decisão final do TM, exceto poluição das águas.",
+"fonte": "RLESTA (Decreto 2.596/1998), arts. 20-28 e Anexo II, e LESTA (Lei 9.537/1997, compilada), arts. 25-35"
 }
 ]
 }

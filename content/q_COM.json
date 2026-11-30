@@ -475,6 +475,156 @@
    },
    "fonte": "SMCP (IMO A.918(22)), Introduction + General",
    "origem": "inedita"
+  },
+  {
+   "id": "I2-COM-01.2-01",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "fácil",
+   "enunciado": "Qual NÃO é um Message Marker do IMO SMCP?",
+   "alts": {
+    "A": "Instruction.",
+    "B": "Advice.",
+    "C": "Order.",
+    "D": "Intention.",
+    "E": "Request."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "É marker.",
+    "B": "É marker.",
+    "C": "Correta: não existe “Order”; os 8 markers são Instruction, Advice, Warning, Information, Question, Answer, Request e Intention.",
+    "D": "É marker.",
+    "E": "É marker."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (General §3)",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "I2-COM-01.2-02",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "fácil",
+   "enunciado": "Para pedir permissão para entrar no fairway, segundo o SMCP, deve-se dizer:",
+   "alts": {
+    "A": "“May I enter the fairway?”",
+    "B": "“Can I enter the fairway?”",
+    "C": "“QUESTION. Do I have permission to enter the fairway?”",
+    "D": "“I might enter the fairway.”",
+    "E": "“Should I enter the fairway?”"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "“May” é ambíguo.",
+    "B": "“Can” é ambíguo em pedidos de permissão.",
+    "C": "Correta.",
+    "D": "“Might” deve virar INTENTION. I will enter the fairway.",
+    "E": "“Should” deve virar ADVICE."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (§18)",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "I2-COM-01.2-03",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Qual das ordens de leme está corretamente formulada segundo o SMCP?",
+   "alts": {
+    "A": "Port two-zero.",
+    "B": "Port twenty.",
+    "C": "Port two zero degrees rudder.",
+    "D": "Left rudder twenty degrees.",
+    "E": "Port hard two-zero."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Ângulos de leme não se dizem dígito a dígito.",
+    "B": "Correta.",
+    "C": "Forma não padronizada.",
+    "D": "Forma não padronizada.",
+    "E": "Forma não padronizada."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (§10)",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "I2-COM-01.2-04",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Para corrigir um erro, o SMCP prescreve dizer:",
+   "alts": {
+    "A": "“Correction …” apenas.",
+    "B": "“Mistake …” seguido de “Correction …” e a parte corrigida.",
+    "C": "“Wrong …”.",
+    "D": "“Say again …”.",
+    "E": "“Repeat …”."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Falta o “Mistake”.",
+    "B": "Correta.",
+    "C": "Não padronizada.",
+    "D": "Serve para repetição.",
+    "E": "Serve para salvaguardar parte da mensagem."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (§7)",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "I2-COM-01.2-05",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Segundo o SMCP, a velocidade expressa sem outra notação refere-se à velocidade:",
+   "alts": {
+    "A": "Sobre o fundo.",
+    "B": "Na água.",
+    "C": "De avanço.",
+    "D": "Máxima do navio.",
+    "E": "De manobra."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Sobre o fundo exige “ground speed”.",
+    "B": "Correta.",
+    "C": "Speed of advance é termo do glossário para tempestades.",
+    "D": "Não.",
+    "E": "Manoeuvring speed é outro termo."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (§15)",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "I2-COM-01.2-06",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "No glossário VTS, o ponto em que o navio deve reportar sua posição ao VTS é o:",
+   "alts": {
+    "A": "Receiving point.",
+    "B": "Reporting point.",
+    "C": "Reference line.",
+    "D": "Waypoint.",
+    "E": "Traffic clearance."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Receiving point: início de procedimento obrigatório de entrada, trânsito ou escolta.",
+    "B": "Correta.",
+    "C": "Linha que separa o fairway de entrada e de saída.",
+    "D": "Posição do plano de viagem.",
+    "E": "Autorização do VTS."
+   },
+   "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (Glossary 2)",
+   "origem": "inedita",
+   "s": "COM-01.2"
   }
  ]
 }

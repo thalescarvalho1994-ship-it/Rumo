@@ -976,6 +976,306 @@
    },
    "fonte": "Lei 9.537/97 (LESTA) art. 15-B",
    "origem": "inedita"
+  },
+  {
+   "id": "I2-LEG-03.1-01",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "fácil",
+   "enunciado": "Segundo o RLESTA, constituem o 5º Grupo de aquaviários:",
+   "alts": {
+    "A": "Marítimos.",
+    "B": "Fluviários.",
+    "C": "Mergulhadores.",
+    "D": "Práticos.",
+    "E": "Agentes de Manobra e Docagem."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "É o 1º grupo.",
+    "B": "É o 2º grupo.",
+    "C": "É o 4º grupo.",
+    "D": "Correta: aquaviários não tripulantes que prestam serviço de praticagem embarcados.",
+    "E": "É o 6º grupo."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 1º",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.1-02",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "fácil",
+   "enunciado": "Segundo o RLESTA, reincidência é a repetição da mesma infração em período:",
+   "alts": {
+    "A": "Igual ou inferior a 6 meses.",
+    "B": "Igual ou inferior a 12 meses.",
+    "C": "Igual ou inferior a 24 meses.",
+    "D": "Superior a 12 meses.",
+    "E": "Qualquer, desde que no mesmo porto."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Prazo menor que o do art. 10.",
+    "B": "Correta.",
+    "C": "Prazo maior.",
+    "D": "Fora do prazo não é reincidência.",
+    "E": "Não se vincula ao porto."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 10",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.1-03",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "A suspensão do Certificado de Habilitação pode ser aplicada, segundo o art. 8º do RLESTA:",
+   "alts": {
+    "A": "A qualquer infrator.",
+    "B": "Somente ao aquaviário ou amador embarcados e ao prático.",
+    "C": "Somente ao Comandante.",
+    "D": "Somente a proprietário de embarcação.",
+    "E": "Somente ao armador."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Não alcança quem não possui certificado.",
+    "B": "Correta.",
+    "C": "Também ao prático e amador embarcados.",
+    "D": "Proprietário não tem certificado de habilitação.",
+    "E": "Armador não é habilitado como tal."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 8º",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.1-04",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Segundo a LESTA, o infrator autuado dispõe de ___ para apresentar defesa, a autoridade tem ___ para decidir e o recurso é de ___:",
+   "alts": {
+    "A": "15 dias úteis / 30 dias / 5 dias úteis.",
+    "B": "10 dias / 15 dias / 10 dias.",
+    "C": "30 dias / 30 dias / 15 dias.",
+    "D": "5 dias úteis / 15 dias / 30 dias.",
+    "E": "15 dias corridos / 30 dias / 5 dias corridos."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta (arts. 23 e 24).",
+    "B": "Prazos incorretos.",
+    "C": "Prazos incorretos.",
+    "D": "Prazos invertidos.",
+    "E": "Defesa e recurso são em dias úteis."
+   },
+   "fonte": "LESTA (Lei 9.537/1997, compilada), arts. 23-24",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.1-05",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Quem deixa de possuir documentação de habilitação ou de controle de saúde sofre, segundo o art. 12 do RLESTA:",
+   "alts": {
+    "A": "Multa do grupo A.",
+    "B": "Multa do grupo B ou suspensão até 60 dias.",
+    "C": "Multa do grupo D.",
+    "D": "Multa do grupo E.",
+    "E": "Apenas advertência."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Grupo A é para portar desatualizada.",
+    "B": "É para não portar.",
+    "C": "Correta: não possuir = multa D.",
+    "D": "Grupo E é para conduzir sem habilitação (art. 11).",
+    "E": "Não há previsão."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 12",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.1-06",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Um tripulante é autuado por não portar o Cartão de Tripulação de Segurança e reincide na mesma infração 8 meses depois. Sobre a penalidade:",
+   "alts": {
+    "A": "Não há reincidência.",
+    "B": "A penalidade é multiplicada por dois.",
+    "C": "A penalidade é multiplicada por três.",
+    "D": "Há cancelamento do certificado.",
+    "E": "A multa passa para o grupo G."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "8 meses < 12: há reincidência.",
+    "B": "Correta: art. 10, parágrafo único (2ª ocorrência).",
+    "C": "Seria a 3ª ocorrência.",
+    "D": "Cancelamento só onde expressamente previsto.",
+    "E": "Não há mudança de grupo."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), arts. 10 e 13",
+   "origem": "inedita",
+   "s": "LEG-03.1"
+  },
+  {
+   "id": "I2-LEG-03.2-01",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "fácil",
+   "enunciado": "Segundo o RLESTA, a pena aplicável ao Prático que se recusa à prestação do serviço de praticagem é:",
+   "alts": {
+    "A": "Multa do grupo G.",
+    "B": "Suspensão até 12 meses ou, na reincidência, cancelamento.",
+    "C": "Suspensão até 120 dias.",
+    "D": "Advertência.",
+    "E": "Cancelamento imediato."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Multa não está prevista para esse inciso.",
+    "B": "Correta (art. 25, I).",
+    "C": "É para descumprir normas sobre praticagem.",
+    "D": "Não prevista.",
+    "E": "Só na reincidência."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 25",
+   "origem": "inedita",
+   "s": "LEG-03.2"
+  },
+  {
+   "id": "I2-LEG-03.2-02",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "fácil",
+   "enunciado": "Segundo a LESTA, a pena de suspensão do certificado de habilitação não pode ser superior a:",
+   "alts": {
+    "A": "30 dias.",
+    "B": "60 dias.",
+    "C": "120 dias.",
+    "D": "6 meses.",
+    "E": "12 meses."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Valor menor que o limite.",
+    "B": "Valor menor.",
+    "C": "Limite de alguns casos específicos.",
+    "D": "Menor.",
+    "E": "Correta (art. 27)."
+   },
+   "fonte": "LESTA (Lei 9.537/1997, compilada), art. 27",
+   "origem": "inedita",
+   "s": "LEG-03.2"
+  },
+  {
+   "id": "I2-LEG-03.2-03",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Quanto à reabilitação após o cancelamento do certificado, a LESTA estabelece que o infrator pode requerê-la:",
+   "alts": {
+    "A": "Após 6 meses.",
+    "B": "Após 1 ano.",
+    "C": "Após 2 anos, submetendo-se a todos os requisitos de certificação.",
+    "D": "Após 5 anos, sem requisitos.",
+    "E": "Nunca."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Prazo menor.",
+    "B": "Prazo menor.",
+    "C": "Correta (art. 28).",
+    "D": "Prazo incorreto.",
+    "E": "A lei prevê reabilitação."
+   },
+   "fonte": "LESTA (Lei 9.537/1997, compilada), art. 28",
+   "origem": "inedita",
+   "s": "LEG-03.2"
+  },
+  {
+   "id": "I2-LEG-03.2-04",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Conduzir embarcação em estado de embriaguez, quando não constituir crime, implica segundo o art. 23 do RLESTA:",
+   "alts": {
+    "A": "Multa do grupo A.",
+    "B": "Suspensão até 120 dias, com cancelamento na reincidência.",
+    "C": "Multa do grupo D ou suspensão até 60 dias.",
+    "D": "Suspensão até 12 meses.",
+    "E": "Apenas apreensão da embarcação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Não há multa nesse inciso.",
+    "B": "Correta.",
+    "C": "Valores de outros incisos.",
+    "D": "Valor de outro artigo.",
+    "E": "Medida administrativa não prevista como única."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), art. 23, I",
+   "origem": "inedita",
+   "s": "LEG-03.2"
+  },
+  {
+   "id": "I2-LEG-03.2-05",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "O valor máximo de multa do grupo G, conforme o Anexo II do RLESTA, é de:",
+   "alts": {
+    "A": "R$ 200,00.",
+    "B": "R$ 1.600,00.",
+    "C": "R$ 2.200,00.",
+    "D": "R$ 2.800,00.",
+    "E": "R$ 3.200,00."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Máximo do grupo A.",
+    "B": "Máximo do grupo D.",
+    "C": "Máximo do grupo E.",
+    "D": "Máximo do grupo F.",
+    "E": "Correta."
+   },
+   "fonte": "RLESTA (Decreto 2.596/1998), Anexo II",
+   "origem": "inedita",
+   "s": "LEG-03.2"
+  },
+  {
+   "id": "I2-LEG-03.2-06",
+   "unidade": "LEG-03",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Em acidente da navegação sob inquérito administrativo, em que se constata infração à LESTA, a respeito da aplicação de sanções:",
+   "alts": {
+    "A": "Aplicam-se imediatamente em qualquer caso.",
+    "B": "É vedada a aplicação antes da decisão final do Tribunal Marítimo, salvo poluição das águas.",
+    "C": "Só se aplicam multas.",
+    "D": "Não se aplicam jamais.",
+    "E": "O Comandante decide."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Contraria o art. 33.",
+    "B": "Correta.",
+    "C": "Não há essa restrição.",
+    "D": "Aplicam-se após a decisão.",
+    "E": "Não é competência do Comandante."
+   },
+   "fonte": "LESTA (Lei 9.537/1997, compilada), art. 33, parágrafo único",
+   "origem": "inedita",
+   "s": "LEG-03.2"
   }
  ]
 }

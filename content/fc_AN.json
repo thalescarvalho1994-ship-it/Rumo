@@ -919,6 +919,416 @@
 "frente": "Peso de 40 t embarcado 15 m a vante; 20 t/cm; momento para variar o trim de 1 cm = 150 t·m. Imersão paralela e variação do trim?",
 "verso": "Imersão paralela: 40 ÷ 20 = 2 cm. Momento: 15 × 40 = 600 t·m. Variação do trim: 600 ÷ 150 = 4 cm, para a proa.",
 "fonte": "Arte Naval v.1, art. 2.90c"
+},
+{
+"id": "v5.AN-03.1-01",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Classificação geral dos navios (art. 3.1): três critérios?",
+"verso": "Quanto ao fim (guerra, hidroceanográficos, mercantes, recreio, serviços especiais); ao material do casco (madeira, ferro/aço, fibra de vidro, ferro cimento); e à propulsão (vela, remos, mecânica, sem propulsão). (PDF 123)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-02",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Navio de passageiros: critério da SOLAS 1974?",
+"verso": "Transporta mais de 12 passageiros. O cargueiro pode levar no máximo 12. (PDF 166-167)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-03",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Navio cargueiro × de passageiros: aspecto?",
+"verso": "Cargueiro: formas baixas, pequenas superestruturas, guindastes. Passageiros: boa velocidade, superestruturas altas e grandes espaços de acomodação. (PDF 166-167)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-04",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Contêiner padronizado e navios de carga modular?",
+"verso": "Caixas de aço de 8 x 8 x 20 ou 8 x 8 x 40 pés. Derivam deles o Lash (Lighter Aboard Ship, batelão a bordo, pouco usado) e o Ro/Ro (carga rolante por rampas). (PDF 167-168)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-05",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Graneleiro: arranjo típico?",
+"verso": "Convés único, porões centrais, tanques laterais elevados, tanques laterais inferiores ou de fundo duplo para lastro; carga seca a granel (carvão, minério, grãos). (PDF 168)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-06",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Navio-tanque: o que inclui?",
+"verso": "Transporte a granel líquido: petroleiros (óleo cru e derivados), gaseiros (butano, propano, GNL), químicos. Tripulação com formação/certificação especial. (PDF 168-169)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-07",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Navios mercantes quanto às águas em que navegam?",
+"verso": "Longo curso (portos de países diferentes); cabotagem (portos do mesmo país; grande cabotagem no Mercosul; short sea shipping UE/EUA); fluviais e de lagos; apoio marítimo. (PDF 169)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-08",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "a",
+"frente": "Número de porões nos cargueiros modernos?",
+"verso": "Geralmente 4 ou 5, podendo chegar a 7 nos maiores; mais porões = mais escotilhas operando ao mesmo tempo. (PDF 170)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-09",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Rebocadores e embarcações de porto?",
+"verso": "Rebocador: pequeno, robusto, alta potência e boa mobilidade; de alto-mar ou de porto. Embarcações de porto não são construídas para navegar no mar e não podem sair barra afora, salvo casos especiais. (PDF 171-172)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-10",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Embarcações de práticos: característica?",
+"verso": "Em geral a motor (a remo em portos menores); casco robusto para resistir às ondas e à atracação aos navios em qualquer condição. (PDF 172)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-11",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Vantagens do casco de aço sobre o de madeira (cite 4)?",
+"verso": "Menor peso do casco / maior resistência; construção e reparo mais fáceis; maior segurança contra alagamento; menor risco de incêndio; maior capacidade interior; maior durabilidade. (PDF 173)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-12",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Como se anulou a desvantagem do magnetismo do casco de aço?",
+"verso": "Compensação das agulhas, metais diamagnéticos e agulhas giroscópicas. (PDF 173)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-13",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Sistemas de propulsão mecânica (art. 3.28)?",
+"verso": "A vapor (convencional ou nuclear); motores de combustão interna; turbina a gás; diesel-elétrico. Hélice de passo fixo ou variável. (PDF 174)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-14",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Diesel: vantagens?",
+"verso": "Dispensa caldeiras e condensadores; consumo menor (cerca de 175 g/CV·h contra cerca de 350 g das máquinas a vapor); reversível com potência a ré ≈ potência a vante; consumo nulo no porto. (PDF 177-178)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-15",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Turbina a vapor: potência a ré?",
+"verso": "Limitada a 50% da potência a vante; por isso o navio a diesel tem superioridade de manobra. (PDF 178)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-16",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Diesel × turbina sob sobrecarga (mar/vento contrários)?",
+"verso": "Diesel: conjugado constante. Turbina e motor elétrico: potência constante. O navio de turbina perde cerca de 1/3 da velocidade que perderia o de diesel; porém sobem os esforços no eixo e no hélice. (PDF 179)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-17",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "O que o OQN deve ter no passadiço sobre a propulsão?",
+"verso": "Tabelas e curvas de velocidade e de giro por rotação da máquina e o tempo para atingir a velocidade desejada partindo do parado, a vante e a ré. (PDF 175)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-03.1-18",
+"disc": "AN",
+"unidade": "AN-03",
+"s": "AN-03.1",
+"p": "b",
+"frente": "Turbina a gás: vantagens?",
+"verso": "Muito mais leve que outras máquinas; instalação simples e pequena; partida rápida e boa resposta a variações de carga; menos vibração e manutenção. (PDF 180)",
+"fonte": "Fonseca, Arte Naval, v.1, 8ª ed., Cap. 3"
+},
+{
+"id": "v5.AN-04.1-01",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "a",
+"frente": "PIANC: o que é e qual a comissão do Report 235?",
+"verso": "World Association for Waterborne Transport Infrastructure; o Report 235 é do MarCom (Maritime Navigation Commission), grupo de trabalho nº 235, 2022. (PDF 2-3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-02",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "a",
+"frente": "Objetivo do Report 235?",
+"verso": "Dar uma base de dados consistente de parâmetros de navios oceânicos para todos os relatórios MarCom da PIANC; substitui dados semelhantes de relatórios antigos. (§1.2)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-03",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "a",
+"frente": "O que o relatório NÃO cobre?",
+"verso": "Embarcações de mares interiores (Negro, Cáspio), lagos (Lakers dos Grandes Lagos), rios e canais. Para navegação interior: InCom WG 16 e WG 141. (§1.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-04",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "a",
+"frente": "O relatório é norma obrigatória?",
+"verso": "Não. São recomendações de boa prática; exige julgamento de engenharia e a PIANC se isenta de responsabilidade se apresentado como norma oficial. (PDF 3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-05",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "a",
+"frente": "Como é medido o tamanho do navio?",
+"verso": "DWT, GT ou TEU, conforme o tipo. Cruzeiro, ferry e pesca: GT. Contêiner: DWT e TEU. (§1.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-06",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "b",
+"frente": "Valores máximos (upper limit) das tabelas: representam um navio real?",
+"verso": "Não. Os máximos de cada dimensão não ocorrem juntos num só navio. Servem para planejamento: comprimento de berço, calado máximo, alcance de guindastes. (§1.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-07",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "b",
+"frente": "Para projeto detalhado, o que se recomenda?",
+"verso": "Usar navios específicos, escolhidos com informação do operador da instalação. (§1.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-08",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "b",
+"frente": "Onde ficam os dados detalhados por tamanho?",
+"verso": "No Apêndice A, planilha Excel separada; para navios especiais com muita variação, há gráficos de calado, LOA e boca. (§1.1 e §1.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.1-09",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.1",
+"p": "b",
+"frente": "Quais as fontes dos dados?",
+"verso": "Base IHS Sea-web (com autorização da IHS Global). (§1.4)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 1 (PDF 6-8)"
+},
+{
+"id": "v5.AN-04.2-01",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Panamá antigo (Panamax): limites?",
+"verso": "Boca 32,31 m; LOA 289,6 m (294,43 m para passageiros e contêineres); calado 12,04 m (água doce tropical). Faixa típica de 65.000 a 85.000 DWT. (§2.2.1; Table 3-1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-02",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Panamá novo (Neopanamax): limites?",
+"verso": "Boca 51,25 m; LOA 370,33 m; calado 15,24 m (água doce tropical). Faixa típica de 85.000 a 165.000 DWT. Calado pode ser reduzido se o Lago Gatún estiver baixo. (§2.2.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-03",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Panamá: gabarito aéreo?",
+"verso": "57,9 m sob a Ponte das Américas (lado Atlântico); até 62,5 m com permissão prévia. (§2.2.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-04",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Suez: limites?",
+"verso": "LOA 400 m (mais, com permissão). Seção molhada (boca × calado) ≤ 1.006 m². Maior calado 20,1 m (boca máx. 50 m); maior boca 77,5 m (calado máx. 13,0 m); entre 50 e 77,5 m, calado = 1.006/boca. Altura 68 m sob a ponte. (§2.2.2)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-05",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Estreito de Malaca: limite e navio Malaccamax?",
+"verso": "Profundidade mínima 25 m. Malaccamax típico: LOA até 333 m, boca 60 m, calado 20,5 m, 300.000 DWT. (§2.2.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-06",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Fatores de projeto que limitam o navio?",
+"verso": "Carga máxima, volume, velocidade, canais (Suez e Panamá), profundidade do porto, alcance dos guindastes (limita a boca), segurança e manobrabilidade. (§2.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-07",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "a",
+"frente": "Distribuição dos tamanhos é contínua?",
+"verso": "Não: há degraus e lacunas. Ex.: quase não há graneleiros entre 120.000 e 150.000 DWT. (§2.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-08",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Porta-contêineres: forma e frota?",
+"verso": "Casco esguio (velocidade e rapidez de carga), contêineres empilhados sobre o convés; boca múltipla da largura do contêiner. Em 2020: mais de 5.300 navios; cerca de 60% Panamax ou menores (até 52.000 DWT ≈ 4.300 TEU). (§2.3.1)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-09",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Graneleiros (dry bulk): forma e velocidade?",
+"verso": "Casco prismático, lados paralelos longos; velocidade de cruzeiro cerca de 14 nós. Cerca de 12.300 navios (2020); ~60% abaixo de 65.000 DWT, muitos com guindastes; os maiores chegam a 405.000 DWT, sem guindastes. (§2.3.2)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-10",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Navios de cruzeiro: GT, boca e manobrabilidade?",
+"verso": "Medidos em GT; cerca de 400 acima de 5.000 GT, até 230.000 GT. Panamax → pós-Panamax em cerca de 95.000 GT. Muitos têm bow thrusters e alguns, propulsores azimutais. Têm muitas portas no casco. (§2.3.3)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-11",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Petroleiros e químicos: fatos?",
+"verso": "Cerca de 16.000 tanques em 2020. Químicos: 80% abaixo de 5.000 DWT, nenhum acima de 50.000 DWT. Para uma mesma DWT, comprimento e boca variam pouco. (§2.3.4)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-12",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Gaseiros LNG e LPG?",
+"verso": "LNG: -161 °C; tanques tipo Membrane (prismáticos) ou Moss (esféricos); maioria entre 120.000 e 180.000 m³, até 266.000 m³. LPG: -48 °C; até 100.000 m³, ~50% abaixo de 5.000 m³. Berços isolados com zona de exclusão. (§2.3.5)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-13",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "RoRo, RoPax e carregadores de veículos?",
+"verso": "RoRo: rampas de popa, convés fechado, alto vento (windage), flare na proa; raramente operam no calado de verão máximo (calado de navegação 10-15% menor). Maior car carrier: ~50.000 DWT, 6.500 carros. RoPax: muito variados, até ~12.000 DWT. (§2.3.6)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
+},
+{
+"id": "v5.AN-04.2-14",
+"disc": "AN",
+"unidade": "AN-04",
+"s": "AN-04.2",
+"p": "b",
+"frente": "Carga geral, frigorífico e ferries?",
+"verso": "Carga geral: até 55.000 DWT, 98% abaixo de 20.000 DWT, 70% abaixo de 5.000. Frigoríficos: cerca de 900, até 22.000 DWT. Ferries: até 15.000 GT (um de 38.000 GT); cintas (belting) no costado afetam defensas. (§2.3.7-2.3.9)",
+"fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19)"
 }
 ]
 }

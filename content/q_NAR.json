@@ -1700,6 +1700,910 @@
    },
    "fonte": "Miguens, Navegação: Ciência e Arte, v.1",
    "origem": "inedita"
+  },
+  {
+   "id": "I2-NAR-04.1-01",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "Segundo Miguens, a declinação magnética é o ângulo entre:",
+   "alts": {
+    "A": "O Norte da Agulha e o Norte Magnético.",
+    "B": "O Norte Verdadeiro e o Norte Magnético.",
+    "C": "O Norte Verdadeiro e o Norte da Agulha.",
+    "D": "A proa do navio e o Norte Verdadeiro.",
+    "E": "O Norte da giro e o Norte da agulha."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Isso é o desvio da agulha.",
+    "B": "Correta.",
+    "C": "É a soma algébrica Dec + Dag (variação da agulha).",
+    "D": "Isso é o rumo verdadeiro.",
+    "E": "Isso é o desvio da giro (Dgi) em relação ao verdadeiro, quando existe."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)",
+   "origem": "inedita",
+   "s": "NAR-04.1"
+  },
+  {
+   "id": "I2-NAR-04.1-02",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "O desvio da agulha magnética é o ângulo entre:",
+   "alts": {
+    "A": "Norte Verdadeiro e Norte Magnético.",
+    "B": "Norte Magnético e Norte da Agulha.",
+    "C": "Norte Verdadeiro e Norte da Agulha.",
+    "D": "Linha de fé e eixo do navio.",
+    "E": "Marcação verdadeira e marcação magnética."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Declinação.",
+    "B": "Correta.",
+    "C": "Seria a variação da agulha.",
+    "D": "A linha de fé deve estar alinhada com o eixo; isso é erro de montagem.",
+    "E": "Diferença é a declinação."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)",
+   "origem": "inedita",
+   "s": "NAR-04.1"
+  },
+  {
+   "id": "I2-NAR-04.1-03",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Em relação aos desvios da agulha magnética, é correto afirmar que:",
+   "alts": {
+    "A": "São constantes para todas as proas.",
+    "B": "Variam com a proa do navio e são lidos da tabela/curva de desvios.",
+    "C": "Dependem apenas da latitude.",
+    "D": "São iguais à declinação magnética.",
+    "E": "São eliminados por completo pela compensação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Variam com a proa.",
+    "B": "Correta.",
+    "C": "Dependem dos ferros do navio e corretores, não só da latitude.",
+    "D": "Conceitos diferentes.",
+    "E": "Normalmente não é possível anular por completo."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)",
+   "origem": "inedita",
+   "s": "NAR-04.1"
+  },
+  {
+   "id": "I2-NAR-04.1-04",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Qual das condições NÃO se aplica a um ponto distante escolhido para determinar desvios por marcações?",
+   "alts": {
+    "A": "Estar representado na carta.",
+    "B": "Ser bem visível e definido.",
+    "C": "Estar a pelo menos 6 milhas do navio.",
+    "D": "Estar a menos de 1 milha para aumentar a precisão.",
+    "E": "Ter marcação praticamente constante durante o giro."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "É exigido.",
+    "B": "É exigido.",
+    "C": "É exigido.",
+    "D": "Correta (incorreta como condição): quanto mais perto, mais a marcação varia durante o giro.",
+    "E": "É o objetivo da distância mínima."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)",
+   "origem": "inedita",
+   "s": "NAR-04.1"
+  },
+  {
+   "id": "I2-NAR-04.1-05",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Segundo Miguens, uma agulha magnética deve ser compensada sempre que os desvios excederem:",
+   "alts": {
+    "A": "1°.",
+    "B": "2°.",
+    "C": "3°.",
+    "D": "5°.",
+    "E": "10°."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Valor menor que a norma.",
+    "B": "Valor menor que a norma.",
+    "C": "Correta.",
+    "D": "Valor acima da norma.",
+    "E": "Valor acima da norma."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)",
+   "origem": "inedita",
+   "s": "NAR-04.1"
+  },
+  {
+   "id": "I2-NAR-04.2-01",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "Dec mg = 20°W; Rag = 085°; Dag = 5°E. Os valores de Rmg e Rv são, respectivamente:",
+   "alts": {
+    "A": "090° e 070°.",
+    "B": "080° e 060°.",
+    "C": "090° e 110°.",
+    "D": "065° e 045°.",
+    "E": "085° e 065°."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Rmg = 085+5 = 090; Rv = 090−20 = 070.",
+    "B": "Dag E foi subtraído.",
+    "C": "A Dec W foi somada em vez de subtraída.",
+    "D": "Ambos com sinal trocado.",
+    "E": "Dag foi ignorado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95) (exemplo Fig. 3.14)",
+   "origem": "inedita",
+   "s": "NAR-04.2"
+  },
+  {
+   "id": "I2-NAR-04.2-02",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 15°W; Rv = 075°; Dag = 3°E. O Rag é:",
+   "alts": {
+    "A": "087°.",
+    "B": "093°.",
+    "C": "063°.",
+    "D": "081°.",
+    "E": "090°."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Rmg = 075+15 = 090; Rag = 090−3 = 087.",
+    "B": "Dag com sinal trocado.",
+    "C": "Dec com sinal trocado.",
+    "D": "Dec ignorada e Dag trocado.",
+    "E": "É o Rmg; esqueceu o Dag."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95) (exemplo Fig. 3.15)",
+   "origem": "inedita",
+   "s": "NAR-04.2"
+  },
+  {
+   "id": "I2-NAR-04.2-03",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Comparação giro × agulha: Rmg = 135°, Rag = 135° → Dag; e Rmg = 180°, Rag = 183° → Dag. Respectivamente:",
+   "alts": {
+    "A": "0° e 3°W.",
+    "B": "0° e 3°E.",
+    "C": "3°E e 0°.",
+    "D": "0° e 183°W.",
+    "E": "135°E e 3°W."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Dag = Rmg − Rag: 0° e −3° (3°W).",
+    "B": "Sinal invertido no segundo.",
+    "C": "Valores trocados.",
+    "D": "Não é a conta.",
+    "E": "Não é a conta."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95) (exemplo, tabela de desvios)",
+   "origem": "inedita",
+   "s": "NAR-04.2"
+  },
+  {
+   "id": "I2-NAR-04.2-04",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Segundo Miguens, ao determinar desvios por comparação com a giro, deve-se verificar o Dgi:",
+   "alts": {
+    "A": "Somente antes das comparações.",
+    "B": "Antes e depois das comparações.",
+    "C": "Apenas se houver degaussing.",
+    "D": "Somente em latitudes altas.",
+    "E": "Nunca, pois a giro não tem erro."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "O texto exige também depois.",
+    "B": "Correta.",
+    "C": "Não depende do degaussing.",
+    "D": "Não é a condição citada.",
+    "E": "A giro pode ter Dgi."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)",
+   "origem": "inedita",
+   "s": "NAR-04.2"
+  },
+  {
+   "id": "P2012-19",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "prova": "PSCPP 2012 · Rosa · Q19 · 1,3 pt",
+   "dif": "difícil",
+   "enunciado": "Rv = 045°, Dec = 15°W, Dag = 2°E (nessa proa). Fora de giro, o navio deve governar na agulha pelo rumo:",
+   "alts": {
+    "A": "030°",
+    "B": "032°",
+    "C": "058°",
+    "D": "060°",
+    "E": "075°"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "É a marcação polar, não o rumo.",
+    "B": "Não corresponde a nenhuma combinação correta.",
+    "C": "Correta: Rmg = 045+15 = 060°; Rag = 060−2 = 058°.",
+    "D": "É o Rmg; esqueceu o Dag.",
+    "E": "Somou a marcação polar ao rumo."
+   },
+   "fonte": "Prova PSCPP 2012 · Rosa · Q19 · 1,3 pt",
+   "origem": "prova",
+   "s": "NAR-04.2"
+  },
+  {
+   "id": "I2-NAR-04.3-01",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 15°W; Dag (nessa proa) = 3°E. Dado o rumo verdadeiro = 120°, o rumo da agulha correspondente é:",
+   "alts": {
+    "A": "108°",
+    "B": "102°",
+    "C": "138°",
+    "D": "132°",
+    "E": "135°"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Ambos com sinal trocado.",
+    "B": "Declinação com sinal trocado.",
+    "C": "Desvio com sinal trocado.",
+    "D": "Correta. Rv 120° → Rmg = 135° (subtrai a Dec 15°W, sinal E+/W−) → Rag = 132° (subtrai o desvio 3°E).",
+    "E": "Desvio ignorado (Rmg em vez de Rag)."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-02",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 20°W; Dag (nessa proa) = 2°W. Dado o rumo verdadeiro = 250°, o rumo da agulha correspondente é:",
+   "alts": {
+    "A": "270°",
+    "B": "268°",
+    "C": "228°",
+    "D": "232°",
+    "E": "272°"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Desvio ignorado (Rmg em vez de Rag).",
+    "B": "Desvio com sinal trocado.",
+    "C": "Ambos com sinal trocado.",
+    "D": "Declinação com sinal trocado.",
+    "E": "Correta. Rv 250° → Rmg = 270° (subtrai a Dec 20°W, sinal E+/W−) → Rag = 272° (subtrai o desvio 2°W)."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-03",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 12°E; Dag (nessa proa) = 4°W. Dado o rumo verdadeiro = 045°, o rumo da agulha correspondente é:",
+   "alts": {
+    "A": "033°",
+    "B": "029°",
+    "C": "061°",
+    "D": "053°",
+    "E": "037°"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Desvio ignorado (Rmg em vez de Rag).",
+    "B": "Desvio com sinal trocado.",
+    "C": "Declinação com sinal trocado.",
+    "D": "Ambos com sinal trocado.",
+    "E": "Correta. Rv 045° → Rmg = 033° (subtrai a Dec 12°E, sinal E+/W−) → Rag = 037° (subtrai o desvio 4°W)."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-04",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 18°W; Dag (nessa proa) = 1°E. Dado o rumo verdadeiro = 330°, o rumo da agulha correspondente é:",
+   "alts": {
+    "A": "349°",
+    "B": "311°",
+    "C": "347°",
+    "D": "348°",
+    "E": "313°"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Desvio com sinal trocado.",
+    "B": "Declinação com sinal trocado.",
+    "C": "Correta. Rv 330° → Rmg = 348° (subtrai a Dec 18°W, sinal E+/W−) → Rag = 347° (subtrai o desvio 1°E).",
+    "D": "Desvio ignorado (Rmg em vez de Rag).",
+    "E": "Ambos com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-05",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 15°W; Dag (nessa proa) = 3°E. Dado o rumo da agulha = 087°, o rumo verdadeiro correspondente é:",
+   "alts": {
+    "A": "099°",
+    "B": "075°",
+    "C": "105°",
+    "D": "090°",
+    "E": "069°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Ambos com sinal trocado.",
+    "B": "Correta. Rag 087° → magnético = 090° (soma o desvio 3°E) → Rv = 075° (soma a Dec 15°W).",
+    "C": "Declinação com sinal trocado.",
+    "D": "Declinação ignorada (parou no magnético).",
+    "E": "Desvio com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-06",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 20°W; Dag (nessa proa) = 2°W. Dado o rumo da agulha = 200°, o rumo verdadeiro correspondente é:",
+   "alts": {
+    "A": "182°",
+    "B": "198°",
+    "C": "178°",
+    "D": "222°",
+    "E": "218°"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Desvio com sinal trocado.",
+    "B": "Declinação ignorada (parou no magnético).",
+    "C": "Correta. Rag 200° → magnético = 198° (soma o desvio 2°W) → Rv = 178° (soma a Dec 20°W).",
+    "D": "Ambos com sinal trocado.",
+    "E": "Declinação com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-07",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 10°E; Dag (nessa proa) = 5°E. Dado o rumo da agulha = 010°, o rumo verdadeiro correspondente é:",
+   "alts": {
+    "A": "355°",
+    "B": "015°",
+    "C": "002°",
+    "D": "025°",
+    "E": "005°"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Ambos com sinal trocado.",
+    "B": "Desvio com sinal trocado.",
+    "C": "Valor sem relação com o procedimento.",
+    "D": "Correta. Rag 010° → magnético = 015° (soma o desvio 5°E) → Rv = 025° (soma a Dec 10°E).",
+    "E": "Declinação com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-08",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 16°W; Dag (nessa proa) = 3°E. Dado o rumo da agulha = 355°, o rumo verdadeiro correspondente é:",
+   "alts": {
+    "A": "358°",
+    "B": "342°",
+    "C": "008°",
+    "D": "336°",
+    "E": "014°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Declinação ignorada (parou no magnético).",
+    "B": "Correta. Rag 355° → magnético = 358° (soma o desvio 3°E) → Rv = 342° (soma a Dec 16°W).",
+    "C": "Ambos com sinal trocado.",
+    "D": "Desvio com sinal trocado.",
+    "E": "Declinação com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-09",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 22°W; Dag (nessa proa) = 3°E. Dado a marcação verdadeira = 075°, a marcação da agulha correspondente é:",
+   "alts": {
+    "A": "056°",
+    "B": "050°",
+    "C": "097°",
+    "D": "100°",
+    "E": "094°"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Ambos com sinal trocado.",
+    "B": "Declinação com sinal trocado.",
+    "C": "Desvio ignorado (Rmg em vez de Rag).",
+    "D": "Desvio com sinal trocado.",
+    "E": "Correta. Mv 075° → Rmg = 097° (subtrai a Dec 22°W, sinal E+/W−) → Mag = 094° (subtrai o desvio 3°E)."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-10",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 14°W; Dag (nessa proa) = 2°W. Dado a marcação verdadeira = 310°, a marcação da agulha correspondente é:",
+   "alts": {
+    "A": "326°",
+    "B": "324°",
+    "C": "322°",
+    "D": "294°",
+    "E": "298°"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta. Mv 310° → Rmg = 324° (subtrai a Dec 14°W, sinal E+/W−) → Mag = 326° (subtrai o desvio 2°W).",
+    "B": "Desvio ignorado (Rmg em vez de Rag).",
+    "C": "Desvio com sinal trocado.",
+    "D": "Ambos com sinal trocado.",
+    "E": "Declinação com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-11",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 18°W; Dag (nessa proa) = 4°E. Dado a marcação da agulha = 160°, a marcação verdadeira correspondente é:",
+   "alts": {
+    "A": "138°",
+    "B": "146°",
+    "C": "174°",
+    "D": "164°",
+    "E": "182°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Desvio com sinal trocado.",
+    "B": "Correta. Mag 160° → magnético = 164° (soma o desvio 4°E) → Mv = 146° (soma a Dec 18°W).",
+    "C": "Ambos com sinal trocado.",
+    "D": "Declinação ignorada (parou no magnético).",
+    "E": "Declinação com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-12",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 20°W; Dag (nessa proa) = 3°W. Dado a marcação da agulha = 005°, a marcação verdadeira correspondente é:",
+   "alts": {
+    "A": "348°",
+    "B": "342°",
+    "C": "022°",
+    "D": "002°",
+    "E": "028°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Desvio com sinal trocado.",
+    "B": "Correta. Mag 005° → magnético = 002° (soma o desvio 3°W) → Mv = 342° (soma a Dec 20°W).",
+    "C": "Declinação com sinal trocado.",
+    "D": "Declinação ignorada (parou no magnético).",
+    "E": "Ambos com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-13",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 25°W; Dag (nessa proa) = 0,5°E. Dado o rumo verdadeiro = 090°, o rumo da agulha correspondente é:",
+   "alts": {
+    "A": "065,5°",
+    "B": "064,5°",
+    "C": "115°",
+    "D": "115,5°",
+    "E": "114,5°"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Ambos com sinal trocado.",
+    "B": "Declinação com sinal trocado.",
+    "C": "Desvio ignorado (Rmg em vez de Rag).",
+    "D": "Desvio com sinal trocado.",
+    "E": "Correta. Rv 090° → Rmg = 115° (subtrai a Dec 25°W, sinal E+/W−) → Rag = 114,5° (subtrai o desvio 0,5°E)."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-14",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 12°W; Dag (nessa proa) = 2°E. Dado o rumo da agulha = 270°, o rumo verdadeiro correspondente é:",
+   "alts": {
+    "A": "284°",
+    "B": "260°",
+    "C": "272°",
+    "D": "256°",
+    "E": "280°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Declinação com sinal trocado.",
+    "B": "Correta. Rag 270° → magnético = 272° (soma o desvio 2°E) → Rv = 260° (soma a Dec 12°W).",
+    "C": "Declinação ignorada (parou no magnético).",
+    "D": "Desvio com sinal trocado.",
+    "E": "Ambos com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-04.3-15",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Dec mg = 21°W; Dag (nessa proa) = 1,5°E. Dado a marcação da agulha = 225°, a marcação verdadeira correspondente é:",
+   "alts": {
+    "A": "205,5°",
+    "B": "202,5°",
+    "C": "226,5°",
+    "D": "247,5°",
+    "E": "244,5°"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta. Mag 225° → magnético = 226,5° (soma o desvio 1,5°E) → Mv = 205,5° (soma a Dec 21°W).",
+    "B": "Desvio com sinal trocado.",
+    "C": "Declinação ignorada (parou no magnético).",
+    "D": "Declinação com sinal trocado.",
+    "E": "Ambos com sinal trocado."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)",
+   "origem": "inedita",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "P2011-30",
+   "unidade": "NAR-04",
+   "disc": "NAR",
+   "prova": "PSCPP 2011 · Amarela · Q30 · 0,7 pt",
+   "dif": "difícil",
+   "enunciado": "Um navegante deseja navegar, em 2011, entre dois pontos e obtém na carta Rv = 152,5°. Dados: Dec mg (2007) = 16°10′W; variação anual 5′W; Dag = 2°E. Qual o Rag?",
+   "alts": {
+    "A": "138°",
+    "B": "154°",
+    "C": "167°",
+    "D": "169°",
+    "E": "171°"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Declinação com sinal trocado.",
+    "B": "Não corresponde ao procedimento correto.",
+    "C": "Correta: Dec 2011 = 16°10′ + 4×5′ = 16°30′W; Rmg = 152,5 + 16,5 = 169°; Rag = 169 − 2 = 167°.",
+    "D": "É o Rmg; esqueceu o Dag.",
+    "E": "Dag somado em vez de subtraído."
+   },
+   "fonte": "Prova PSCPP 2011 · Amarela · Q30 · 0,7 pt",
+   "origem": "prova",
+   "s": "NAR-04.3"
+  },
+  {
+   "id": "I2-NAR-05.1-01",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "Segundo Miguens, uma única linha de posição (LDP):",
+   "alts": {
+    "A": "Define a posição do navio.",
+    "B": "Contém a posição do navio, mas não a define.",
+    "C": "É suficiente para a navegação costeira.",
+    "D": "Substitui o ponto estimado.",
+    "E": "Equivale a duas marcações."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Não define.",
+    "B": "Correta.",
+    "C": "É necessário cruzar duas ou mais.",
+    "D": "Não substitui.",
+    "E": "Não."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)",
+   "origem": "inedita",
+   "s": "NAR-05.1"
+  },
+  {
+   "id": "I2-NAR-05.1-02",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Na observação sequencial de marcações a vários pontos, a prática mais usual recomenda observar primeiro:",
+   "alts": {
+    "A": "Os pontos pelo través.",
+    "B": "Os pontos próximos à proa ou à popa, e por último os do través, adotando a hora da última visada.",
+    "C": "Somente o mais distante.",
+    "D": "Os pontos pelo través, adotando a hora da última.",
+    "E": "Em qualquer ordem, sem se preocupar com a hora."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Marcações do través variam mais rápido; vão por último nesta prática.",
+    "B": "Correta.",
+    "C": "Pontos distantes aumentam o erro.",
+    "D": "Se o través for observado primeiro, a hora é a da primeira observação.",
+    "E": "A hora e a ordem importam."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146) (§4.5.5)",
+   "origem": "inedita",
+   "s": "NAR-05.1"
+  },
+  {
+   "id": "I2-NAR-05.1-03",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Na interseção de distâncias observam-se primeiro as do través e por último as de proa/popa. Qual hora se adota para a posição?",
+   "alts": {
+    "A": "A da primeira distância.",
+    "B": "A da última distância.",
+    "C": "A hora cheia mais próxima.",
+    "D": "A média.",
+    "E": "Qualquer uma."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Seria o caso inverso (proa/popa primeiro).",
+    "B": "Correta: é a LDP que varia mais rapidamente.",
+    "C": "Não é a regra.",
+    "D": "Não é a regra.",
+    "E": "Importa."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146) (§4.5.5)",
+   "origem": "inedita",
+   "s": "NAR-05.1"
+  },
+  {
+   "id": "I2-NAR-05.1-04",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Quanto às cartas para a navegação costeira, é correto afirmar:",
+   "alts": {
+    "A": "Usar cartas gerais de grandes trechos.",
+    "B": "Usar as cartas de maior escala disponíveis.",
+    "C": "Qualquer escala serve.",
+    "D": "Cartas de pequena escala têm mais detalhes.",
+    "E": "Basta o Roteiro, sem carta."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Faltam detalhes.",
+    "B": "Correta.",
+    "C": "Não.",
+    "D": "Pequena escala = menos detalhe.",
+    "E": "O Roteiro complementa a carta."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146) (§4.5.2)",
+   "origem": "inedita",
+   "s": "NAR-05.1"
+  },
+  {
+   "id": "I2-NAR-05.1-05",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Qual o efeito de escolher pontos de apoio muito distantes para determinar uma posição por marcações?",
+   "alts": {
+    "A": "Diminui o erro, pois a marcação varia pouco.",
+    "B": "Aumenta o erro linear decorrente do erro angular.",
+    "C": "Não há efeito.",
+    "D": "Aumenta a precisão por maior ângulo de cruzamento.",
+    "E": "Elimina a necessidade de identificação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Aumenta o erro na posição.",
+    "B": "Correta (Fig. 4.34).",
+    "C": "Há efeito.",
+    "D": "O erro linear cresce com a distância.",
+    "E": "A identificação continua necessária."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146) (§4.5.3)",
+   "origem": "inedita",
+   "s": "NAR-05.1"
+  },
+  {
+   "id": "I2-NAR-05.2-01",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "Segundo Miguens, uma posição estimada deve ser plotada, entre outras ocasiões:",
+   "alts": {
+    "A": "Apenas quando o navio chega ao porto.",
+    "B": "Em cada mudança de rumo e de velocidade e nas horas inteiras.",
+    "C": "Somente quando houver uma única LDP.",
+    "D": "Nunca na mudança de velocidade.",
+    "E": "Só à noite."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Não.",
+    "B": "Correta (regras 1, 2 e 3).",
+    "C": "A única LDP é uma das ocasiões, mas não a única.",
+    "D": "É uma das regras.",
+    "E": "Não."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165) (§5.3)",
+   "origem": "inedita",
+   "s": "NAR-05.2"
+  },
+  {
+   "id": "I2-NAR-05.2-02",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Qual afirmativa sobre avanço e atraso é correta?",
+   "alts": {
+    "A": "Há avanço quando velfd < velN.",
+    "B": "Há avanço quando velfd > velN e atraso quando velfd < velN.",
+    "C": "Avanço = caimento.",
+    "D": "Atraso depende apenas do rumo.",
+    "E": "Atraso ocorre quando a corrente é nula."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Invertido.",
+    "B": "Correta.",
+    "C": "São componentes distintas.",
+    "D": "Depende das velocidades.",
+    "E": "Com corrente nula, velfd = velN."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165) (§5.6)",
+   "origem": "inedita",
+   "s": "NAR-05.2"
+  },
+  {
+   "id": "I2-NAR-05.2-03",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O ângulo entre o rumo na superfície e o rumo no fundo é denominado:",
+   "alts": {
+    "A": "Declinação.",
+    "B": "Abatimento.",
+    "C": "Caimento.",
+    "D": "Desvio.",
+    "E": "Avanço."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Ângulo entre Norte Verdadeiro e Magnético.",
+    "B": "Correta.",
+    "C": "É uma distância.",
+    "D": "Ângulo entre Norte Magnético e da Agulha.",
+    "E": "É uma distância."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165) (§5.6)",
+   "origem": "inedita",
+   "s": "NAR-05.2"
+  },
+  {
+   "id": "I2-NAR-05.2-04",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A posição obtida aplicando, a partir de uma posição observada, o rumo e a distância no fundo é chamada:",
+   "alts": {
+    "A": "Estimada.",
+    "B": "Estimada corrigida.",
+    "C": "Carteada.",
+    "D": "Observada.",
+    "E": "Determinada."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Usa rumo e distância na superfície.",
+    "B": "Correta.",
+    "C": "É a posição prevista para horas futuras.",
+    "D": "É obtida por LDP.",
+    "E": "Idem."
+   },
+   "fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165) (§5.6)",
+   "origem": "inedita",
+   "s": "NAR-05.2"
+  },
+  {
+   "id": "P2012-25",
+   "unidade": "NAR-05",
+   "disc": "NAR",
+   "prova": "PSCPP 2012 · Rosa · Q25 · 1,3 pt",
+   "dif": "difícil",
+   "enunciado": "O NM navega com 18 nós na superfície; a corrente do Brasil de 2 nós está a favor. Entre A e B (80 mn), a duração e a leitura do odômetro (zerado em A) são:",
+   "alts": {
+    "A": "5 h e 90 mn.",
+    "B": "Cerca de 4 h 27 min e 80 mn.",
+    "C": "4 h e 72 mn.",
+    "D": "5 h e 80 mn.",
+    "E": "4 h e 90 mn."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Usa 16 kn no fundo, incoerente com corrente a favor.",
+    "B": "Ignora a corrente.",
+    "C": "Correta: velfd = 20 kn → 80/20 = 4 h; odômetro mede superfície: 18 × 4 = 72 mn.",
+    "D": "Mistura valores.",
+    "E": "Odômetro marcaria 72 e não 90."
+   },
+   "atencao": "Odômetro mede distância na superfície (velN × tempo); o tempo da travessia vem da velocidade no fundo.",
+   "fonte": "Prova PSCPP 2012 · Rosa · Q25 · 1,3 pt",
+   "origem": "prova",
+   "s": "NAR-05.2"
   }
  ]
 }

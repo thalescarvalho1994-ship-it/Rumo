@@ -1189,6 +1189,516 @@
 "frente": "Duas regras ao trabalhar na carta, e como medir uma distância.",
 "verso": "Só se traçam rumos e marcações verdadeiros, e só a lápis. Distância: com o compasso, na escala de latitudes, à altura da latitude média do trecho.",
 "fonte": "Miguens, Navegação v.1, Cap. 2, 2.7"
+},
+{
+"id": "v5.NAR-04.1-01",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "Como é constituída a agulha magnética?",
+"verso": "Rosa circular graduada 000°-360° com ímãs alinhados N-S, apoiada em estilete, flutuando em cuba com líquido (água e álcool ou destilado de petróleo), em suspensão cardan na bitácula. A linha de fé deve estar alinhada com a linha proa-popa.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-02",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "Vantagens da agulha magnética?",
+"verso": "Simples e independente de energia elétrica; quase sem manutenção; robusta; baixo custo.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-03",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "Limitações da agulha magnética?",
+"verso": "Busca o Norte Magnético (não o verdadeiro); afetada por material magnético e equipamentos elétricos; menos precisa e fácil que a giro; informação difícil de transmitir a outros sistemas; mais afetada por altas latitudes que a giro.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-04",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "Definição de declinação magnética (Dec mg).",
+"verso": "Ângulo entre o Norte Verdadeiro e o Norte Magnético no local (entre o meridiano verdadeiro e o magnético). Designada E ou W conforme o lado do meridiano verdadeiro em que está o magnético.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-05",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "Por que a declinação varia?",
+"verso": "Varia de local para local (irregularidade das linhas de força) e com o tempo (os polos magnéticos mudam de posição). Por isso a carta traz o valor e a variação anual.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-06",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "a",
+"frente": "O que são linhas isogônicas e agônicas?",
+"verso": "Isogônicas: unem pontos de mesma declinação. Agônicas: unem pontos de declinação nula.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-07",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "Definição de desvio da agulha (Dag).",
+"verso": "Ângulo entre o Norte Magnético e o Norte da Agulha. Causado pelos ferros do navio (não anulados por completo pela compensação).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-08",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "De que depende o desvio e por que muda com a proa?",
+"verso": "Dos ferros do navio, dos corretores e da orientação deles em relação ao campo terrestre. Por isso o desvio varia com a proa e é lido na curva/tabela de desvios.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-09",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "Quando compensar a agulha e onde se registram os desvios residuais?",
+"verso": "Sempre que os desvios excederem 3°. Registram-se na tabela e curva de desvios, transcritas no Certificado de Compensação da Agulha (modelo DHN-0108), obrigatório a bordo.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-10",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "Quais os 4 métodos para determinar desvios?",
+"verso": "1) comparação com a giro; 2) alinhamentos; 3) marcações de um ponto distante; 4) azimutes de astros. A operação chama-se “regulamento da agulha”.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-11",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "Cuidados ao determinar desvios.",
+"verso": "Ferros e circuitos em condições normais; se houver degaussing, duas tabelas (ligado/desligado); 3 a 4 min em cada proa; guinadas lentas; proas equidistantes (15°, 30° ou 45°); precisão 0,5° na determinação, grau inteiro na tabela; cópia da tabela junto à agulha.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.1-12",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.1",
+"p": "b",
+"frente": "Ponto distante: que condições o objeto deve satisfazer?",
+"verso": "Bem visível e definido; representado na carta; distância mínima de 6 milhas (marcação praticamente constante: giro de ~100 m de raio varia menos de 0,5°).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 75-83)"
+},
+{
+"id": "v5.NAR-04.2-01",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "Que valores se plotam na carta?",
+"verso": "Somente marcações e rumos verdadeiros (Rv, Mv).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-02",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "Que precisão usar nos problemas de conversão?",
+"verso": "Aproximar declinação, desvio, rumos e marcações a 0,5° (meio grau).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-03",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "Regra de conversão Rv → Rag (com Dec W e Dag E)?",
+"verso": "Rmg = Rv + Dec W (ou − Dec E); Rag = Rmg − Dag E (ou + Dag W). Ex.: Rv 075° + 15°W = Rmg 090°; − 3°E = Rag 087°.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-04",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "Regra de conversão Rag → Rv?",
+"verso": "Rag + Dag(E+, W−) = Rmg; Rmg + Dec(E+, W−) = Rv. Ex.: Rag 085° + 5°E = 090°; 090° − 20°W = Rv 070°.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-05",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "O que é a “calunga”?",
+"verso": "Diagrama (N verdadeiro, N magnético, N da agulha, com Dec e Dag desenhados) usado para resolver cada conversão evitando erros de sinal.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-06",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "a",
+"frente": "Como atualizar a declinação da carta ao ano da navegação?",
+"verso": "A carta dá a Dec de um ano e a variação anual: corrige-se Dec = Dec₀ ± (anos × variação anual), com atenção ao sentido (W aumentando soma, etc.).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-07",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "b",
+"frente": "Dgi: o que é e quando considerar?",
+"verso": "Desvio da giro: erro em relação ao Norte Verdadeiro. Deve ser verificado antes e depois das comparações para determinar desvios da agulha; se existir, deve ser considerado.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-08",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "b",
+"frente": "Como obter a tabela de Rgi para comparar giro e agulha?",
+"verso": "Rgi = Rmg + Dec (com Dgi = 0). Ex.: Dec 20°W → Rmg 000°=Rgi 340°; 045°=025°; 090°=070°.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-09",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "b",
+"frente": "Como calcular o desvio por comparação com a giro?",
+"verso": "Dag = Rmg − Rag. Ex.: Rmg 000°, Rag 002° → Dag 2°W; Rmg 045°, Rag 044° → Dag 1°E.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-10",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "b",
+"frente": "Desvio por alinhamento: procedimento?",
+"verso": "Tira-se da carta a Mv do alinhamento, converte-se em Mmg com a Dec; cruza-se o alinhamento em proas equidistantes e compara-se Mmg com Mag.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.2-11",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.2",
+"p": "b",
+"frente": "Bússola sem círculo azimutal: como determinar desvios?",
+"verso": "Governando rigorosamente em vários alinhamentos de direção conhecida na carta, idealmente N-S, E-W e quadrantais; compara-se Rag com a direção magnética do alinhamento.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 (PDF 83-95)"
+},
+{
+"id": "v5.NAR-04.3-01",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Roteiro de 4 passos para qualquer conversão.",
+"verso": "1) Desenhe a calunga. 2) Atualize a Dec ao ano (Dec₀ ± anos × var. anual). 3) Aplique Dec e Dag na ordem do sentido. 4) Aproxime a 0,5°.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-04.3-02",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Mnemônico dos sinais (E/W).",
+"verso": "Aplicando Dec e Dag de agulha para verdadeiro: Leste soma, Oeste subtrai. Em sentido contrário (verdadeiro para agulha) inverte-se.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-04.3-03",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Erro típico: parar no Rmg.",
+"verso": "Esquecer o desvio devolve o Rmg (magnético) e não o Rag. Conferir sempre se a pergunta é Rag ou Rmg.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-04.3-04",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Erro típico: Dec do ano da carta.",
+"verso": "Atualizar a declinação da data da carta para o ano da navegação. 2011 q30: 16°10′W (2007) + 4×5′ = 16°30′W.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-04.3-05",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Rv 152,5°, Dec 16,5°W, Dag 2°E: Rag?",
+"verso": "Rmg = 169°; Rag = 167° (2011 q30).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-04.3-06",
+"disc": "NAR",
+"unidade": "NAR-04",
+"s": "NAR-04.3",
+"p": "a",
+"frente": "Rv 045°, Dec 15°W, Dag 2°E: Rag?",
+"verso": "Rmg = 060°; Rag = 058° (2012 q19).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 3 §3.2.5 (PDF 86-88): regra Rv = Rag + Dag + Dec (E +, W −)"
+},
+{
+"id": "v5.NAR-05.1-01",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Uma LDP define a posição?",
+"verso": "Não: contém a posição do navio, mas não a define. É preciso cruzar duas ou mais LDP.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-02",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Por que se aceitam LDP não simultâneas como simultâneas?",
+"verso": "Porque a bordo há geralmente um observador; esforço para minimizar o intervalo entre observações.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-03",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Fatores para escolher o método de posição.",
+"verso": "Meios disponíveis; precisão requerida (depende da distância ao perigo); número de pontos notáveis disponíveis na carta (visuais ou no radar).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-04",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Planejamento da derrota: itens principais.",
+"verso": "Selecionar cartas e publicações; verificar atualização (Avisos aos Navegantes); estudar a área (auxílios, perigos, correntes, marés, portos alternativos); traçar nas cartas; rumos, distâncias, velocidade de avanço (SOA) e ETA; hora de nascer/pôr do Sol e Lua; ponderar o afastamento da costa.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-05",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Execução da derrota costeira: intervalo e LDP.",
+"verso": "Posições a cada 10-30 min em média; LDP visuais (alinhamentos, marcações, distâncias por ângulo vertical, segmentos capazes), eletrônicas (radar, GPS) e profundidade (ecobatímetro).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-06",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "a",
+"frente": "Que cartas usar na navegação costeira?",
+"verso": "Sempre as de maior escala existentes. Não usar cartas gerais ou de grandes trechos (falta de detalhe). Complementar com Roteiro, Lista de Faróis, Cartas-Piloto, Cartas de Correntes de Maré.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-07",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "b",
+"frente": "Qual a ordem de observação de marcações?",
+"verso": "Primeiro objetos próximos à proa ou popa (marcação varia pouco); por último os do través (variam mais rápido). A hora é a da última visada.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-08",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "b",
+"frente": "Variante: observar primeiro o través.",
+"verso": "Adota-se a hora da primeira observação. Regra geral: hora e odômetro da LDP que varia mais rapidamente.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-09",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "b",
+"frente": "Ordem na interseção de distâncias?",
+"verso": "Distâncias à proa/popa variam rápido; ao través, devagar. Observar primeiro o través e depois proa/popa (hora da última), ou o inverso (hora da primeira).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-10",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "b",
+"frente": "Cuidados na escolha dos pontos de apoio.",
+"verso": "Identificação correta na carta e no terreno (cuidado com construções recentes); evitar pontos muito distantes (erro angular vira erro linear maior); preferir mais próximos.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.1-11",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.1",
+"p": "b",
+"frente": "Para que comparar o ponto observado com o estimado?",
+"verso": "Determinar os elementos da corrente (rumo e velocidade) e corrigir rumo e velocidade para voltar à derrota planejada.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 4 (PDF 120-146)"
+},
+{
+"id": "v5.NAR-05.2-01",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "a",
+"frente": "As 6 regras da navegação estimada.",
+"verso": "1) hora inteira (e meia hora); 2) mudança de rumo; 3) mudança de velocidade; 4) ao obter posição determinada; 5) ao obter uma única LDP; 6) nova linha de rumo e plotagem a partir de cada posição determinada.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-02",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "a",
+"frente": "Ajusta-se plotagem estimada com uma única LDP?",
+"verso": "Não. E uma LDP cruzando linha de rumo não é posição determinada (linha de rumo não é LDP).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-03",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "a",
+"frente": "Frequência da estimada: depende de quê?",
+"verso": "Da escala da carta e do tipo de navegação; em águas restritas, intervalos menores que 1 h ou ½ h.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-04",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "a",
+"frente": "Fatores que influenciam a posição estimada.",
+"verso": "Correntes marítimas e de maré; vento; estado do mar; mau governo; diferenças de rpm entre eixos; pequenas diferenças de velocidade; banda e trim; desvio da agulha mal determinado.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-05",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "a",
+"frente": "O que a prática chama de “corrente”?",
+"verso": "A resultante de todos esses fatores sobre o movimento do navio.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-06",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Velocidade do navio × velocidade no fundo.",
+"verso": "Velocidade do navio (velN): distância percorrida em 1 h na superfície. Velocidade no fundo (velfd): em relação ao fundo; resultante com a velocidade da corrente.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-07",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Abatimento.",
+"verso": "Ângulo entre o rumo na superfície (RN) e o rumo no fundo (Rfd), contado para BE ou BB a partir de RN.",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-08",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Avanço, atraso e caimento.",
+"verso": "Avanço (ou atraso): rebatimento do ponto estimado sobre o rumo no fundo; há avanço se velfd > velN, atraso se velfd < velN. Caimento: corda do arco do rebatimento. velcor = caimento + avanço (vetorialmente).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-09",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Posição estimada × estimada corrigida × carteada.",
+"verso": "Estimada: a partir de uma observada, com rumo e distância na superfície. Corrigida: com rumo e distância no fundo. Carteada: posição futura prevista (traço cortando o rumo, com a hora).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-10",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Os 3 vetores do triângulo de corrente.",
+"verso": "Fundo (Rfd, velfd), superfície (RN, velN) e corrente (Rcor, velcor).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
+},
+{
+"id": "v5.NAR-05.2-11",
+"disc": "NAR",
+"unidade": "NAR-05",
+"s": "NAR-05.2",
+"p": "b",
+"frente": "Exemplo: 18 nós de superfície + 2 nós de corrente a favor, 80 mn.",
+"verso": "velfd = 20 kn → 4 h; odômetro (superfície) marca 18 × 4 = 72 mn (2012 q25).",
+"fonte": "Miguens, Navegação: A Ciência e a Arte, v.1, Cap. 5 (PDF 157-165)"
 }
 ]
 }

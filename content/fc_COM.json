@@ -219,6 +219,186 @@
 "frente": "Como pedir permissão sem usar “Can I…?” ou “May I…?”",
 "verso": "“QUESTION. Do I have permission to enter the fairway?” A resposta: “ANSWER. You have permission to enter the fairway.”",
 "fonte": "IMO SMCP (Res. A.918(22)), General 18.1 e 18.2"
+},
+{
+"id": "v5.COM-01.2-01",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Quais os 8 Message Markers do SMCP?",
+"verso": "Instruction, Advice, Warning, Information, Question, Answer, Request, Intention. (General §3)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-02",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como responder a uma pergunta afirmativa ou negativa?",
+"verso": "“Yes …” ou “No …” seguido da frase completa. Se a informação não está disponível: “Stand by” + intervalo de tempo. Se não pode ser obtida: “No information.” (§4)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-03",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como responder a uma Instruction ou Advice?",
+"verso": "Afirmativo: “I will/can …”; negativo: “I will not/cannot …” + a instrução em palavras. Ex.: “Do not overtake the vessel North of you” → “I will not overtake the vessel North of me.” (§4.5)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-04",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Sinais de socorro, urgência e segurança?",
+"verso": "MAYDAY (socorro), PAN PAN (urgência), SECURITE (segurança). (§5)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-05",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como fazer uma correção?",
+"verso": "“Mistake …” seguido de “Correction …” + a parte corrigida. Ex.: “My present speed is 14 knots – mistake. Correction, my present speed is 12, one-two, knots.” (§7)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-06",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como usar “Repeat”?",
+"verso": "Para salvaguardar parte importante da mensagem: “Repeat …” + a parte. Para mensagem não ouvida: “Say again (please).” (§9)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-07",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como falar números e ordens de leme?",
+"verso": "Números dígito a dígito (“one-five-zero”). Exceção: ângulos de leme em ordens são ditos como “fifteen”, “twenty”. (§10)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-08",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Como informar posição relacionada a uma marca?",
+"verso": "Marcação em 360° a partir do norte verdadeiro e DA marca para a posição. Ex.: “Your position bearing 137 degrees from Big Head lighthouse distance 2.4 nautical miles.” (§11.2)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-09",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "a",
+"frente": "Distâncias, velocidade e hora no SMCP?",
+"verso": "Distâncias em milhas náuticas ou cabos (unidade sempre dita). Velocidade em nós: sem notação = velocidade na água; “ground speed” = sobre o fundo. Hora em UTC (24 h); se local, dizer claramente. (§14-16)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-10",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Palavras ambíguas: may, might, should, could — o que dizer?",
+"verso": "May → “QUESTION. Do I have permission to …?” / “ANSWER. You have permission to …”. Might → “INTENTION. I will …”. Should → “ADVICE. …”. Could → “WARNING. You are running into danger.” (§18.1)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-11",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Palavra “can” em pedidos de permissão?",
+"verso": "Se se pede permissão, usar “QUESTION. Do I have permission to …?” e não “Can I …?”. (§18.2)",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-12",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Glossário: “stand on”, “give way”, “close up”, “drop back”?",
+"verso": "Stand on: manter rumo e velocidade. Give way: manter-se fora do caminho de outro. Close up: diminuir a distância ao navio à frente aumentando a própria velocidade. Drop back: aumentar a distância reduzindo a velocidade.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-13",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Glossário: “boarding speed” e “boarding arrangements”?",
+"verso": "Boarding speed: velocidade ajustada à da lancha do prático para embarque/desembarque seguro. Boarding arrangements: todo o equipamento (escada de quebra-peito, escada de portaló, guincho) para transferência segura do prático.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-14",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Glossário: “course”, “heading”, “track”, “course made good”?",
+"verso": "Course: direção pretendida na água. Heading: direção da proa em graus no sentido horário a partir do norte. Track: caminho seguido ou a seguir. Course made good: o rumo sobre o fundo, após correntes, marés e deriva.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-15",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Glossário: “air draft”, “draught”, “leeway”?",
+"verso": "Air draft: altura da linha-d’água ao ponto mais alto. Draught: profundidade em que o navio flutua. Leeway: deriva lateral a sotavento do rumo desejado.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-16",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Glossário: “cable”, “safe speed”, “waypoint”?",
+"verso": "Cable (medida): 100 braças ou 1/10 de milha. Safe speed: permite ação eficaz e parar a distância apropriada. Waypoint: posição por onde passar ou alterar rumo, segundo o plano de viagem.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-17",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Termos VTS: fairway, fairway speed, receiving point, reporting point?",
+"verso": "Fairway: parte navegável da via. Fairway speed: velocidade obrigatória no fairway. Receiving point: marca onde começa procedimento obrigatório de entrada/trânsito/escolta. Reporting point: ponto onde o navio deve reportar sua posição ao VTS.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
+},
+{
+"id": "v5.COM-01.2-18",
+"disc": "COM",
+"unidade": "COM-01",
+"s": "COM-01.2",
+"p": "b",
+"frente": "Termos VTS: reference line, traffic clearance, TSS, ITZ, manoeuvring speed?",
+"verso": "Reference line: linha nas telas do VTS separando o fairway de entrada e de saída. Traffic clearance: autorização do VTS. TSS: esquema de separação de tráfego. ITZ: zona de tráfego costeiro. Manoeuvring speed: velocidade reduzida que pode exigir máquinas a curto aviso.",
+"fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26)"
 }
 ]
 }
