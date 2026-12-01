@@ -442,7 +442,7 @@ const feitoH=s=>{if(done(s))return s.horas;if(!s.partes)return 0;const tot=s.par
 const horas=xs=>({total:xs.reduce((a,s)=>a+s.horas,0),feito:xs.reduce((a,s)=>a+feitoH(s),0)});
 function proximaParaAdiantar(dia,all){
   const hoje=new Set(tarefasDoDia(dia,all).map(s=>s.id));
-  return all.filter(s=>!done(s)&&!hoje.has(s.id)&&(s.tipo==='bloco'||s.tipo==='ingles')&&s.data>dia)
+  return all.filter(s=>!done(s)&&!hoje.has(s.id)&&(s.tipo==='bloco'||s.tipo==='ingles'||s.tipo==='revisao')&&!/^RES/.test(s.id)&&!(s.aula&&String(s.aula.cod).includes('◆'))&&s.data>dia)
             .sort((a,b)=>a.data<b.data?-1:a.data>b.data?1:a.ordem-b.ordem)[0];
 }
 
