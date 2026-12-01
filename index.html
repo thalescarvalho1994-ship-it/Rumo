@@ -374,7 +374,7 @@ const C={plano:null,q:{},fc:{}}; const U={};
 let db=null,uid=null,canEdit=false,downloads=null,sample=null,ready=false,dbOk=false;
 let tab='hoje';
 const ui={dia:null,open:{},filtro:'todos',busca:'',atv:'questoes',qf:{disc:'todas',origem:'todas',status:'todas'},qIdx:0,qSel:null,qDone:false,qStart:Date.now(),motivo:null,qOnly:null,
-  sim:null,fcFlip:false,fcDeck:'todos',fcSeed:0,notaCode:null,calMes:null,semanaAberta:true,atrAberta:false,gen:{}};
+  sim:null,fcFlip:false,fcDeck:'todos',fcSeed:0,notaCode:null,calMes:null,semanaAberta:true,concAberta:false,atrAberta:false,gen:{}};
 const scroller=()=>document.getElementById('scroller');
 const toTop=()=>scroller().scrollTo(0,0);
 
@@ -655,7 +655,8 @@ function viewHoje(){
   const semAtual=Math.max(1,semanaDe(dia)); const daSemana=all.filter(s=>s.semana===semAtual);
   const origem=s=>s.puxada||s.data;
   const venc=dia===hoje?doDia.filter(s=>!done(s)&&origem(s)<hoje):[];
-  const proprias=doDia.filter(s=>!venc.includes(s));
+  const propriasTodas=doDia.filter(s=>!venc.includes(s));
+  const proprias=propriasTodas.filter(s=>statusOf(s)!=='concluido'), feitasDia=propriasTodas.filter(s=>statusOf(s)==='concluido');
   const late=[...all.filter(s=>statusOf(s)==='atrasado'),...venc].sort((a,b)=>a.data<b.data?-1:1);
   const recs=all.filter(aRecuperar).sort((a,b)=>a.data<b.data?-1:1);
   const t=timer(),run=t.estado==='rodando',paused=t.estado==='pausado',pomo=t.modo==='pomodoro';
@@ -683,9 +684,10 @@ function viewHoje(){
     <div class="chips3"><div class="stat"><b>${fmtHM(liquidoDia(hoje))}</b><span>líquido hoje</span></div><div class="stat"><b>${fmtHM(liquidoSemana(hoje))}</b><span>na semana · meta ${metaH} h</span></div><div class="stat"><b>${due}</b><span>cartões hoje</span></div></div>
    </section></div></div><div class="hr">
   <div class="sec" style="margin-top:6px"><h2>${dia===hoje?'Hoje':'Neste dia'}</h2></div>
-  <div class="list">${proprias.length?proprias.map(taskCard).join(''):`<div class="card empty-state">${ic('anchor')}<br>${emptyDia}.</div>`}
+  <div class="list">${proprias.length?proprias.map(taskCard).join(''):`<div class="card empty-state">${ic('anchor')}<br>${feitasDia.length?'Tudo do dia concluído.':emptyDia+'.'}</div>`}
    ${prox?`<button class="adiantar" data-act="puxar" data-id="${esc(prox.id)}">${ic('fast-forward')}<span style="flex:1"><b>Adiantar: ${esc(codigoSess(prox))}</b><br><span style="font-size:12.5px;color:var(--muted)">${esc(titulo(prox))} · sugerida para ${ddmm(prox.data)} · ${hfmt(prox.horas)}</span></span>${ic('plus')}</button>`:''}</div>
   ${late.length?`<div class="sec"><h2 style="color:var(--late)">Atrasadas (${late.length}) · ${hfmt(horas(late).total-horas(late).feito)}</h2><span class="secbtns"><button class="act" data-act="togatr">${ui.atrAberta?'Recolher':'Ver lista'}</button><button class="act" data-act="redist">Redistribuir</button></span></div>${ui.atrAberta?`<div class="list">${late.map(taskCard).join('')}</div>`:`<button class="card latesum" data-act="togatr">${[...new Set(late.map(s=>s.unidade||s.disc))].slice(0,8).map(esc).join(' · ')}${late.length>8?' …':''}</button>`}`:''}
+  ${feitasDia.length?`<div class="sec"><h2>Concluídas (${feitasDia.length})</h2><span class="secbtns"><button class="act" data-act="togconc">${ui.concAberta?'Recolher':'Ver lista'}</button></span></div>${ui.concAberta?`<div class="list">${feitasDia.map(taskCard).join('')}</div>`:''}`:''}
   <div class="sec"><h2>Meta da semana ${semAtual}</h2><span class="secbtns">${recs.length?`<button class="act warnchip" data-act="recvlist" aria-label="${recs.length} para recuperar no fim de semana">${WARN(16)}</button>`:''}<button class="act" data-act="togsem">${ui.semanaAberta?'Recolher':'Ver tudo'}</button></span></div>
   <div class="card" style="padding:0">${ui.semanaAberta?(daSemana.length?semanaPorDia(daSemana):'<div class="empty-state">Sem meta nesta semana.</div>'):`<div class="weekrow">${hfmt(hs.feito)} de ${hfmt(hs.total)} feitos</div>`}</div>
   <div class="sec"><h2>Revisão espaçada</h2></div>
@@ -1085,6 +1087,7 @@ document.addEventListener('click',async e=>{
    case 'zerar': {if(!confirm('Apagar todo o seu progresso (tarefas, respostas, cartões, cronômetro, anotações) e começar do zero? As configurações ficam.'))break;
      for(const k of Object.keys(U)){if(k==='settings')continue;delete U[k];if(dbOk){const ref=db.doc(`data/users/${uid}/${k}`);try{ref.delete?await ref.delete():await ref.set({});}catch(e){try{await ref.set({});}catch(e2){}}}}
      for(const k in BOATX)delete BOATX[k];closeSheet();tab='hoje';ui.dia=null;toTop();render();toast('Progresso zerado. Bons estudos!');break;}
+   case 'togconc': ui.concAberta=!ui.concAberta; render(true); break;
    case 'togsem': ui.semanaAberta=!ui.semanaAberta; render(true); break;
    case 'togatr': ui.atrAberta=!ui.atrAberta; render(true); break;
    case 'tpart': {const s=sessoes().find(x=>x.id===id),k=t.dataset.p,em=new Date().toISOString();if(!s)break;
