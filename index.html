@@ -671,7 +671,7 @@ function viewHoje(){
   const tarefaAtual=t.tarefa?all.find(s=>s.id===t.tarefa):null;
   return header(dia===hoje?'Hoje':ddmm(dia),label.charAt(0).toUpperCase()+label.slice(1),daynav,true)+`
   <div class="hoje2"><div class="hl"><div class="grid2">
-   <section class="card hero" aria-label="Progresso">${voyage('Dia',horas(proprias),emptyDia)}${voyage(`Semana ${semAtual}${antes?' (adiantando)':''}`,hs,'Sem meta nesta semana')}</section>
+   <section class="card hero" aria-label="Progresso">${voyage('Dia',horas(propriasTodas.filter(s=>origem(s)>=dia)),emptyDia)}${voyage(`Semana ${semAtual}${antes?' (adiantando)':''}`,hs,'Sem meta nesta semana')}</section>
    <section class="card timer" aria-label="Cronômetro">
     <div class="trow"><div style="display:flex;align-items:center;gap:12px">${tic('cronometro','cron')}<div><div class="clock mono" id="clock">${fmtClock(pomo?target-elapsed():elapsed())}</div>
      <div class="tasklabel">${pomo?(t.fase==='descanso'?'Descanso':'Foco')+` · ${settings().pomEstudo}/${settings().pomDescanso} min`:'Cronômetro livre'}${tarefaAtual?` · ${esc(codigoSess(tarefaAtual))}`:''}${outro?' · rodando em outro aparelho':''}</div></div></div>
