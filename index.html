@@ -56,6 +56,14 @@ html.gapb{--safe-b:0px}
 nav.tabs{display:none!important;flex:none;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:4px 4px max(6px,var(--safe-b))}
 nav.tabs button{background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--muted);min-height:52px;justify-content:center;border-radius:12px}
 nav.tabs button svg{width:23px;height:23px}
+.erow{display:flex;gap:8px;padding:9px 14px 9px 18px;border-top:1px solid var(--line2);align-items:flex-start;font-size:13.5px;line-height:1.35}
+.erow.g{background:var(--card2);font-weight:700;padding-left:14px}
+.erow .en{flex:none;width:46px;color:var(--muted);font-size:12px;padding-top:2px}
+.erow .et{flex:1;min-width:0}
+.ech{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px;align-items:center}
+.egap{font-size:12px;font-weight:700}
+.uchip{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;padding:3px 7px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--muted);min-height:24px}
+.uchip.ok{border-color:var(--ok);color:var(--ok)}.uchip.and{border-color:var(--neonB);color:var(--neonB)}.uchip.par{border-style:dashed}
 .tic{width:26px;height:26px;object-fit:contain;flex:none;opacity:.62;filter:saturate(.8);transition:opacity .15s,transform .15s}
 [aria-current="page"] .tic{opacity:1;filter:drop-shadow(0 0 6px rgba(0,194,255,.7));transform:scale(1.08)}
 nav.tabs button .tic{width:28px;height:28px}
@@ -370,7 +378,7 @@ const monthKey=s=>s.slice(0,7);
 const hfmt=h=>h<1?Math.round(h*60)+' min':(Number.isInteger(h)?h:h.toFixed(1).replace('.',','))+' h';
 
 /* ---------- estado ---------- */
-const C={plano:null,q:{},fc:{}}; const U={};
+const C={plano:null,edital:null,q:{},fc:{}}; const U={};
 let db=null,uid=null,canEdit=false,downloads=null,sample=null,ready=false,dbOk=false;
 let tab='hoje';
 const ui={dia:null,open:{},filtro:'todos',busca:'',atv:'questoes',qf:{disc:'todas',origem:'todas',status:'todas'},qIdx:0,qSel:null,qDone:false,qStart:Date.now(),motivo:null,qOnly:null,
@@ -695,25 +703,76 @@ function viewHoje(){
 }
 
 /* ---------- ASSUNTOS ---------- */
+const MATLBL={ok:'no projeto',arq:'com você',falta:'✖ falta'};
+const refsFmt=r=>String(r||'').split(',').filter(Boolean).map(x=>x.replace(':',' ')).join(', ')||'—';
+const uAll=()=>C.edital?C.edital.unidades:(C.plano?.unidades||[]);
+const uAny=c=>{const p=unidade(c),e=C.edital?.unidades.find(x=>x.codigo===c);
+  if(!e) return p||null;
+  if(p) return {...p,material:e.material};
+  return {codigo:e.codigo,disc:e.disc,titulo:e.titulo,anexo:'2-A '+refsFmt(e.refs),nivel:e.nivel,idioma:e.idioma,material:e.material,foco:e.foco,caiu:e.caiu,sem:e.sem,futura:true,sessoes:e.sess.map((r,i)=>({n:i+1,de:e.sess.length,ref:r}))};};
+const uStat=cod=>{const ss=sessoes().filter(s=>s.tipo==='bloco'&&s.unidade===cod); if(!ss.length) return 'fut';
+  const d=ss.filter(done).length; return d===ss.length?'ok':(d>0||ss.some(s=>statusOf(s)==='andamento'))?'and':'pen';};
 function viewAssuntos(){
+  const mode=ui.assMode||'plano';
+  const head=header('Assuntos',mode==='plano'?'Disciplina → Unidade → Sessão':'Edital (2-A) → unidades que cobrem cada tópico')+
+   `<div class="filters" role="group" aria-label="Visão">${[['plano','Plano por matéria'],['edital','Edital e bibliografia']].map(([k,l])=>`<button class="fchip" aria-pressed="${mode===k}" data-act="amode" data-v="${k}">${l}</button>`).join('')}</div>
+   <div class="search">${ic('search')}<input type="search" id="busca" placeholder="Código, palavra-chave ou assunto" value="${esc(ui.busca)}" aria-label="Buscar"></div>`;
+  return mode==='edital'?viewEdital(head):viewPlanoAss(head);
+}
+function viewPlanoAss(h){
   const q=ui.busca.toLowerCase(),all=sessoes().filter(s=>s.tipo==='bloco');
   const match=s=>{const u=unidade(s.unidade);const st=statusOf(s);
     return (!q||(s.id+' '+u.titulo+' '+s.ref+' '+u.foco).toLowerCase().includes(q))&&
       (ui.filtro==='todos'||(ui.filtro==='pendentes'&&['pendente','atrasado'].includes(st))||(ui.filtro==='andamento'&&st==='andamento')||(ui.filtro==='concluidos'&&st==='concluido'));};
-  let h=header('Assuntos','Disciplina → Unidade → Sessão')+`
-  <div class="search">${ic('search')}<input type="search" id="busca" placeholder="Código, palavra-chave ou assunto" value="${esc(ui.busca)}" aria-label="Buscar"></div>
-  <div class="filters" role="group" aria-label="Filtro">${[['todos','Todos'],['pendentes','Pendentes'],['andamento','Estudando'],['concluidos','Concluídos']].map(([k,l])=>`<button class="fchip" aria-pressed="${ui.filtro===k}" data-act="filtro" data-v="${k}">${l}</button>`).join('')}</div>`;
+  h+=`<div class="filters" role="group" aria-label="Filtro">${[['todos','Todos'],['pendentes','Pendentes'],['andamento','Estudando'],['concluidos','Concluídos']].map(([k,l])=>`<button class="fchip" aria-pressed="${ui.filtro===k}" data-act="filtro" data-v="${k}">${l}</button>`).join('')}</div>`;
   for(const d of DISC_ORDER){ if(d==='ING') continue;
-    const us=C.plano.unidades.filter(u=>u.disc===d), ss=all.filter(s=>s.disc===d), shown=ss.filter(match);
-    if((q||ui.filtro!=='todos')&&!shown.length) continue;
+    const us=uAll().filter(u=>u.disc===d), ss=all.filter(s=>s.disc===d), shown=ss.filter(match);
+    const fut=us.filter(u=>!ss.some(s=>s.unidade===u.codigo)&&['todos','pendentes'].includes(ui.filtro)&&(!q||(u.codigo+' '+u.titulo+' '+(u.foco||'')+' '+(u.sess||[]).join(' ')).toLowerCase().includes(q)));
+    if((q||ui.filtro!=='todos')&&!shown.length&&!fut.length) continue;
     const hh=horas(ss),pct=hh.total?Math.round(100*hh.feito/hh.total):0,open=ui.open[d]||!!q;
     h+=`<section class="card disc"><button class="dhead" aria-expanded="${open}" data-act="exp" data-v="${d}"><span class="dot" style="width:12px;height:12px;background:var(--${d})"></span>
-     <span class="n"><b>${esc(discNome(d))}</b><span>${ss.length?`${ss.filter(done).length}/${ss.length} sessões no plano · ${pct}%`:'Nada no plano'}</span><span class="prog"><i style="width:${pct}%;background:var(--${d})"></i></span></span>${ic('chevron-right','class="chev"')}</button>`;
-    if(open){ for(const u of us){ const su=shown.filter(s=>s.unidade===u.codigo); if(!su.length) continue; const ud=ss.filter(s=>s.unidade===u.codigo);
+     <span class="n"><b>${esc(discNome(d))}</b><span>${us.length} unidades${ss.length?` · ${ss.filter(done).length}/${ss.length} sessões geradas feitas · ${pct}%`:' · nenhuma sessão gerada ainda'}</span><span class="prog"><i style="width:${pct}%;background:var(--${d})"></i></span></span>${ic('chevron-right','class="chev"')}</button>`;
+    if(open){ for(const u of us){ const su=shown.filter(s=>s.unidade===u.codigo); const ud=ss.filter(s=>s.unidade===u.codigo);
+        if(!ud.length){ if(!fut.includes(u)) continue;
+          h+=`<div class="mod"><button class="dhead" data-act="unit" data-v="${u.codigo}" style="padding-left:22px"><span class="n"><b class="mono" style="font-size:13px">${u.codigo} · ${esc(u.titulo)}</b><span>Nível ${u.nivel} · ${u.idioma} · ${u.sess.length} sess. · semanas ${u.sem[0]}${u.sem[1]!==u.sem[0]?'–'+u.sem[1]:''} · material: ${MATLBL[u.material]||'—'} · ainda não gerada</span></span>${ic('info','style="width:18px;height:18px;color:var(--muted)"')}</button></div>`; continue; }
+        if(!su.length) continue;
         h+=`<div class="mod"><button class="dhead" data-act="unit" data-v="${u.codigo}" style="padding-left:22px"><span class="n"><b class="mono" style="font-size:13px">${u.codigo} · ${esc(u.titulo)}</b><span>Nível ${u.nivel} · ${u.idioma} · ${ud.filter(done).length}/${ud.length} · material: ${{ok:'no projeto',arq:'com você',falta:'✖ falta'}[u.material]}</span></span>${ic('info','style="width:18px;height:18px;color:var(--muted)"')}</button>
         ${su.map(s=>`<button class="blk" data-act="open" data-id="${s.id}"><span class="code mono" style="color:var(--${d}-t)">${s.n}/${s.de} · ${ddmm(s.data)}</span><span class="t">${esc(s.ref)}</span>${aRecuperar(s)?`<span style="color:var(--warn);flex:none;display:grid">${WARN(18)}</span>`:done(s)?ic('circle-check','style="width:18px;height:18px;color:var(--ok)"'):['atrasado','vencida'].includes(statusOf(s))?ic('circle-alert','style="width:18px;height:18px;color:var(--late)"'):''}</button>`).join('')}</div>`; }
-      if(!shown.length) h+=`<div class="empty-state" style="padding:14px">Nenhuma sessão desta disciplina no plano.</div>`; }
+      if(!shown.length&&!fut.length) h+=`<div class="empty-state" style="padding:14px">Nenhuma sessão desta disciplina no plano.</div>`; }
     h+='</section>'; }
+  return h;
+}
+
+function viewEdital(h){
+  const E=C.edital; if(!E) return h+`<div class="empty-state">${ic('anchor')}<br>Carregando o edital…</div>`;
+  const q=ui.busca.toLowerCase().trim();
+  const stL=l=>{ if(!l.c.length) return l.p.length?'par':(l.s&&l.s.length?'tema':'sem'); const st=l.c.map(uStat);
+    if(st.every(x=>x==='ok')) return 'ok'; if(st.some(x=>x==='ok'||x==='and')) return 'and'; return st.every(x=>x==='fut')?'fut':'pen'; };
+  const chip=(c,k='')=>{const s=uStat(c);return `<button class="uchip ${s==='ok'?'ok':s==='and'?'and':''} ${k}" data-act="unit" data-v="${c}">${k==='par'?'~':''}${c}</button>`;};
+  const R=E.resumo, falta=R.itens-R.cobertos;
+  h+=`<div class="card" style="padding:14px;font-size:14px;line-height:1.55"><b>${R.cobertos}</b> de ${R.itens} tópicos do edital (Anexo 2-A, níveis 1 e 2) estão ligados a unidades do plano v4; <b>${R.refs2B}</b> de ${R.refs2B} referências da bibliografia (2-B) aparecem no plano.${falta?` <span style="color:var(--warn)">${falta} tópico pede atenção: está marcado em amarelo abaixo.</span>`:''}
+   <br><span style="color:var(--muted);font-size:12.5px">Unidade em verde: concluída no RUMO · azul: em andamento · cinza: ainda não estudada ou não gerada. O mapa segue o plano v4 (quais unidades citam cada tópico); não significa que cada capítulo foi lido linha a linha.</span></div>`;
+  const row=l=>{const st=stL(l);
+    return `<div class="erow"><span class="en mono">${l.n}</span><span class="et">${esc(l.t)}<div class="ech">${l.c.map(c=>chip(c)).join('')}${(l.p||[]).map(c=>chip(c,'par')).join('')}${st==='sem'?'<span class="egap" style="color:var(--late)">sem unidade no plano</span>':''}${st==='tema'?`<span class="egap" style="color:var(--warn)">só por tema:</span>${l.s.map(c=>chip(c,'par')).join('')}`:''}${st==='par'?'<span class="egap" style="color:var(--warn)">parcial</span>':''}</div></span></div>`;};
+  for(const s of E.secoes){
+    const L=[];s.grupos.forEach(g=>(g.subs.length?g.subs:[g]).forEach(l=>L.push(l)));
+    const nok=L.filter(l=>stL(l)==='ok').length, nat=L.filter(l=>['sem','par','tema'].includes(stL(l))).length, pct=Math.round(100*nok/L.length);
+    const hit=x=>!q||(x.n+' '+x.t+' '+x.c.join(' ')+' '+(x.p||[]).join(' ')+' '+(x.s||[]).join(' ')).toLowerCase().includes(q);
+    if(q&&!L.some(hit)&&!s.nome.toLowerCase().includes(q)) continue;
+    const open=ui.open['E'+s.id]||!!q;
+    h+=`<section class="card disc"><button class="dhead" aria-expanded="${open}" data-act="exp" data-v="E${s.id}"><span class="dot" style="width:12px;height:12px;background:var(--${s.disc})"></span>
+     <span class="n"><b>${s.id} · ${esc(s.nome)}</b><span>${L.length} tópicos · ${nok} já estudados${nat?` · <span style="color:var(--warn)">${nat} a resolver</span>`:''}</span><span class="prog"><i style="width:${pct}%;background:var(--${s.disc})"></i></span></span>${ic('chevron-right','class="chev"')}</button>`;
+    if(open){ for(const g of s.grupos){
+        const gm=!q||(g.n+' '+g.t).toLowerCase().includes(q);
+        if(g.subs.length){ const rs=g.subs.filter(x=>gm||hit(x)); if(!rs.length) continue;
+          h+=`<div class="erow g"><span class="en mono">${g.n}</span><span class="et">${esc(g.t)}</span></div>`+rs.map(row).join(''); }
+        else if(gm||hit(g)) h+=row(g); } }
+    h+='</section>'; }
+  const bo=ui.open.EB||!!q, B=E.biblio.filter(b=>!q||(b.t+' '+b.u.join(' ')).toLowerCase().includes(q));
+  if(!q||B.length){ h+=`<section class="card disc"><button class="dhead" aria-expanded="${bo}" data-act="exp" data-v="EB"><span class="dot" style="width:12px;height:12px;background:var(--ING)"></span>
+   <span class="n"><b>Bibliografia sugerida (2-B)</b><span>${E.biblio.length} referências · ${E.biblio.filter(b=>b.u.length).length} com unidade no plano</span></span>${ic('chevron-right','class="chev"')}</button>`;
+   if(bo) h+=B.map(b=>`<div class="erow"><span class="en mono" style="color:var(--${b.disc}-t)">${b.disc}</span><span class="et">${esc(b.t)}<div class="ech">${b.u.map(c=>chip(c)).join('')||'<span class="egap" style="color:var(--late)">sem unidade no plano</span>'}</div></span></div>`).join('');
+   h+='</section>'; }
   return h;
 }
 
@@ -1018,9 +1077,9 @@ async function gerarAbertura(id){
   catch(e){ const keep=e.text||''; delete ui.gen[id]; if(e.code!=='cancelled') toast(e.code==='not_granted'?'Geração não autorizada':e.code==='rate_limited'?'Muitas gerações seguidas; tente daqui a pouco':'Não foi possível gerar'); if(keep&&e.code==='cancelled') toast('Geração interrompida'); }
   if($('#sheet').classList.contains('open')) sheetSess(id);
 }
-function sheetUnit(cod){const u=unidade(cod);
+function sheetUnit(cod){const u=uAny(cod); if(!u) return;
   openSheet(`<span class="mono" style="font-size:13px;font-weight:600;color:var(--${u.disc}-t)">${u.codigo} · ${esc(discNome(u.disc))}</span><h3 id="sheetTitle">${esc(u.titulo)}</h3>
-  <div style="font-size:13px;color:var(--muted)">Anexo ${esc(u.anexo)} · nível ${u.nivel} · ${u.idioma}</div><h4>Foco</h4><ul><li>${esc(u.foco)}</li></ul>${u.caiu?`<h4>Já caiu</h4><ul><li>${esc(u.caiu)}</li></ul>`:''}
+  <div style="font-size:13px;color:var(--muted)">Anexo ${esc(u.anexo)} · nível ${u.nivel} · ${u.idioma} · material: ${MATLBL[u.material]||'—'}${u.futura?` · semanas ${u.sem[0]}${u.sem[1]!==u.sem[0]?'–'+u.sem[1]:''} do plano (sessões ainda não geradas no RUMO)`:''}</div><h4>Foco</h4><ul><li>${esc(u.foco)}</li></ul>${u.caiu?`<h4>Já caiu</h4><ul><li>${esc(u.caiu)}</li></ul>`:''}
   <h4>Sessões</h4><ul>${u.sessoes.map(s=>`<li>${s.n}/${s.de}: ${esc(s.ref)}</li>`).join('')}</ul>`);}
 function propostaRedist(){
   const all=sessoes(),late=all.filter(s=>statusOf(s)==='atrasado'&&s.tipo==='bloco').sort((a,b)=>a.data<b.data?-1:1);
@@ -1087,6 +1146,7 @@ document.addEventListener('click',async e=>{
    case 'zerar': {if(!confirm('Apagar todo o seu progresso (tarefas, respostas, cartões, cronômetro, anotações) e começar do zero? As configurações ficam.'))break;
      for(const k of Object.keys(U)){if(k==='settings')continue;delete U[k];if(dbOk){const ref=db.doc(`data/users/${uid}/${k}`);try{ref.delete?await ref.delete():await ref.set({});}catch(e){try{await ref.set({});}catch(e2){}}}}
      for(const k in BOATX)delete BOATX[k];closeSheet();tab='hoje';ui.dia=null;toTop();render();toast('Progresso zerado. Bons estudos!');break;}
+   case 'amode': ui.assMode=v; render(); break;
    case 'togconc': ui.concAberta=!ui.concAberta; render(true); break;
    case 'togsem': ui.semanaAberta=!ui.semanaAberta; render(true); break;
    case 'togatr': ui.atrAberta=!ui.atrAberta; render(true); break;
@@ -1234,7 +1294,7 @@ async function init(){
   const [dbx,user,dl,sm]=cl&&cl.use?await Promise.all([cl.use('db'),cl.use('user'),cl.use('downloads'),cl.use('sample')]):[null,null,null,null];
   db=dbx;downloads=dl;sample=sm;uid=user?await user.id():null;canEdit=user?await user.canEdit():false;dbOk=!!(db&&uid);ready=true;
   if(!db){render();return;}
-  db.collection('content').onSnapshot(s=>{s.docs.forEach(d=>{if(d.id==='plano')C.plano=d.data();});migraFc();render(true);},err=>toast('Erro ao ler o conteúdo: '+err.code));
+  db.collection('content').onSnapshot(s=>{s.docs.forEach(d=>{if(d.id==='plano')C.plano=d.data();if(d.id==='edital')C.edital=d.data();});migraFc();render(true);},err=>toast('Erro ao ler o conteúdo: '+err.code));
   db.collection('content_q').onSnapshot(s=>{C.q={};s.docs.forEach(d=>C.q[d.id]=d.data().itens||[]);render(true);});
   db.collection('content_fc').onSnapshot(s=>{C.fc={};s.docs.forEach(d=>C.fc[d.id]=d.data().cards||[]);render(true);});
   if(uid)db.collection(`data/users/${uid}`).onSnapshot(s=>{s.docs.forEach(d=>{U[d.id]=structuredClone(d.data());});uCarregado=true;migraFc();render(true);},err=>toast('Erro ao ler seus dados: '+err.code));

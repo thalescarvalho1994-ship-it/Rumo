@@ -5,7 +5,7 @@
   const SB_KEY = 'sb_publishable_M0OrutMdeoay8feSePOaNA_FKkf4yvi';
   const LS = 'rumo.sessao';
   const STATIC = {
-    content: { plano: 'content/plano.json' },
+    content: { plano: 'content/plano.json', edital: 'content/edital.json' },
     content_q: { AN: 'content/q_AN.json', CG: 'content/q_CG.json', COM: 'content/q_COM.json', LEG: 'content/q_LEG.json', MAN: 'content/q_MAN.json', NAR: 'content/q_NAR.json' },
     content_fc: { AN: 'content/fc_AN.json', CG: 'content/fc_CG.json', COM: 'content/fc_COM.json', ING: 'content/fc_ING.json', LEG: 'content/fc_LEG.json', MAN: 'content/fc_MAN.json', NAR: 'content/fc_NAR.json' },
   };
