@@ -62,6 +62,9 @@ nav.tabs button svg{width:23px;height:23px}
 .erow .et{flex:1;min-width:0}
 .ech{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px;align-items:center}
 .egap{font-size:12px;font-weight:700}
+.blk.fut{cursor:default}
+.blk.fut .code{white-space:nowrap;flex:none}
+.ufoco{padding:2px 14px 8px 22px;font-size:12.5px;color:var(--muted);line-height:1.4}
 .uchip{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;padding:3px 7px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--muted);min-height:24px}
 .uchip.ok{border-color:var(--ok);color:var(--ok)}.uchip.and{border-color:var(--neonB);color:var(--neonB)}.uchip.par{border-style:dashed}
 .tic{width:26px;height:26px;object-fit:contain;flex:none;opacity:.62;filter:saturate(.8);transition:opacity .15s,transform .15s}
@@ -719,22 +722,26 @@ function viewAssuntos(){
    <div class="search">${ic('search')}<input type="search" id="busca" placeholder="Código, palavra-chave ou assunto" value="${esc(ui.busca)}" aria-label="Buscar"></div>`;
   return mode==='edital'?viewEdital(head):viewPlanoAss(head);
 }
+const isPend=s=>['pendente','atrasado','vencida','andamento'].includes(statusOf(s))&&(s.puxada||s.data)<=todayISO();
+const ddmmy=d=>ddmm(d)+(d>'2026-12-31'?'/'+d.slice(2,4):'');
 function viewPlanoAss(h){
-  const q=ui.busca.toLowerCase(),all=sessoes().filter(s=>s.tipo==='bloco');
+  const q=ui.busca.toLowerCase(),all=sessoes().filter(s=>s.tipo==='bloco'),nPend=all.filter(isPend).length;
   const match=s=>{const u=unidade(s.unidade);const st=statusOf(s);
     return (!q||(s.id+' '+u.titulo+' '+s.ref+' '+u.foco).toLowerCase().includes(q))&&
-      (ui.filtro==='todos'||(ui.filtro==='pendentes'&&['pendente','atrasado'].includes(st))||(ui.filtro==='andamento'&&st==='andamento')||(ui.filtro==='concluidos'&&st==='concluido'));};
-  h+=`<div class="filters" role="group" aria-label="Filtro">${[['todos','Todos'],['pendentes','Pendentes'],['andamento','Estudando'],['concluidos','Concluídos']].map(([k,l])=>`<button class="fchip" aria-pressed="${ui.filtro===k}" data-act="filtro" data-v="${k}">${l}</button>`).join('')}</div>`;
+      (ui.filtro==='todos'||(ui.filtro==='pendentes'&&isPend(s))||(ui.filtro==='concluidos'&&st==='concluido'));};
+  h+=`<div class="filters" role="group" aria-label="Filtro">${[['todos','Todos'],['pendentes',`Pendentes (${nPend})`],['concluidos','Concluídos']].map(([k,l])=>`<button class="fchip" aria-pressed="${ui.filtro===k}" data-act="filtro" data-v="${k}">${l}</button>`).join('')}</div>`;
   for(const d of DISC_ORDER){ if(d==='ING') continue;
     const us=uAll().filter(u=>u.disc===d), ss=all.filter(s=>s.disc===d), shown=ss.filter(match);
-    const fut=us.filter(u=>!ss.some(s=>s.unidade===u.codigo)&&['todos','pendentes'].includes(ui.filtro)&&(!q||(u.codigo+' '+u.titulo+' '+(u.foco||'')+' '+(u.sess||[]).join(' ')).toLowerCase().includes(q)));
+    const fut=us.filter(u=>!ss.some(s=>s.unidade===u.codigo)&&ui.filtro==='todos'&&(!q||(u.codigo+' '+u.titulo+' '+(u.foco||'')+' '+(u.sess||[]).join(' ')).toLowerCase().includes(q)));
     if((q||ui.filtro!=='todos')&&!shown.length&&!fut.length) continue;
     const hh=horas(ss),pct=hh.total?Math.round(100*hh.feito/hh.total):0,open=ui.open[d]||!!q;
     h+=`<section class="card disc"><button class="dhead" aria-expanded="${open}" data-act="exp" data-v="${d}"><span class="dot" style="width:12px;height:12px;background:var(--${d})"></span>
      <span class="n"><b>${esc(discNome(d))}</b><span>${us.length} unidades${ss.length?` · ${ss.filter(done).length}/${ss.length} sessões geradas feitas · ${pct}%`:' · nenhuma sessão gerada ainda'}</span><span class="prog"><i style="width:${pct}%;background:var(--${d})"></i></span></span>${ic('chevron-right','class="chev"')}</button>`;
     if(open){ for(const u of us){ const su=shown.filter(s=>s.unidade===u.codigo); const ud=ss.filter(s=>s.unidade===u.codigo);
         if(!ud.length){ if(!fut.includes(u)) continue;
-          h+=`<div class="mod"><button class="dhead" data-act="unit" data-v="${u.codigo}" style="padding-left:22px"><span class="n"><b class="mono" style="font-size:13px">${u.codigo} · ${esc(u.titulo)}</b><span>Nível ${u.nivel} · ${u.idioma} · ${u.sess.length} sess. · semanas ${u.sem[0]}${u.sem[1]!==u.sem[0]?'–'+u.sem[1]:''} · material: ${MATLBL[u.material]||'—'} · ainda não gerada</span></span>${ic('info','style="width:18px;height:18px;color:var(--muted)"')}</button></div>`; continue; }
+          h+=`<div class="mod"><button class="dhead" data-act="unit" data-v="${u.codigo}" style="padding-left:22px"><span class="n"><b class="mono" style="font-size:13px">${u.codigo} · ${esc(u.titulo)}</b><span>Nível ${u.nivel} · ${u.idioma} · ${u.sess.length} ${u.sess.length>1?'sessões':'sessão'} · material: ${MATLBL[u.material]||'—'} · ainda não gerada no RUMO</span></span>${ic('info','style="width:18px;height:18px;color:var(--muted)"')}</button>
+           ${u.foco?`<div class="ufoco">Foco: ${esc(u.foco)}</div>`:''}
+           ${u.sess.map((r,i)=>`<div class="blk fut"><span class="code mono" style="color:var(--${d}-t)">${i+1}/${u.sess.length} · ${((u.ag||[])[i]||[]).map(x=>ddmmy(addDays(x,offset()))).join(' + ')||'—'}</span><span class="t">${esc(r)}</span></div>`).join('')}</div>`; continue; }
         if(!su.length) continue;
         h+=`<div class="mod"><button class="dhead" data-act="unit" data-v="${u.codigo}" style="padding-left:22px"><span class="n"><b class="mono" style="font-size:13px">${u.codigo} · ${esc(u.titulo)}</b><span>Nível ${u.nivel} · ${u.idioma} · ${ud.filter(done).length}/${ud.length} · material: ${{ok:'no projeto',arq:'com você',falta:'✖ falta'}[u.material]}</span></span>${ic('info','style="width:18px;height:18px;color:var(--muted)"')}</button>
         ${su.map(s=>`<button class="blk" data-act="open" data-id="${s.id}"><span class="code mono" style="color:var(--${d}-t)">${s.n}/${s.de} · ${ddmm(s.data)}</span><span class="t">${esc(s.ref)}</span>${aRecuperar(s)?`<span style="color:var(--warn);flex:none;display:grid">${WARN(18)}</span>`:done(s)?ic('circle-check','style="width:18px;height:18px;color:var(--ok)"'):['atrasado','vencida'].includes(statusOf(s))?ic('circle-alert','style="width:18px;height:18px;color:var(--late)"'):''}</button>`).join('')}</div>`; }
