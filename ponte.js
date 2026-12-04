@@ -75,9 +75,16 @@ function sheetOnde(id){const s=sessoes().find(x=>x.id===id);if(!s)return;const a
   h+=`<div class="btns" style="margin-top:10px"><button class="btn block" data-act="open" data-id="${esc(id)}">${ic('file-text')}Notas e detalhes da sessão</button></div>`;
   openSheet(h);ui.notaCode=id;ui.onde=id;ui.recSheet=false;icons();}
 
-/* ---------- semana em barras ---------- */
-function semanaBarras(lista){if(!lista.length)return'';const dias=[...new Set(lista.map(s=>s.data))].sort(),tot=d=>lista.filter(s=>s.data===d).reduce((a,s)=>a+s.horas,0),max=Math.max(...dias.map(tot),1),atual=ui.dia||todayISO(),ks=[...new Set(lista.map(s=>s.disc))];
-  return `<div class="wchart"><div class="wbars" style="grid-template-columns:repeat(${dias.length},1fr)">${dias.map(d=>{const l=lista.filter(s=>s.data===d),f=l.reduce((a,s)=>a+feitoH(s),0);return `<button class="wcol ${d===atual?'cur':''}" data-act="irdia" data-v="${d}" aria-label="${diaCurto(d)}: ${hfmt(f)} de ${hfmt(tot(d))}"><span>${l.map(s=>`<i class="${done(s)?'ok':''}" style="--c:${cor(s)};height:${Math.max(4,s.horas/max*100)}px"></i>`).join('')}</span><em>${diaCurto(d).split(' ')[0]}<br>${+d.slice(8)}</em></button>`}).join('')}</div><div class="wleg">${ks.map(k=>`<span style="--c:${CORH[k]||'#FF5FB0'}">${esc(k)}</span>`).join('')}<small>preenchido = feito</small></div></div>`;}
+/* ---------- carga da semana: grade matéria × dia ---------- */
+function semanaBarras(lista){if(!lista.length)return'';const dias=[...new Set(lista.map(s=>s.data))].sort(),atual=ui.dia||todayISO(),ks=[...new Set(lista.map(s=>s.disc))],t=horas(lista),falta=t.total-t.feito;
+  const num=v=>String(Math.round(v*10)/10).replace('.',',')+'h';
+  const estado=l=>{const p=horas(l);return p.total-p.feito<.01};
+  const cab=dias.map(d=>`<button class="gdia ${d===atual?'cur':''}" data-act="irdia" data-v="${d}" aria-label="Abrir ${diaCurto(d)}">${diaCurto(d).split(' ')[0]}<br><b>${+d.slice(8)}</b></button>`).join('');
+  const linhas=ks.map(k=>`<span class="gk" style="--c:${CORH[k]||'#FF5FB0'}">${esc(k)}</span>`+dias.map(d=>{const l=lista.filter(s=>s.data===d&&s.disc===k);if(!l.length)return'<span class="gcel vazia"></span>';const p=horas(l),ok=estado(l);
+    return `<button class="gcel ${ok?'ok':''}" style="--c:${cor(l[0])}" data-act="irdia" data-v="${d}" aria-label="${esc(k)} ${diaCurto(d)}: ${num(p.feito)} de ${num(p.total)} feitas">${num(p.total)}</button>`}).join('')).join('');
+  const totais='<span class="gt">total</span>'+dias.map(d=>{const l=lista.filter(s=>s.data===d),ok=estado(l);return `<span class="gtot ${ok?'ok':''}">${ok?'✓':''}${num(horas(l).total)}</span>`}).join('');
+  return `<div class="wgrade"><div class="ghead"><span><b>${num(t.feito)}</b> de ${num(t.total)}</span><em class="${falta<.01?'ok':''}">${falta<.01?'✓ semana cumprida':'faltam '+num(falta)}</em></div>
+  <div class="ggrid" style="grid-template-columns:34px repeat(${dias.length},minmax(0,1fr))"><span></span>${cab}${linhas}${totais}</div><small>cheio = feito · tracejado = falta</small></div>`;}
 
 /* ---------- Rota ---------- */
 let rotaApi=null,rotaCarregando=false;
