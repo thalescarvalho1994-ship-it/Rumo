@@ -44,15 +44,15 @@ function radarPinta(){const c=document.getElementById('radar');if(!c||!c.clientW
     if(sel){const e=n+9+(1-R.lock)*22;x.strokeStyle='#fff';x.lineWidth=2;[[-1,-1],[1,-1],[1,1],[-1,1]].forEach(([a,k])=>{x.beginPath();x.moveTo(px+a*e,y+k*(e-7));x.lineTo(px+a*e,y+k*e);x.lineTo(px+a*(e-7),y+k*e);x.stroke()});x.lineWidth=1}
     const lab=alvoRotulo(s);x.font="600 12px 'Chakra Petch',sans-serif";const lw=x.measureText(lab).width+12,ly=y-n-(sel?30:22);x.fillStyle='rgba(3,12,26,.85)';x.fillRect(px-lw/2,ly,lw,17);x.fillStyle=sel?'#fff':col;x.fillText(lab,px,ly+12.5);R.hit.push([px,y,s.id])});
   if(R.flash){const i=L.findIndex(s=>s.id===R.flash.id),k=(performance.now()-R.flash.t)/900;if(i>=0&&k<1){const q=P(angR(i),radR(i));x.strokeStyle=`rgba(57,255,136,${1-k})`;x.lineWidth=3;x.beginPath();x.ellipse(q[0],q[1],10+k*70,(10+k*70)*ky,0,0,7);x.stroke()}else R.flash=null}}
-function radarGira(ms=5000){cancelAnimationFrame(R.raf);if(calmo()){R.tl=R.tlg;R.lock=1;R.flash=null;radarPinta();return}const end=performance.now()+ms;R.fim=end;(function f(n){if(n-R.last>30){const dt=Math.min(60,n-R.last);R.last=n;R.sw=(R.sw+dt*.0019)%6.2832;R.tl+=(R.tlg-R.tl)*.18;R.lock+=(1-R.lock)*.2;radarPinta()}if(n<end&&tab==='hoje'&&!document.hidden)R.raf=requestAnimationFrame(f);else{R.tl=R.tlg;R.lock=1;radarPinta()}})(performance.now())}
-function radarEscolhe(id){R.sel=id;R.lock=0;const a=document.getElementById('alvo');if(a){a.innerHTML=alvoHTML();icons();}radarGira(1800);}
+function radarGira(ms=30000){cancelAnimationFrame(R.raf);if(calmo()){R.tl=R.tlg;R.lock=1;R.flash=null;radarPinta();return}const end=performance.now()+ms;R.fim=end;(function f(n){if(n-R.last>30){const dt=Math.min(60,n-R.last);R.last=n;R.sw=(R.sw+dt*.0019)%6.2832;R.tl+=(R.tlg-R.tl)*.18;R.lock+=(1-R.lock)*.2;radarPinta()}if(n<end&&tab==='hoje'&&!document.hidden)R.raf=requestAnimationFrame(f);else{R.tl=R.tlg;R.lock=1;radarPinta()}})(performance.now())}
+function radarEscolhe(id){R.sel=id;R.lock=0;const a=document.getElementById('alvo');if(a){a.innerHTML=alvoHTML();icons();}radarGira();}
 function radarMonta(soft){const c=document.getElementById('radar');if(!c)return;
   const dia=ui.dia||todayISO(),feitos=new Set(R.itens.filter(done).map(s=>s.id));
   let novo=null;if(R.feitos&&R.dia===dia)novo=[...feitos].find(id=>!R.feitos.has(id))||null;R.feitos=feitos;R.dia=dia;
   let s0=null,m=0;c.onpointerdown=e=>{s0=e.clientX;m=0};c.onpointermove=e=>{if(s0==null)return;const dx=e.clientX-s0;m+=Math.abs(dx);R.rot+=dx*.008;s0=e.clientX;radarPinta()};c.onpointercancel=()=>s0=null;
-  c.onpointerup=e=>{s0=null;if(m>8){radarGira(2500);return}const b=c.getBoundingClientRect(),h=R.hit.map(h=>[Math.hypot(h[0]-e.clientX+b.left,h[1]-e.clientY+b.top),h[2]]).sort((a,b)=>a[0]-b[0])[0];if(h&&h[0]<46)radarEscolhe(h[1]);else radarGira()};
+  c.onpointerup=e=>{s0=null;if(m>8){radarGira();return}const b=c.getBoundingClientRect(),h=R.hit.map(h=>[Math.hypot(h[0]-e.clientX+b.left,h[1]-e.clientY+b.top),h[2]]).sort((a,b)=>a[0]-b[0])[0];if(h&&h[0]<46)radarEscolhe(h[1]);else radarGira()};
   radarPinta();
-  if(novo){R.flash={id:novo,t:performance.now()};navigator.vibrate&&navigator.vibrate(15);radarGira(1800);
+  if(novo){R.flash={id:novo,t:performance.now()};navigator.vibrate&&navigator.vibrate(15);radarGira();
     if(novo===R.sel){const p=R.itens.find(s=>!done(s));if(p)setTimeout(()=>radarEscolhe(p.id),900);}}
   else if(!soft)radarGira();else if(R.fim>performance.now())radarGira(R.fim-performance.now());}
 
@@ -97,7 +97,7 @@ window.addEventListener('resize',()=>{radarPinta();rotaApi&&tab==='rota'&&rotaAp
 
 /* ---------- ações próprias ---------- */
 document.addEventListener('click',async e=>{const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act,id=t.dataset.id,v=t.dataset.v;
-  if(a==='r3d'){R.tlg=R.tlg?0:1;t.textContent=R.tlg?'2D':'3D';radarGira(1500);}
+  if(a==='r3d'){R.tlg=R.tlg?0:1;t.textContent=R.tlg?'2D':'3D';radarGira();}
   if(a==='onde')sheetOnde(id);
   if(a==='ptempo'){const s=sessoes().find(x=>x.id===id);if(!s)return;if(!done(s))await usave('blocos',{status:{[id]:{s:'andamento',em:new Date().toISOString()}}});if(timer().estado==='rodando')await usave('timer',{tarefa:id});else await startTimer(id);toast('Cronômetro ligado a esta sessão');}
   if(a==='irdia'){ui.dia=v===todayISO()?null:v;toTop();render();}
