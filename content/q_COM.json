@@ -83,11 +83,11 @@
    "dif": "média",
    "enunciado": "Segundo a IMO SMCP, ao comunicar a posição em relação a uma marca, a marcação deve ser:",
    "alts": {
-    "A": "Relativa à proa do navio.",
-    "B": "Magnética, DO navio PARA a marca.",
-    "C": "Verdadeira (360°), DA marca para o navio, sendo a marca um objeto bem definido na carta.",
-    "D": "Em quadrantes (N 30 E).",
-    "E": "A critério do VTS."
+    "A": "Relativa, em graus a partir da proa do navio para a marca.",
+    "B": "Magnética, em graus, tomada do navio para a marca.",
+    "C": "Verdadeira, em 360°, tomada da marca para o navio.",
+    "D": "Em quadrantes, como N 30 E, tomada do navio para a marca.",
+    "E": "Verdadeira, em 360°, tomada do navio para a marca."
    },
    "correta": "C",
    "coment": {
@@ -108,11 +108,11 @@
    "dif": "fácil",
    "enunciado": "Segundo a IMO SMCP, a velocidade informada em nós SEM outra notação significa:",
    "alts": {
-    "A": "Velocidade no fundo.",
-    "B": "Velocidade de máquina.",
-    "C": "Velocidade relativa ao vento.",
-    "D": "Velocidade na água (through the water).",
-    "E": "Velocidade média da viagem."
+    "A": "A velocidade no fundo (over the ground).",
+    "B": "A velocidade de máquina (engine speed).",
+    "C": "A velocidade em relação ao vento aparente.",
+    "D": "A velocidade na água (through the water).",
+    "E": "A velocidade média desde a última posição."
    },
    "correta": "D",
    "coment": {
@@ -133,11 +133,11 @@
    "dif": "média",
    "enunciado": "Segundo a IMO SMCP, como se transmite a correção de um erro numa mensagem?",
    "alts": {
-    "A": "“Correction…” seguido da mensagem inteira.",
-    "B": "“Say again…” seguido da parte corrigida.",
-    "C": "“Repeat…” seguido da parte corrigida.",
-    "D": "“Disregard…” e nova mensagem.",
-    "E": "“Mistake…” seguido de “Correction…” e da parte corrigida."
+    "A": "“Correction …” seguido da mensagem inteira, repetida.",
+    "B": "“Say again …” seguido apenas da parte corrigida.",
+    "C": "“Repeat …” seguido apenas da parte corrigida.",
+    "D": "“Disregard …” seguido de uma nova mensagem completa.",
+    "E": "“Mistake …”, depois “Correction …” e a parte corrigida."
    },
    "correta": "E",
    "coment": {
@@ -259,15 +259,15 @@
    "dif": "média",
    "enunciado": "Segundo o SMCP, a forma correta de pedir permissão em vez de \"May I enter the fairway?\" é:",
    "alts": {
-    "A": "\"Can I enter the fairway?\"",
+    "A": "\"INTENTION. May I enter the fairway?\"",
     "B": "\"QUESTION. Do I have permission to enter the fairway?\"",
-    "C": "\"Might I enter the fairway?\"",
-    "D": "\"REQUEST. May I enter the fairway?\"",
-    "E": "\"INFORMATION. I should enter the fairway.\""
+    "C": "\"REQUEST. Might I be allowed to enter the fairway?\"",
+    "D": "\"REQUEST. May I enter the fairway, please?\"",
+    "E": "\"INFORMATION. I should enter the fairway now?\""
    },
    "correta": "B",
    "coment": {
-    "A": "Errado: \"can\" indica possibilidade ou capacidade, não permissão.",
+    "A": "Errado: o marcador de um pedido de permissão é QUESTION, com a frase reformulada, e “may” é ambíguo.",
     "B": "Correta: usa-se o marcador QUESTION e \"permission\".",
     "C": "Errado: \"might\" é ambíguo e deve ser evitado.",
     "D": "Errado: mantém \"may\", que é ambíguo.",
@@ -284,11 +284,11 @@
    "dif": "média",
    "enunciado": "Para corrigir um erro durante a transmissão, o SMCP manda dizer:",
    "alts": {
-    "A": "\"Sorry\" e repetir toda a mensagem.",
-    "B": "\"Mistake…\" e depois \"Correction…\" seguido da parte corrigida.",
-    "C": "\"Repeat…\" e a palavra errada.",
-    "D": "\"Say again\" e a palavra certa.",
-    "E": "\"Wrong\" e a palavra certa."
+    "A": "\"Correction …\" e, em seguida, repetir toda a mensagem desde o início.",
+    "B": "\"Mistake …\" e depois \"Correction …\" seguido da parte corrigida.",
+    "C": "\"Repeat …\" e, em seguida, somente a palavra que saiu errada.",
+    "D": "\"Say again …\" e, em seguida, somente a palavra correta.",
+    "E": "\"Disregard …\" e, em seguida, a mensagem inteira já corrigida."
    },
    "correta": "B",
    "coment": {
@@ -359,11 +359,11 @@
    "dif": "média",
    "enunciado": "No SMCP, uma velocidade em nós sem nenhuma notação adicional é:",
    "alts": {
-    "A": "Velocidade sobre o fundo.",
-    "B": "Velocidade na água (através da água).",
-    "C": "Velocidade de superfície do vento.",
-    "D": "Velocidade da corrente.",
-    "E": "Velocidade máxima do navio."
+    "A": "A velocidade sobre o fundo.",
+    "B": "A velocidade através da água.",
+    "C": "A velocidade em relação ao vento.",
+    "D": "A velocidade média da viagem.",
+    "E": "A velocidade ordenada à máquina."
    },
    "correta": "B",
    "coment": {
@@ -384,11 +384,11 @@
    "dif": "média",
    "enunciado": "Quais são as palavras condicionais ambíguas que o SMCP manda evitar?",
    "alts": {
-    "A": "Will, shall, must e need.",
+    "A": "Will, shall e must.",
     "B": "May, might, should e could.",
     "C": "Can, will, shall e must.",
-    "D": "Please, thank e sorry.",
-    "E": "Yes, no, maybe e perhaps."
+    "D": "May, must, will e shall.",
+    "E": "Should, shall, will e can."
    },
    "correta": "B",
    "coment": {
@@ -409,11 +409,11 @@
    "dif": "difícil",
    "enunciado": "Sobre a marcação usada para informar uma posição em relação a uma marca no SMCP:",
    "alts": {
-    "A": "É dada do navio para a marca, em graus relativos.",
-    "B": "É dada da marca para o navio, na notação de 360° a partir do norte verdadeiro, com a distância.",
-    "C": "É sempre magnética.",
-    "D": "É dada em quadrantes.",
-    "E": "Não se usa distância."
+    "A": "É dada do navio para a marca, em graus relativos à proa, com a distância.",
+    "B": "É dada da marca para o navio, em 360° verdadeiros, com a distância.",
+    "C": "É dada da marca para o navio, em 360° magnéticos, com a distância.",
+    "D": "É dada do navio para a marca, em quadrantes, com a distância.",
+    "E": "É dada do navio para a marca, em 360° verdadeiros, sem a distância."
    },
    "correta": "B",
    "coment": {
@@ -434,11 +434,11 @@
    "dif": "média",
    "enunciado": "O SMCP foi adotado pela Assembleia da IMO em 2001, pela Resolução A.918(22), e substituiu:",
    "alts": {
-    "A": "O Código Internacional de Sinais.",
-    "B": "O RIPEAM.",
-    "C": "O Standard Marine Navigational Vocabulary (SMNV) de 1985.",
-    "D": "O Manual IAMSAR.",
-    "E": "A Convenção SOLAS."
+    "A": "O Código Internacional de Sinais (INTERCO) de 1965.",
+    "B": "O Regulamento para Evitar Abalroamento (RIPEAM) de 1972.",
+    "C": "O Standard Marine Navigational Vocabulary (SMNV).",
+    "D": "O manual de busca e salvamento (IAMSAR).",
+    "E": "O capítulo de radiocomunicações da Convenção SOLAS."
    },
    "correta": "C",
    "coment": {
@@ -459,11 +459,11 @@
    "dif": "difícil",
    "enunciado": "Sobre a estrutura do SMCP, é correto afirmar que:",
    "alts": {
-    "A": "A Parte A cobre as frases essenciais das comunicações externas e de manobra e segurança a bordo, e a Parte B cobre outras frases de segurança a bordo.",
-    "B": "A Parte A é facultativa e a B é obrigatória.",
-    "C": "A Parte B cobre as comunicações externas.",
-    "D": "As duas partes substituem o RIPEAM.",
-    "E": "O SMCP é um manual operacional completo."
+    "A": "A Parte A cobre comunicações externas e frases essenciais de bordo; a B, outras de bordo.",
+    "B": "A Parte A cobre outras frases de bordo, facultativas; a B, as comunicações externas obrigatórias.",
+    "C": "A Parte A cobre apenas as comunicações a bordo; a B, apenas as comunicações com o VTS.",
+    "D": "A Parte A substitui o RIPEAM nas comunicações; a B substitui o Código Internacional de Sinais.",
+    "E": "A Parte A traz o glossário e a gramática; a B reúne todas as frases de socorro e urgência."
    },
    "correta": "A",
    "coment": {
@@ -471,7 +471,7 @@
     "B": "Errado: a Parte A é a exigida.",
     "C": "Errado: as comunicações externas estão na Parte A.",
     "D": "Errado: o SMCP não substitui o RIPEAM.",
-    "E": "Errado: é uma coleção de frases, não um manual operacional."
+    "E": "Errado: não é essa a divisão entre as Partes A e B."
    },
    "fonte": "SMCP (IMO A.918(22)), Introduction + General",
    "origem": "inedita"
@@ -508,18 +508,18 @@
    "dif": "fácil",
    "enunciado": "Para pedir permissão para entrar no fairway, segundo o SMCP, deve-se dizer:",
    "alts": {
-    "A": "“May I enter the fairway?”",
-    "B": "“Can I enter the fairway?”",
+    "A": "“INTENTION. May I enter the fairway?”",
+    "B": "“REQUEST. Can I enter the fairway?”",
     "C": "“QUESTION. Do I have permission to enter the fairway?”",
-    "D": "“I might enter the fairway.”",
-    "E": "“Should I enter the fairway?”"
+    "D": "“QUESTION. Might I enter the fairway now?”",
+    "E": "“REQUEST. Should I enter the fairway?”"
    },
    "correta": "C",
    "coment": {
     "A": "“May” é ambíguo.",
     "B": "“Can” é ambíguo em pedidos de permissão.",
     "C": "Correta.",
-    "D": "“Might” deve virar INTENTION. I will enter the fairway.",
+    "D": "Errado: “might” é palavra condicional ambígua, que o SMCP manda evitar.",
     "E": "“Should” deve virar ADVICE."
    },
    "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (§18)",
@@ -558,11 +558,11 @@
    "dif": "média",
    "enunciado": "Para corrigir um erro, o SMCP prescreve dizer:",
    "alts": {
-    "A": "“Correction …” apenas.",
-    "B": "“Mistake …” seguido de “Correction …” e a parte corrigida.",
-    "C": "“Wrong …”.",
-    "D": "“Say again …”.",
-    "E": "“Repeat …”."
+    "A": "“Correction …” seguido da mensagem inteira.",
+    "B": "“Mistake …”, depois “Correction …” e a parte certa.",
+    "C": "“Wrong …”, depois “Repeat …” e a parte certa.",
+    "D": "“Say again …”, seguido apenas da parte certa.",
+    "E": "“Repeat …”, depois “Mistake …” e a parte certa."
    },
    "correta": "B",
    "coment": {

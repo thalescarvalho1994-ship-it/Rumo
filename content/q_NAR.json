@@ -33,11 +33,11 @@
    "dif": "média",
    "enunciado": "Pela SOLAS V, Regra 19, qual destes equipamentos é exigido para TODOS os navios, independentemente do porte?",
    "alts": {
-    "A": "Radar de 9 GHz.",
-    "B": "Receptor de sistema global de navegação por satélite (ou terrestre), ou outro meio, para obter a posição automaticamente.",
-    "C": "AIS.",
-    "D": "ECDIS.",
-    "E": "Agulha giroscópica."
+    "A": "Radar de 9 GHz, com meios eletrônicos de plotagem de distâncias e marcações.",
+    "B": "Receptor de satélite ou terrestre, ou outro meio, para obter a posição automaticamente.",
+    "C": "Sistema de identificação automática (AIS), com transmissão contínua dos dados do navio.",
+    "D": "Sistema de apresentação de cartas eletrônicas (ECDIS), com meios de reserva adequados.",
+    "E": "Agulha giroscópica, com repetidora no posto de governo de emergência do navio."
    },
    "correta": "B",
    "coment": {
@@ -133,11 +133,11 @@
    "dif": "fácil",
    "enunciado": "Pela SOLAS V, Regra 14, nos navios a que se aplica o Capítulo I, o inglês deve ser usado no passadiço como língua de trabalho nas comunicações de segurança passadiço-passadiço, passadiço-terra e entre o prático e o pessoal de serviço no passadiço:",
    "alts": {
-    "A": "Sempre, sem exceção.",
-    "B": "Somente em águas internacionais.",
-    "C": "Somente quando houver VTS.",
+    "A": "Sempre, sem exceção, ainda que todos os envolvidos falem a mesma língua materna.",
+    "B": "Somente quando o navio estiver em águas internacionais ou em águas de outro Estado.",
+    "C": "Somente quando houver serviço de tráfego de embarcações (VTS) operando na área.",
     "D": "A menos que os envolvidos falem uma língua comum diferente do inglês.",
-    "E": "Somente se o comandante for estrangeiro."
+    "E": "Somente quando o comandante ou o prático forem de nacionalidade estrangeira."
    },
    "correta": "D",
    "coment": {
@@ -158,11 +158,11 @@
    "dif": "média",
    "enunciado": "Sobre os arranjos de transferência de prático (SOLAS V, Regra 23), é correto afirmar:",
    "alts": {
-    "A": "A escada de prático pode exigir subida de até 12 m.",
-    "B": "Guinchos mecânicos de prático são preferíveis à escada.",
-    "C": "As portas do costado usadas na transferência devem abrir para fora.",
-    "D": "Os cabos de mão devem ter entre 18 e 22 mm de diâmetro.",
-    "E": "Acima de 9 m da água até o ponto de acesso, usa-se escada de portaló combinada com a escada de prático; a de portaló deve ficar orientada para ré."
+    "A": "A escada de prático pode exigir subida de até 12 m acima da superfície da água.",
+    "B": "Os guinchos mecânicos de prático são preferíveis à escada nos navios de grande borda livre.",
+    "C": "As portas do costado usadas na transferência de prático devem abrir para fora do navio.",
+    "D": "Os cabos de mão (man-ropes) devem ter diâmetro entre 18 e 22 mm e ser sempre fixos.",
+    "E": "Acima de 9 m, usa-se escada de portaló, orientada para ré, combinada com a de prático."
    },
    "correta": "E",
    "coment": {
@@ -208,11 +208,11 @@
    "dif": "fácil",
    "enunciado": "Pela SOLAS V, Regra 34-1 (Master’s discretion):",
    "alts": {
-    "A": "O armador pode restringir decisões do comandante por razões comerciais.",
-    "B": "Ninguém (armador, afretador, empresa ou outra pessoa) pode impedir ou restringir o comandante de tomar decisão que, a seu juízo profissional, seja necessária à segurança da vida no mar e à proteção do meio ambiente.",
-    "C": "O prático pode vetar decisões do comandante.",
-    "D": "O afretador decide sobre a rota em águas restritas.",
-    "E": "O VTS pode impor a velocidade ao comandante."
+    "A": "O armador pode restringir decisões do comandante por razões comerciais justificadas.",
+    "B": "Armador, afretador, empresa ou outra pessoa não podem restringir decisão de segurança.",
+    "C": "O prático pode vetar decisões do comandante enquanto o navio estiver na zona de praticagem.",
+    "D": "O afretador pode decidir sobre a rota em águas restritas, ouvido antes o comandante.",
+    "E": "O VTS pode impor a velocidade ao comandante, que fica obrigado a cumpri-la sem ressalvas."
    },
    "correta": "B",
    "coment": {
@@ -233,18 +233,18 @@
    "dif": "média",
    "enunciado": "Segundo Nayak, a manobra em águas confinadas envolve quatro dimensões de folga: longitudinal (L), transversal (A), abaixo da quilha (U) e de altura livre (H). Dentro dos limites do porto, em geral, a componente mais restritiva é:",
    "alts": {
-    "A": "L, coberta pela velocidade avante e a ré.",
-    "B": "U, medida pelo calado aéreo.",
+    "A": "L, a folga longitudinal, coberta pela velocidade avante e a ré do navio.",
+    "B": "U, a folga abaixo da quilha, medida a partir do calado aéreo do navio.",
     "C": "A, a folga transversal, coberta pela deriva lateral (set and drift).",
-    "D": "H, medida pelo UKC.",
-    "E": "Todas são igualmente restritivas."
+    "D": "H, a altura livre, medida pela folga dinâmica abaixo da quilha (UKC).",
+    "E": "Nenhuma delas, pois as quatro folgas são igualmente restritivas no porto."
    },
    "correta": "C",
    "coment": {
     "A": "L é a maior componente e costuma ficar relativamente aberta.",
     "B": "U é medida pelo UKC, não pelo calado aéreo.",
     "C": "Correta: “Athwartship Clearances (A) … is the most restrictive element inside port limits in general.”",
-    "D": "H é medida pelo calado aéreo (air draft).",
+    "D": "H, a altura livre, relaciona-se ao calado aéreo; o UKC é a folga U.",
     "E": "O livro diz que A e U são as mais restritas na maioria dos casos."
    },
    "fonte": "Nayak, Theory and Practices of Marine Pilotage, Cap. 5 Entering Pilotage Waters, PDF 66",
@@ -258,11 +258,11 @@
    "dif": "fácil",
    "enunciado": "Segundo Nayak, o ponto de abortagem (abort point) marcado na carta significa que:",
    "alts": {
-    "A": "A partir dele, o navio deve reduzir a velocidade a 2 nós.",
-    "B": "É o ponto de embarque do prático.",
-    "C": "É o local de fundeio de contingência.",
-    "D": "Antes dele, o navio pode reverter o rumo e voltar a águas abertas; depois dele, não consegue mais sem ajuda externa e deve continuar, gerenciando os riscos.",
-    "E": "É onde se faz o teste dos controles."
+    "A": "A partir dele, o navio deve reduzir a velocidade a 2 nós e chamar os rebocadores.",
+    "B": "Nele o prático deve embarcar, e a troca de informações com o comandante se encerra.",
+    "C": "Nele o navio deve fundear em contingência enquanto aguarda nova janela de maré.",
+    "D": "Antes dele o navio pode desistir e voltar; depois, deve seguir gerenciando os riscos.",
+    "E": "Nele se fazem os testes de máquina e leme, sem os quais a entrada fica proibida."
    },
    "correta": "D",
    "coment": {
@@ -283,11 +283,11 @@
    "dif": "média",
    "enunciado": "Nayak recomenda, para a entrada no canal de acesso, que o navio:",
    "alts": {
-    "A": "Entre perpendicular ao canal, para corrigir depois.",
-    "B": "Aumente a velocidade antes do alinhamento.",
-    "C": "Use só as boias como referência, mesmo com vento forte.",
-    "D": "Altere o rumo com menos de 1 L de espaço.",
-    "E": "Fique alinhado com o eixo do canal a uma distância de 4 a 5 comprimentos (L) antes da entrada e entre num ângulo agudo de no máximo 5 a 15°."
+    "A": "Aproxime-se perpendicularmente ao canal e corrija o rumo já entre as primeiras boias.",
+    "B": "Aumente a velocidade antes do alinhamento, para reduzir o efeito do vento e corrente.",
+    "C": "Use as boias como única referência de posição, ainda que haja vento e corrente fortes.",
+    "D": "Guine para o rumo do canal com menos de um comprimento (1 L) de espaço disponível.",
+    "E": "Alinhe-se com o eixo a 4 ou 5 L da entrada e entre com ângulo de no máximo 5 a 15°."
    },
    "correta": "E",
    "coment": {
@@ -359,10 +359,10 @@
    "enunciado": "Segundo Nayak, com navio a 4 nós dentro do porto, um vento de 16 nós com ângulo relativo entre 45° e 135°:",
    "alts": {
     "A": "Não permite manter o rumo nem com 30° de leme; o uso de rebocador é inevitável.",
-    "B": "Pode ser compensado com 15° de leme.",
-    "C": "Só afeta navios em lastro.",
-    "D": "Só importa se o navio estiver parado.",
-    "E": "Exige apenas aumentar a velocidade para 6 nós."
+    "B": "Pode ser compensado com 15° de leme, sem necessidade de auxílio de rebocadores.",
+    "C": "Só afeta de modo relevante os navios em lastro, e os carregados mantêm o rumo.",
+    "D": "Só tem importância com o navio parado, pois a 4 nós o leme anula o seu efeito.",
+    "E": "Exige apenas aumentar a velocidade para 6 nós, mantendo o leme em 10 graus."
    },
    "correta": "A",
    "coment": {
@@ -433,11 +433,11 @@
    "dif": "fácil",
    "enunciado": "Sobre escala de cartas náuticas, segundo Miguens, é correto afirmar:",
    "alts": {
-    "A": "Quanto maior o denominador, maior a escala.",
-    "B": "A carta de menor escala sempre traz mais detalhes.",
-    "C": "Quanto maior o denominador da escala, menor a escala; e, havendo cartas de escalas diversas, deve-se navegar na de maior escala.",
-    "D": "A escala natural é válida em toda a carta de Mercator.",
-    "E": "Uma carta 1:300.000 tem escala maior que uma 1:50.000."
+    "A": "Quanto maior o denominador da escala, maior a escala e maior o detalhamento.",
+    "B": "A carta de menor escala traz sempre mais detalhes e deve ter a preferência.",
+    "C": "Quanto maior o denominador, menor a escala; prefere-se a de maior escala.",
+    "D": "A escala natural de uma carta de Mercator é válida em qualquer latitude dela.",
+    "E": "Uma carta em 1:300.000 tem escala maior que a de uma carta em 1:50.000."
    },
    "correta": "C",
    "coment": {
@@ -458,11 +458,11 @@
    "dif": "média",
    "enunciado": "Na classificação das cartas da DHN por escala, uma carta na escala 1:20.000 é:",
    "alts": {
-    "A": "Carta de pequenos trechos.",
-    "B": "Carta de médios trechos.",
-    "C": "Carta de grandes trechos.",
-    "D": "Um plano (escala igual ou maior que 1:25.000).",
-    "E": "Carta geral."
+    "A": "Uma carta de pequenos trechos da costa.",
+    "B": "Uma carta de médios trechos da costa.",
+    "C": "Uma carta de grandes trechos da costa.",
+    "D": "Um plano (escala de 1:25.000 ou maior).",
+    "E": "Uma carta geral, de planejamento oceânico."
    },
    "correta": "D",
    "coment": {
@@ -533,11 +533,11 @@
    "dif": "média",
    "enunciado": "Numa carta de Mercator, as distâncias devem ser medidas:",
    "alts": {
-    "A": "Na escala de longitudes, que é constante.",
-    "B": "Na escala de latitudes, na altura do trecho medido (1' de latitude = 1 milha).",
-    "C": "Em qualquer borda da carta, indiferentemente.",
-    "D": "Na rosa dos ventos.",
-    "E": "Sempre no paralelo de referência do título."
+    "A": "Na escala de longitudes, que é constante em toda a extensão da carta.",
+    "B": "Na escala de latitudes, à altura do trecho medido (1' = 1 milha).",
+    "C": "Em qualquer das quatro bordas da carta, indiferentemente do trecho.",
+    "D": "Na rosa dos ventos mais próxima do trecho que se pretende medir.",
+    "E": "Sempre no paralelo de referência indicado no título da própria carta."
    },
    "correta": "B",
    "coment": {
@@ -558,11 +558,11 @@
    "dif": "média",
    "enunciado": "A projeção gnomônica é usada em cartografia náutica porque:",
    "alts": {
-    "A": "É conforme e equivalente ao mesmo tempo.",
-    "B": "Representa as loxodromias como retas.",
-    "C": "Representa as ortodromias (arcos de círculo máximo) como retas, o que serve para planejar derrotas ortodrômicas.",
-    "D": "Mantém a escala exata em toda a carta.",
-    "E": "Tem o ponto de vista no infinito."
+    "A": "É conforme e equivalente ao mesmo tempo, preservando ângulos e áreas.",
+    "B": "Representa as loxodromias como retas, o que facilita traçar o rumo.",
+    "C": "Representa as ortodromias como retas, útil no planejamento de derrotas.",
+    "D": "Mantém a escala exata em toda a extensão da carta, em qualquer latitude.",
+    "E": "Tem o ponto de vista no infinito, o que elimina a distorção nas bordas."
    },
    "correta": "C",
    "coment": {
@@ -583,11 +583,11 @@
    "dif": "média",
    "enunciado": "Nas cartas náuticas brasileiras, segundo Miguens, as profundidades e as altitudes têm como referência, respectivamente:",
    "alts": {
-    "A": "O nível médio do mar e o nível médio das preamares.",
-    "B": "O zero hidrográfico local e a preamar de sizígia.",
-    "C": "O nível médio do mar para ambas.",
+    "A": "O nível médio do mar e o nível médio das preamares de sizígia.",
+    "B": "O nível médio das baixa-mares de quadratura e o nível médio do mar.",
+    "C": "O nível médio do mar, tanto para as profundidades como para as altitudes.",
     "D": "O nível médio das baixa-mares de sizígia e o nível médio do mar.",
-    "E": "A baixa-mar de quadratura e o nível médio do mar."
+    "E": "O nível médio do mar e o nível médio das baixa-mares de sizígia."
    },
    "correta": "D",
    "coment": {
@@ -608,11 +608,11 @@
    "dif": "difícil",
    "enunciado": "À medida que a escala da carta diminui, os detalhes dos faróis vão sendo omitidos. Segundo Miguens, o PRIMEIRO detalhe a ser omitido é:",
    "alts": {
-    "A": "O alcance.",
-    "B": "O período.",
-    "C": "O número de grupos.",
-    "D": "A altitude do foco.",
-    "E": "A informação sobre a guarnição."
+    "A": "O alcance luminoso do farol.",
+    "B": "O período da característica.",
+    "C": "O número de grupos de luz.",
+    "D": "A altitude do foco do farol.",
+    "E": "A informação sobre guarnição."
    },
    "correta": "E",
    "coment": {
@@ -633,11 +633,11 @@
    "dif": "média",
    "enunciado": "Sobre diagramas de levantamentos e de confiabilidade, é correto afirmar:",
    "alts": {
-    "A": "Todas as cartas com escala de 1:500.000 e maiores devem conter diagrama de levantamentos; o de confiabilidade é reservado a casos especiais, em rotas por áreas inadequadamente pesquisadas e perigosas.",
-    "B": "Só os planos portuários têm diagrama de levantamentos.",
-    "C": "O diagrama de confiabilidade é obrigatório em todas as cartas.",
-    "D": "Esses diagramas são usados apenas na execução da derrota, nunca no planejamento.",
-    "E": "O diagrama de levantamentos substitui a data dos levantamentos no título."
+    "A": "Cartas em 1:500.000 ou maiores trazem o de levantamentos; o de confiabilidade é especial.",
+    "B": "Cartas em 1:500.000 ou maiores trazem o de confiabilidade; o de levantamentos é especial.",
+    "C": "O diagrama de confiabilidade é obrigatório em todas as cartas, qualquer que seja a escala.",
+    "D": "Os dois diagramas servem apenas à execução da derrota, e nunca ao seu planejamento.",
+    "E": "O diagrama de levantamentos substitui a indicação da data dos levantamentos no título."
    },
    "correta": "A",
    "coment": {
@@ -658,11 +658,11 @@
    "dif": "média",
    "enunciado": "Na correção de cartas a bordo, segundo Miguens:",
    "alts": {
-    "A": "Todos os avisos são lançados a caneta azul.",
-    "B": "Aviso Permanente é lançado a tinta violeta; Aviso-Rádio e Aviso Temporário, a lápis.",
-    "C": "Aviso-Rádio é lançado a tinta violeta.",
-    "D": "Informações canceladas devem ser rasuradas até ficarem ilegíveis.",
-    "E": "Aviso Temporário é lançado a tinta violeta e apagado depois."
+    "A": "Os Avisos Permanentes, os Temporários e os Avisos-Rádio vão todos a caneta azul.",
+    "B": "O Aviso Permanente vai a tinta violeta; o Temporário e o Aviso-Rádio, a lápis.",
+    "C": "O Aviso-Rádio vai a tinta violeta; o Permanente e o Temporário, a lápis.",
+    "D": "As informações canceladas devem ser rasuradas até que fiquem de todo ilegíveis.",
+    "E": "O Aviso Temporário vai a tinta violeta e é apagado quando perder a validade."
    },
    "correta": "B",
    "coment": {
@@ -686,16 +686,16 @@
     "A": "Apenas I e IV.",
     "B": "Apenas II e IV.",
     "C": "Apenas I, II e III.",
-    "D": "Apenas III e IV.",
-    "E": "I, II, III e IV."
+    "D": "Apenas I, III e IV.",
+    "E": "Apenas II, III e IV."
    },
    "correta": "C",
    "coment": {
     "A": "IV é falsa.",
     "B": "IV é falsa.",
     "C": "Correta: I, II e III estão no texto; IV é o contrário (sondagens esparsas = levantamento pouco detalhado).",
-    "D": "IV é falsa.",
-    "E": "IV é falsa."
+    "D": "IV é falsa, e II ficou de fora.",
+    "E": "IV é falsa, e I ficou de fora."
    },
    "fonte": "Miguens, Navegação: a ciência e a arte, v.1, Cap. 2, 2.8, p. 55–56 (PDF 58–59)",
    "origem": "inedita",
@@ -758,11 +758,11 @@
    "dif": "média",
    "enunciado": "Assinale a definição correta, segundo Miguens:",
    "alts": {
-    "A": "Proa é o rumo verdadeiro corrigido da corrente.",
-    "B": "Rumo prático é o rumo da agulha corrigido do desvio.",
-    "C": "Marcação relativa é medida a partir do norte magnético.",
-    "D": "Marcação polar é medida de 000° a 360° a partir da proa.",
-    "E": "Rumo no fundo é a direção resultante realmente navegada, normalmente a resultante entre o rumo na superfície e a corrente."
+    "A": "Proa é o rumo verdadeiro já corrigido do efeito da corrente e do vento.",
+    "B": "Rumo prático é o rumo da agulha corrigido apenas do desvio da agulha.",
+    "C": "Marcação relativa é a marcação medida a partir da direção do norte magnético.",
+    "D": "Marcação polar é a medida de 000° a 360°, no sentido horário, a partir da proa.",
+    "E": "Rumo no fundo é a direção resultante de fato navegada em relação ao fundo."
    },
    "correta": "E",
    "coment": {
@@ -808,11 +808,11 @@
    "dif": "média",
    "enunciado": "Sobre a atualização das cartas pela DHN:",
    "alts": {
-    "A": "A reimpressão cancela a edição anterior.",
-    "B": "A nova edição cancela a anterior; a reimpressão não cancela a impressão anterior da mesma edição.",
-    "C": "A nova edição só ocorre quando muda a projeção.",
-    "D": "Reimpressão e nova edição são a mesma coisa.",
-    "E": "Nenhuma das duas altera a data no centro da margem inferior."
+    "A": "A reimpressão cancela a edição anterior, e a nova edição apenas a complementa.",
+    "B": "A nova edição cancela a anterior; a reimpressão não cancela a anterior.",
+    "C": "A nova edição só é lançada quando muda o tipo de projeção usado na carta.",
+    "D": "Reimpressão e nova edição são a mesma coisa e produzem o mesmo efeito.",
+    "E": "Nenhuma das duas altera a data impressa no centro da margem inferior."
    },
    "correta": "B",
    "coment": {
@@ -884,11 +884,11 @@
    "dif": "média",
    "enunciado": "Segundo a Regra 3.1 do Cap. V, navios sem propulsão mecânica ficam isentos de várias regras, mas continuam obrigados a levar:",
    "alts": {
-    "A": "Ecobatímetro.",
-    "B": "Agulha giroscópica.",
-    "C": "AIS.",
-    "D": "VDR.",
-    "E": "Refletor radar (Reg. 19.2.1.7), se praticável."
+    "A": "Ecobatímetro ou outro meio eletrônico para medir e indicar a profundidade.",
+    "B": "Agulha giroscópica ou outro meio não magnético de indicar o rumo.",
+    "C": "Sistema de identificação automática (AIS), em operação permanente.",
+    "D": "Registrador de dados de viagem (VDR) ou o registrador simplificado.",
+    "E": "Refletor radar (Regra 19.2.1.7), se isso for praticável."
    },
    "correta": "E",
    "coment": {
@@ -909,11 +909,11 @@
    "dif": "média",
    "enunciado": "O que a Regra 10.7 permite a um navio em relação a um sistema de roteamento obrigatório adotado pela IMO?",
    "alts": {
-    "A": "Ignorá-lo sempre que o tráfego estiver baixo.",
-    "B": "Deixar de usá-lo apenas por motivos imperiosos, registrando o motivo no diário de navegação.",
-    "C": "Deixar de usá-lo mediante autorização verbal do VTS.",
-    "D": "Usá-lo só em viagem internacional.",
-    "E": "Desviar-se dele se a velocidade for menor que 6 nós."
+    "A": "Ignorá-lo sempre que o tráfego estiver baixo, a critério do oficial de serviço.",
+    "B": "Deixar de usá-lo só por motivos imperiosos, registrando-os no diário de navegação.",
+    "C": "Deixar de usá-lo mediante simples autorização verbal do VTS responsável pela área.",
+    "D": "Usá-lo obrigatoriamente apenas quando o navio estiver em viagem internacional.",
+    "E": "Desviar-se dele livremente quando a velocidade do navio for inferior a 6 nós."
    },
    "correta": "B",
    "coment": {
@@ -934,11 +934,11 @@
    "dif": "difícil",
    "enunciado": "Sobre a patrulha de gelo (Ice Patrol) da Regra 6, assinale a opção correta:",
    "alts": {
-    "A": "Atua no Atlântico Sul e é gerida pelo Brasil.",
-    "B": "A estação de gelo vai de 15 de fevereiro a 1º de julho e a gestão é do Governo dos EUA.",
-    "C": "É gratuita apenas para navios americanos.",
-    "D": "É gerida pela IMO, e a estação dura o ano todo.",
-    "E": "A estação de gelo vai de 1º de dezembro a 15 de março."
+    "A": "Atua no Atlântico Sul, é gerida pelo Governo do Brasil e opera durante o inverno.",
+    "B": "A estação de gelo vai de 15 de fevereiro a 1º de julho, com gestão dos EUA.",
+    "C": "Atua no Atlântico Norte e é gratuita apenas para os navios de bandeira americana.",
+    "D": "É gerida diretamente pela IMO, e a estação de gelo se estende por todo o ano.",
+    "E": "A estação de gelo vai de 1º de dezembro a 15 de março, com gestão do Canadá."
    },
    "correta": "B",
    "coment": {
@@ -959,11 +959,11 @@
    "dif": "média",
    "enunciado": "A Regra 16.2 estabelece que, havendo pane de um equipamento exigido pelo Cap. V, o navio:",
    "alts": {
-    "A": "Não pode zarpar nem prosseguir viagem.",
-    "B": "Deve retornar ao porto de saída.",
-    "C": "Não fica inavegável, desde que o comandante considere o equipamento inoperante ao planejar e executar a viagem.",
-    "D": "Só pode navegar de dia.",
-    "E": "Precisa de prático obrigatório."
+    "A": "Não pode zarpar nem prosseguir viagem enquanto o equipamento não for reparado.",
+    "B": "Deve retornar de imediato ao porto de saída e comunicar o fato à bandeira.",
+    "C": "Não fica inavegável; o comandante leva a pane em conta ao planejar a viagem.",
+    "D": "Pode prosseguir a viagem apenas de dia e com visibilidade superior a 2 milhas.",
+    "E": "Fica obrigado a embarcar prático até o primeiro porto com oficina de reparo."
    },
    "correta": "C",
    "coment": {
@@ -1084,11 +1084,11 @@
    "dif": "média",
    "enunciado": "Quem deve ter AIS a bordo?",
    "alts": {
-    "A": "Somente navios de passageiros.",
-    "B": "Navios de 300 AB ou mais em viagem internacional, cargueiros de 500 AB ou mais fora de viagem internacional e todos os de passageiros.",
-    "C": "Todos os navios, qualquer porte.",
-    "D": "Apenas navios de 3.000 AB ou mais.",
-    "E": "Só petroleiros."
+    "A": "Somente os navios de passageiros, qualquer que seja o porte ou o tipo de viagem.",
+    "B": "De 300 AB em viagem internacional, cargueiros de 500 AB fora dela e os de passageiros.",
+    "C": "De 500 AB em viagem internacional, cargueiros de 300 AB fora dela e os de passageiros.",
+    "D": "Apenas os navios de 3.000 AB ou mais em viagem internacional, inclusive de passageiros.",
+    "E": "Os petroleiros e os demais navios-tanque de 150 AB ou mais, em qualquer tipo de viagem."
    },
    "correta": "B",
    "coment": {
@@ -1109,11 +1109,11 @@
    "dif": "difícil",
    "enunciado": "O aparelho de governo deve ser testado e o exercício de governo de emergência realizado, respectivamente:",
    "alts": {
-    "A": "Em até 12 h antes da saída; e pelo menos a cada 3 meses.",
-    "B": "Em até 24 h antes da saída; e todo mês.",
-    "C": "Em até 12 h antes da saída; e todo ano.",
-    "D": "Semanalmente; e a cada 6 meses.",
-    "E": "Na saída do porto; e a cada 12 meses."
+    "A": "Em até 12 h antes da saída; e ao menos a cada 3 meses.",
+    "B": "Em até 24 h antes da saída; e ao menos uma vez por mês.",
+    "C": "Em até 12 h antes da saída; e ao menos uma vez por ano.",
+    "D": "Uma vez por semana; e ao menos a cada 6 meses.",
+    "E": "No momento da saída; e ao menos a cada 12 meses."
    },
    "correta": "A",
    "coment": {
@@ -1134,11 +1134,11 @@
    "dif": "média",
    "enunciado": "O que o LRIT transmite automaticamente?",
    "alts": {
-    "A": "Rumo, velocidade e carga.",
+    "A": "Identidade do navio, rumo, velocidade, tipo de carga e porto de destino.",
     "B": "Identidade do navio, posição (latitude e longitude) e data e hora da posição.",
-    "C": "Calado e condições meteorológicas.",
-    "D": "Apenas a posição.",
-    "E": "Dados do VDR."
+    "C": "Identidade do navio, calado atual e condições meteorológicas observadas.",
+    "D": "Apenas a posição do navio, sem identificação nem referência de data e hora.",
+    "E": "Os dados gravados no registrador de viagem (VDR) nas últimas doze horas."
    },
    "correta": "B",
    "coment": {
@@ -1160,10 +1160,10 @@
    "enunciado": "Na abordagem de Nayak, as quatro folgas de um navio em águas restritas (L, A, U, H) são, respectivamente:",
    "alts": {
     "A": "Longitudinal, transversal, abaixo da quilha e altura livre (air draft).",
-    "B": "Lateral, aérea, útil e horizontal.",
-    "C": "Leme, amura, ré e proa.",
-    "D": "Longitudinal, alinhamento, ré e altura.",
-    "E": "Largura, altura, calado e distância."
+    "B": "Lateral, de altura livre, de utilização do canal e horizontal na bacia.",
+    "C": "De leme, de amura, de popa e de proa em relação às margens do canal.",
+    "D": "Longitudinal, de alinhamento, de popa e altura livre sob as pontes.",
+    "E": "De largura, de profundidade, de calado e de distância até o cais."
    },
    "correta": "A",
    "coment": {
@@ -1184,11 +1184,11 @@
    "dif": "média",
    "enunciado": "O abort point é:",
    "alts": {
-    "A": "O ponto em que o prático embarca.",
-    "B": "O último ponto em que ainda é possível desistir e voltar a águas abertas; depois dele o navio tem de seguir.",
-    "C": "O ponto de fundeio de emergência.",
-    "D": "O ponto onde se reduz a velocidade para 6 nós.",
-    "E": "O ponto de chegada ao cais."
+    "A": "O ponto em que o prático embarca e assume a assessoria da manobra de entrada.",
+    "B": "O último ponto em que dá para desistir e voltar; depois dele é preciso seguir.",
+    "C": "O ponto escolhido para o fundeio de emergência caso a manobra tenha de parar.",
+    "D": "O ponto em que o navio reduz para 6 nós e passa os cabos dos rebocadores.",
+    "E": "O ponto de chegada ao cais, em que termina a execução do plano de passagem."
    },
    "correta": "B",
    "coment": {
@@ -1235,10 +1235,10 @@
    "enunciado": "Pelas razões de ICORELS, a folga abaixo da quilha em relação ao calado (UKC/calado) vale aproximadamente:",
    "alts": {
     "A": "0,20 em mar aberto e 0,07 em área de manobra abrigada.",
-    "B": "0,07 em mar aberto e 0,20 em área abrigada.",
-    "C": "0,10 em mar aberto e 0,15 em área abrigada.",
-    "D": "0,50 em mar aberto e 0,10 em área abrigada.",
-    "E": "0,15 em qualquer área."
+    "B": "0,07 em mar aberto e 0,20 em área de manobra abrigada.",
+    "C": "0,10 em mar aberto e 0,15 em área de manobra abrigada.",
+    "D": "0,50 em mar aberto e 0,10 em área de manobra abrigada.",
+    "E": "0,15 em mar aberto e 0,15 em área de manobra abrigada."
    },
    "correta": "A",
    "coment": {
@@ -1334,19 +1334,19 @@
    "dif": "média",
    "enunciado": "Com vento por bombordo ao navegar em canal, o prático deve:",
    "alts": {
-    "A": "Posicionar o passadiço a boreste do eixo e governar num rumo menor que a direção geral do canal.",
-    "B": "Posicionar o passadiço a bombordo do eixo e governar num rumo maior.",
-    "C": "Navegar exatamente sobre o eixo e ignorar o vento.",
-    "D": "Fundear no canal.",
-    "E": "Aumentar a velocidade ao máximo."
+    "A": "Posicionar o passadiço a boreste do eixo e governar abaixo do rumo do canal.",
+    "B": "Posicionar o passadiço a bombordo do eixo e governar acima do rumo do canal.",
+    "C": "Posicionar o passadiço sobre o eixo e governar exatamente no rumo do canal.",
+    "D": "Posicionar o passadiço a boreste do eixo e governar acima do rumo do canal.",
+    "E": "Posicionar o passadiço a bombordo do eixo e governar abaixo do rumo do canal."
    },
    "correta": "A",
    "coment": {
     "A": "Correta: passadiço a BE do eixo e rumo menor que a direção do canal.",
     "B": "Errado: a posição e o rumo estão invertidos.",
     "C": "Errado: é preciso compensar o vento.",
-    "D": "Errado: não é a medida indicada.",
-    "E": "Errado: não é a medida indicada."
+    "D": "Errado: a boreste do eixo, mas com rumo menor que o do canal.",
+    "E": "Errado: o passadiço deve ficar a boreste do eixo."
    },
    "fonte": "Nayak, Marine Pilotage",
    "origem": "inedita"
@@ -1359,11 +1359,11 @@
    "dif": "difícil",
    "enunciado": "Os três fatores para determinar o rumo a governar (course to steer) no canal são:",
    "alts": {
-    "A": "Velocidade, calado e maré.",
-    "B": "Posição em relação ao eixo, set efetivo (dash) e set tolerável máximo do canal.",
-    "C": "Largura, comprimento e boca.",
-    "D": "Vento, mar e visibilidade.",
-    "E": "Rumo da agulha, desvio e declinação."
+    "A": "Velocidade do navio, calado de saída e altura da maré prevista no canal.",
+    "B": "Posição em relação ao eixo, set efetivo (dash) e set tolerável máximo.",
+    "C": "Largura do canal, comprimento do navio e boca na altura da meia-nau.",
+    "D": "Direção do vento, estado do mar e visibilidade reinante no momento.",
+    "E": "Rumo da agulha, desvio da agulha e declinação magnética do local."
    },
    "correta": "B",
    "coment": {
@@ -1434,11 +1434,11 @@
    "dif": "média",
    "enunciado": "A projeção de Mercator é classificada como:",
    "alts": {
-    "A": "Cônica conforme, e a loxodromia aparece como curva.",
-    "B": "Cilíndrica equatorial conforme, e a loxodromia aparece como linha reta.",
-    "C": "Plana equivalente, e a ortodromia aparece como reta.",
-    "D": "Cilíndrica equivalente, e a loxodromia aparece como curva.",
-    "E": "Cônica equivalente."
+    "A": "Cônica conforme, e a loxodromia aparece como uma linha curva.",
+    "B": "Cilíndrica equatorial conforme, e a loxodromia aparece como reta.",
+    "C": "Plana equivalente, e a ortodromia aparece como uma linha reta.",
+    "D": "Cilíndrica equivalente, e a loxodromia aparece como uma curva.",
+    "E": "Cônica equivalente, e a ortodromia aparece como uma linha reta."
    },
    "correta": "B",
    "coment": {
@@ -1484,11 +1484,11 @@
    "dif": "difícil",
    "enunciado": "Segundo as classificações de escala da DHN:",
    "alts": {
-    "A": "Planos têm escala igual ou maior que 1:25.000 e Cartas Gerais menor que 1:3.000.000.",
-    "B": "Planos têm escala menor que 1:25.000.",
-    "C": "Cartas Particulares têm escala menor que 1:150.000.",
-    "D": "Cartas Gerais têm escala maior que 1:150.000.",
-    "E": "Cartas de Pequenos Trechos têm escala maior que 1:25.000."
+    "A": "Planos: 1:25.000 ou maior; Cartas Gerais: menor que 1:3.000.000.",
+    "B": "Planos: menor que 1:25.000; Cartas Gerais: maior que 1:3.000.000.",
+    "C": "Planos: 1:50.000 ou maior; Cartas Gerais: menor que 1:1.500.000.",
+    "D": "Planos: 1:150.000 ou maior; Cartas Gerais: menor que 1:500.000.",
+    "E": "Planos: 1:10.000 ou maior; Cartas Gerais: menor que 1:1.000.000."
    },
    "correta": "A",
    "coment": {
@@ -1535,10 +1535,10 @@
    "enunciado": "Quanto à atualização de cartas, os Avisos aos Navegantes permanentes são lançados e os temporários e Avisos-Rádio são lançados, respectivamente:",
    "alts": {
     "A": "A lápis; a tinta violeta.",
-    "B": "A tinta violeta, sem rasuras; a lápis.",
+    "B": "A tinta violeta; a lápis.",
     "C": "A tinta vermelha; a tinta preta.",
-    "D": "Ambos a tinta violeta.",
-    "E": "Ambos a lápis."
+    "D": "A tinta violeta; a tinta violeta.",
+    "E": "A lápis; a lápis."
    },
    "correta": "B",
    "coment": {
@@ -1559,11 +1559,11 @@
    "dif": "média",
    "enunciado": "Sobre a atualização de cartas por edições:",
    "alts": {
-    "A": "A reimpressão cancela a edição anterior.",
-    "B": "A nova edição cancela a anterior; a reimpressão não cancela.",
-    "C": "Nem a nova edição nem a reimpressão cancelam a anterior.",
-    "D": "Só a nova edição de carta digital cancela a anterior.",
-    "E": "Qualquer carta mais nova prevalece, sem exceção."
+    "A": "A reimpressão cancela a edição anterior; a nova edição não a cancela.",
+    "B": "A nova edição cancela a anterior; a reimpressão não a cancela.",
+    "C": "Nem a nova edição nem a reimpressão cancelam a edição anterior.",
+    "D": "Só a nova edição da carta digital cancela a edição anterior em papel.",
+    "E": "Tanto a nova edição quanto a reimpressão cancelam a edição anterior."
    },
    "correta": "B",
    "coment": {
@@ -1610,10 +1610,10 @@
    "enunciado": "Uma milha náutica e uma amarra (medida) valem, respectivamente:",
    "alts": {
     "A": "1.852 m e cerca de 183 m.",
-    "B": "1.609 m e 100 m.",
-    "C": "1.852 m e 100 m.",
-    "D": "1.000 m e 183 m.",
-    "E": "1.852 m e 18,3 m."
+    "B": "1.609 m e cerca de 183 m.",
+    "C": "1.852 m e cerca de 100 m.",
+    "D": "1.000 m e cerca de 183 m.",
+    "E": "1.852 m e cerca de 18,3 m."
    },
    "correta": "A",
    "coment": {

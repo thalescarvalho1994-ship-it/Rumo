@@ -267,11 +267,11 @@
    "dif": "fácil",
    "enunciado": "Aberturas usualmente retangulares feitas na borda-falsa, com grade fixa ou portinhola que se abre de dentro para fora, para dar saída às grandes massas de água que embarcam no convés em mar grosso. Segundo o “Arte Naval”, trata-se de:",
    "alts": {
-    "A": "Embornais.",
-    "B": "Gateiras.",
+    "A": "Embornais de borda.",
+    "B": "Gateiras de borda.",
     "C": "Saídas de água.",
-    "D": "Vigias.",
-    "E": "Escovéns."
+    "D": "Vigias de borda.",
+    "E": "Escovéns de borda."
    },
    "correta": "C",
    "coment": {
@@ -417,11 +417,11 @@
    "dif": "difícil",
    "enunciado": "Sobre o calcanhar (skeg), segundo o “Arte Naval”, é correto afirmar que:",
    "alts": {
-    "A": "É a fiada de chapas mais próxima da quilha.",
-    "B": "É uma mudança brusca de direção da superfície do casco.",
-    "C": "É peça reforçada no costado de rebocadores, para proteção nas atracações.",
-    "D": "É parte saliente formada pelo pé de cadaste e pela extremidade posterior da quilha; dá maior estabilidade de curso e apoio para picadeiros a ré.",
-    "E": "É o espaço onde trabalha o hélice, limitado pelos cadastes interior e exterior."
+    "A": "É a fiada de chapas do forro exterior imediatamente junto à quilha, de um lado e de outro dela.",
+    "B": "É a mudança brusca de direção na superfície do casco, onde o fundo encontra o costado do navio.",
+    "C": "É a peça reforçada instalada no costado dos rebocadores para proteger o casco nas atracações.",
+    "D": "É a saliência do pé de cadaste e da quilha a ré; dá estabilidade de curso e apoio a picadeiros.",
+    "E": "É o espaço em que trabalha o hélice, limitado pelo cadaste exterior e pelo cadaste interior."
    },
    "correta": "D",
    "coment": {
@@ -492,11 +492,11 @@
    "dif": "média",
    "enunciado": "Um navio com 18 t/cm descarrega 270 t de carga, com o centro de gravidade da carga na vertical do centro de flutuação. Segundo o “Arte Naval”, o que acontece com o calado?",
    "alts": {
-    "A": "Diminui 15 cm só a vante.",
-    "B": "Diminui 1,5 cm igualmente.",
-    "C": "Aumenta 15 cm, por perda de flutuabilidade.",
-    "D": "Não muda, pois o peso estava sobre o CF.",
-    "E": "Diminui 15 cm a vante e a ré, sem alterar o trim."
+    "A": "O calado diminui 15 cm apenas a vante, apopando o navio.",
+    "B": "O calado diminui 1,5 cm igualmente a vante e a ré.",
+    "C": "O calado aumenta 15 cm por igual, pela perda de flutuabilidade.",
+    "D": "O calado não muda, pois o peso saiu na vertical do CF.",
+    "E": "O calado diminui 15 cm a vante e a ré, sem alterar o trim."
    },
    "correta": "E",
    "coment": {
@@ -518,9 +518,9 @@
    "enunciado": "Segundo o “Arte Naval”, a diferença entre o deslocamento máximo e o deslocamento mínimo de um navio, que representa o peso que ele é capaz de embarcar, chama-se:",
    "alts": {
     "A": "Expoente de carga (deadweight).",
-    "B": "Arqueação bruta.",
-    "C": "Porte útil (carga paga).",
-    "D": "Deslocamento padrão.",
+    "B": "Tonelagem de arqueação bruta.",
+    "C": "Porte útil, ou carga paga.",
+    "D": "Deslocamento padrão (standard).",
     "E": "Reserva de flutuabilidade."
    },
    "correta": "A",
@@ -542,11 +542,11 @@
    "dif": "média",
    "enunciado": "A relação entre o volume deslocado e o volume de um sólido de comprimento igual ao do navio na flutuação e seção transversal igual à parte imersa da seção mestra, usada principalmente nos cálculos de resistência à propulsão, é o coeficiente:",
    "alts": {
-    "A": "de bloco.",
-    "B": "prismático (longitudinal).",
-    "C": "da seção mestra.",
-    "D": "da área de flutuação.",
-    "E": "de finura da proa."
+    "A": "Coeficiente de bloco.",
+    "B": "Coeficiente prismático (longitudinal).",
+    "C": "Coeficiente da seção mestra.",
+    "D": "Coeficiente da área de flutuação.",
+    "E": "Coeficiente prismático vertical."
    },
    "correta": "B",
    "coment": {
@@ -567,11 +567,11 @@
    "dif": "fácil",
    "enunciado": "Sobre a arqueação bruta (AB), segundo o “Arte Naval”, é correto afirmar:",
    "alts": {
-    "A": "É expressa em toneladas métricas e mede o peso do navio leve.",
-    "B": "É igual ao expoente de carga em água salgada.",
-    "C": "É valor adimensional, proporcional ao volume interno, calculado pelo volume moldado de todos os espaços fechados.",
-    "D": "Corresponde a 100 pés cúbicos por tonelada de peso.",
-    "E": "Só se aplica a navios de guerra."
+    "A": "É expressa em toneladas métricas e mede o peso do navio leve, calculado pelo volume de carena.",
+    "B": "É igual ao expoente de carga em água salgada e mede o peso total que o navio pode embarcar.",
+    "C": "É valor adimensional, proporcional ao volume moldado de todos os espaços fechados do navio.",
+    "D": "É a medida de 100 pés cúbicos por tonelada de peso de todos os espaços de carga do navio.",
+    "E": "É o volume apenas dos espaços destinados à carga e a passageiros, expresso em metros cúbicos."
    },
    "correta": "C",
    "coment": {
@@ -579,7 +579,7 @@
     "B": "Expoente de carga é peso; AB é volume.",
     "C": "Correta: art. 2.78. É usada para regras de segurança e taxas.",
     "D": "100 pés cúbicos (2,83 m³) era a tonelada de arqueação da antiga TAB, uma medida de volume.",
-    "E": "Aplica-se aos navios em geral (Convenção de 1969)."
+    "E": "Errado: considera o volume de todos os espaços fechados, não só carga e passageiros, e é adimensional."
    },
    "fonte": "Fonseca, Arte Naval v.1, 8ª ed. (2019), Cap. 2, arts. 2.78–2.79, PDF 104",
    "origem": "inedita",
@@ -617,11 +617,11 @@
    "dif": "difícil",
    "enunciado": "Sobre as perpendiculares, segundo o “Arte Naval”:",
    "alts": {
-    "A": "A PP-AV passa pelo ponto mais saliente da roda de proa.",
-    "B": "A PP-AR passa sempre pelo cadaste exterior.",
-    "C": "As perpendiculares são paralelas à linha-d’água.",
-    "D": "O comprimento entre perpendiculares é o maior comprimento do navio.",
-    "E": "A PP-AV é a vertical tirada na interseção da linha-d’água no calado de projeto com o contorno da roda de proa; nos navios com leme e hélice no plano diametral, a PP-AR passa pelo centro da madre do leme."
+    "A": "A PP-AV é a vertical que passa pelo ponto mais saliente da roda de proa, acima ou abaixo da água; a PP-AR passa pelo extremo da popa.",
+    "B": "A PP-AR passa sempre pela face de ré do cadaste exterior; a PP-AV passa pelo ponto mais saliente do bico de proa, quando houver.",
+    "C": "As perpendiculares são planos paralelos à linha-d'água de projeto, tirados pelo fundo da quilha e pelo convés principal a meia-nau.",
+    "D": "A distância entre as duas perpendiculares é o maior comprimento do navio, medido entre os pontos extremos da proa e da popa.",
+    "E": "A PP-AV é a vertical onde a flutuação de projeto corta a roda de proa; a PP-AR passa pela madre do leme, nos navios com leme e hélice no plano diametral."
    },
    "correta": "E",
    "coment": {
@@ -642,19 +642,19 @@
    "dif": "média",
    "enunciado": "Segundo o “Arte Naval”, a reserva de flutuabilidade:",
    "alts": {
-    "A": "É o volume da parte do navio acima da água que pode ser tornada estanque; nos navios de guerra usuais varia de 50 a 75% do deslocamento normal.",
-    "B": "É a altura entre a linha-d’água e o convés principal, medida a meia-nau.",
-    "C": "É o peso máximo de carga paga.",
-    "D": "Só existe em navios com fundo duplo.",
-    "E": "É calculada pela distância GM."
+    "A": "É o volume acima da água que pode ser estanque; em navios de guerra usuais, 50 a 75% do deslocamento normal.",
+    "B": "É a altura entre a flutuação e o convés principal, medida a meia-nau; nos navios de guerra, de 50 a 75% do pontal.",
+    "C": "É o peso máximo de carga paga que ainda se pode embarcar; nos navios de guerra, de 50 a 75% do porte bruto.",
+    "D": "É o volume dos tanques do duplo fundo que podem ser esgotados; nos navios de guerra, de 5 a 10% do deslocamento.",
+    "E": "É o volume da carena abaixo da flutuação que pode ser tornado estanque; nos navios de guerra, de 20 a 25%."
    },
    "correta": "A",
    "coment": {
     "A": "Correta: art. 2.27 (num submarino em deslocamento normal, cerca de 30%).",
     "B": "Essa altura é a borda-livre (art. 2.28).",
     "C": "Carga paga é o porte útil.",
-    "D": "Não depende de fundo duplo.",
-    "E": "GM é a altura metacêntrica, ligada à estabilidade."
+    "D": "Errado: a reserva é o volume acima da flutuação que pode ser tornado estanque.",
+    "E": "Errado: a reserva é o volume ACIMA da flutuação."
    },
    "fonte": "Fonseca, Arte Naval v.1, 8ª ed. (2019), Cap. 2, arts. 2.27–2.28, PDF 84",
    "origem": "inedita",
@@ -743,11 +743,11 @@
    "dif": "média",
    "enunciado": "O afastamento lateral das paredes da construção sobre o convés em relação ao costado define: até 4% da boca é _____; acima de 4% é _____.",
    "alts": {
-    "A": "casaria; superestrutura.",
+    "A": "casaria (deckhouse); superestrutura.",
     "B": "superestrutura; casaria (deckhouse).",
-    "C": "tombadilho; castelo.",
-    "D": "poço; tombadilho.",
-    "E": "castelo; casaria."
+    "C": "tombadilho; castelo de proa.",
+    "D": "poço do convés; tombadilho.",
+    "E": "castelo de proa; casaria (deckhouse)."
    },
    "correta": "B",
    "coment": {
@@ -818,11 +818,11 @@
    "dif": "média",
    "enunciado": "Sobre o cabrestante e o molinete, é correto afirmar que:",
    "alts": {
-    "A": "Ambos têm eixo horizontal.",
-    "B": "O cabrestante tem tambor de eixo vertical; o molinete tem eixo horizontal, com coroas de barbotim, e fica na proa.",
-    "C": "O cabrestante tem eixo horizontal; o molinete, vertical.",
-    "D": "Ambos têm eixo vertical.",
-    "E": "Cabrestante e molinete são o mesmo equipamento."
+    "A": "Ambos têm tambor de eixo horizontal; o cabrestante é o que traz as coroas de barbotim.",
+    "B": "O cabrestante tem eixo vertical; o molinete, eixo horizontal, com barbotins, na proa.",
+    "C": "O cabrestante tem eixo horizontal; o molinete, eixo vertical, com barbotins, na popa.",
+    "D": "Ambos têm tambor de eixo vertical; o molinete é o que fica instalado a ré no navio.",
+    "E": "São o mesmo aparelho, chamado cabrestante a vante e molinete quando instalado a ré."
    },
    "correta": "B",
    "coment": {
@@ -843,11 +843,11 @@
    "dif": "média",
    "enunciado": "As bolinas (bilge keels) servem para:",
    "alts": {
-    "A": "Aumentar a velocidade.",
-    "B": "Amortecer a amplitude dos balanços.",
-    "C": "Proteger o hélice.",
-    "D": "Sustentar o eixo propulsor.",
-    "E": "Aumentar o calado."
+    "A": "Aumentar a velocidade do navio em mar aberto.",
+    "B": "Amortecer a amplitude dos balanços do navio.",
+    "C": "Proteger o hélice nas atracações e docagens.",
+    "D": "Sustentar o eixo propulsor fora da carena.",
+    "E": "Aumentar o calado e o deslocamento do navio."
    },
    "correta": "B",
    "coment": {
@@ -869,18 +869,18 @@
    "enunciado": "Quanto ao alojamento de pessoas a bordo, segundo o Arte Naval:",
    "alts": {
     "A": "Camarote aloja de 1 a 4 pessoas; alojamento, mais de 4.",
-    "B": "Camarote aloja só 1 pessoa; alojamento, 2.",
-    "C": "Camarote e alojamento são sinônimos.",
-    "D": "Alojamento aloja até 4; camarote, mais de 4.",
-    "E": "Camarote aloja só o Comandante."
+    "B": "Camarote aloja apenas 1 pessoa; alojamento, de 2 a 4.",
+    "C": "Camarote aloja até 8 pessoas; alojamento, mais de 8.",
+    "D": "Camarote aloja mais de 4 pessoas; alojamento, de 1 a 4.",
+    "E": "Camarote é só de oficiais; alojamento, só de passageiros."
    },
    "correta": "A",
    "coment": {
     "A": "Correta: camarote de 1 a 4; alojamento, mais de 4.",
     "B": "Errado: números incorretos.",
-    "C": "Errado: não são sinônimos.",
+    "C": "Errado: camarote aloja de 1 a 4 pessoas.",
     "D": "Errado: invertido.",
-    "E": "Errado: câmara é o compartimento do Comandante."
+    "E": "Errado: a distinção é pelo número de pessoas alojadas."
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 1",
    "origem": "inedita"
@@ -893,11 +893,11 @@
    "dif": "difícil",
    "enunciado": "Os braços que sustentam a parte do eixo propulsor fora da carena, em navios de mais de um hélice, chamam-se:",
    "alts": {
-    "A": "Bolinas.",
+    "A": "Bolinas do eixo propulsor.",
     "B": "Pés-de-galinha (shaft brackets).",
-    "C": "Guarda do hélice.",
+    "C": "Guarda do hélice (propeller guard).",
     "D": "Tubo telescópico do eixo.",
-    "E": "Suplemento de válvula."
+    "E": "Suplemento de válvula do casco."
    },
    "correta": "B",
    "coment": {
@@ -918,11 +918,11 @@
    "dif": "média",
    "enunciado": "Sobre o zinco protetor:",
    "alts": {
-    "A": "É peça de zinco fundido que reforça o casco.",
-    "B": "É peça de zinco laminado preso à carena ou ao tanque para proteger o aço da ação galvânica da água do mar.",
-    "C": "Substitui a pintura anticorrosiva.",
-    "D": "Serve para aumentar a estabilidade.",
-    "E": "É instalado só no hélice."
+    "A": "É peça de zinco fundido soldada ao casco para reforçar localmente a estrutura da carena.",
+    "B": "É peça de zinco laminado na carena ou tanque que protege o aço da ação galvânica.",
+    "C": "É chapa de zinco que substitui a pintura anticorrosiva nas obras vivas do navio.",
+    "D": "É lastro de zinco fixado junto à quilha para aumentar a estabilidade do navio.",
+    "E": "É capa de zinco colocada no hélice para evitar a erosão causada pela cavitação."
    },
    "correta": "B",
    "coment": {
@@ -943,19 +943,19 @@
    "dif": "fácil",
    "enunciado": "O Princípio de Arquimedes aplicado ao navio estabelece que o empuxo:",
    "alts": {
-    "A": "É igual ao peso do navio multiplicado pelo calado.",
-    "B": "É igual ao peso do volume de líquido deslocado e se aplica no centro de carena, de baixo para cima.",
-    "C": "Se aplica no centro de gravidade.",
-    "D": "É nulo com o navio em repouso.",
-    "E": "Depende só da boca."
+    "A": "É igual ao peso do navio multiplicado pelo calado médio e se aplica no centro de gravidade.",
+    "B": "É igual ao peso do líquido deslocado e se aplica no centro de carena, de baixo para cima.",
+    "C": "É igual ao peso do líquido deslocado e se aplica no centro de gravidade, de cima para baixo.",
+    "D": "É igual ao peso do volume emerso do casco e se aplica no centro de flutuação, de baixo para cima.",
+    "E": "É igual ao volume total do casco e se aplica no metacentro, na direção perpendicular à quilha."
    },
    "correta": "B",
    "coment": {
     "A": "Errado: não é essa a definição.",
     "B": "Correta: empuxo = peso do líquido deslocado, aplicado no centro de carena.",
     "C": "Errado: o peso é que se aplica em G.",
-    "D": "Errado: em repouso, empuxo e peso são iguais.",
-    "E": "Errado: depende do volume deslocado."
+    "D": "Errado: é o peso do volume deslocado (imerso), aplicado no centro de carena.",
+    "E": "Errado: depende do volume deslocado e aplica-se no centro de carena."
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 2",
    "origem": "inedita"
@@ -968,11 +968,11 @@
    "dif": "média",
    "enunciado": "Sobre a reserva de flutuabilidade:",
    "alts": {
-    "A": "É o volume abaixo da flutuação, em m³.",
-    "B": "É o volume acima da flutuação que pode ser tornado estanque, em porcentagem do volume deslocado, e nos navios de guerra é de 50% a 75%.",
-    "C": "Independe da borda-livre.",
-    "D": "É maior quanto menor a borda-livre.",
-    "E": "É nula nos navios mercantes."
+    "A": "É o volume abaixo da flutuação que pode ser estanque, em %; nos navios de guerra, 50 a 75%.",
+    "B": "É o volume acima da flutuação que pode ser estanque, em %; nos navios de guerra, 50 a 75%.",
+    "C": "É o volume acima da flutuação, estanque ou não, e independe da borda-livre do navio.",
+    "D": "É o volume acima da flutuação e é tanto maior quanto menor for a borda-livre do navio.",
+    "E": "É o volume dos tanques vazios do duplo fundo, sendo praticamente nula nos mercantes."
    },
    "correta": "B",
    "coment": {
@@ -1118,11 +1118,11 @@
    "dif": "média",
    "enunciado": "O expoente de carga (deadweight) é calculado como:",
    "alts": {
-    "A": "Deslocamento máximo − deslocamento mínimo (leve).",
-    "B": "Deslocamento máximo + deslocamento leve.",
-    "C": "Arqueação bruta − arqueação líquida.",
-    "D": "Deslocamento normal − deslocamento padrão.",
-    "E": "Peso da carga paga apenas."
+    "A": "Deslocamento máximo menos deslocamento leve.",
+    "B": "Deslocamento máximo mais deslocamento leve.",
+    "C": "Arqueação bruta menos arqueação líquida.",
+    "D": "Deslocamento normal menos deslocamento padrão.",
+    "E": "Deslocamento máximo menos deslocamento normal."
    },
    "correta": "A",
    "coment": {
@@ -1130,7 +1130,7 @@
     "B": "Errado: não se soma.",
     "C": "Errado: arqueação não é peso.",
     "D": "Errado: não é a definição.",
-    "E": "Errado: a carga paga é o porte útil."
+    "E": "Errado: subtrai-se o deslocamento mínimo (leve), não o normal."
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 2",
    "origem": "inedita"
@@ -1143,11 +1143,11 @@
    "dif": "média",
    "enunciado": "Sobre a arqueação bruta, é correto afirmar que:",
    "alts": {
-    "A": "É expressa em toneladas de peso.",
-    "B": "É um valor adimensional, proporcional ao volume dos espaços fechados.",
-    "C": "Equivale ao deslocamento.",
-    "D": "É igual ao porte bruto.",
-    "E": "É medida em m³ de carga."
+    "A": "É expressa em toneladas de peso, proporcional ao deslocamento.",
+    "B": "É adimensional, proporcional ao volume dos espaços fechados.",
+    "C": "É expressa em toneladas e equivale ao deslocamento carregado.",
+    "D": "É adimensional e proporcional ao porte bruto do navio.",
+    "E": "É expressa em metros cúbicos e mede apenas os porões de carga."
    },
    "correta": "B",
    "coment": {
@@ -1193,19 +1193,19 @@
    "dif": "média",
    "enunciado": "Na escala de calado, os algarismos:",
    "alts": {
-    "A": "Começam a contar na linha d'água de verão.",
-    "B": "Têm zero na linha do fundo da quilha, escrevem-se só os números pares e a marcação indica o calado quando a água toca o limbo inferior.",
-    "C": "Escrevem-se todos os números.",
-    "D": "São escritos só nas alhetas.",
-    "E": "São sempre brancos."
+    "A": "O zero fica na linha-d'água de verão, e todos os algarismos são escritos em sequência.",
+    "B": "O zero é o fundo da quilha, só há números pares e o calado se lê no limbo inferior.",
+    "C": "O zero é o fundo da quilha, só há números ímpares e o calado se lê no limbo superior.",
+    "D": "Escrevem-se todos os números, e o calado se lê quando a água toca o limbo superior.",
+    "E": "Só há números pares, pintados apenas nas alhetas, com o zero no convés principal."
    },
    "correta": "B",
    "coment": {
     "A": "Errado: o zero é na linha do fundo da quilha.",
     "B": "Correta: zero no fundo da quilha, só números pares.",
-    "C": "Errado: só os pares.",
-    "D": "Errado: são na proa, popa e meia-nau.",
-    "E": "Errado: são brancos em casco escuro e pretos em casco claro."
+    "C": "Errado: escrevem-se os números pares e lê-se no limbo inferior.",
+    "D": "Errado: só os pares, e a leitura é no limbo inferior.",
+    "E": "Errado: o zero é a linha do fundo da quilha."
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 2",
    "origem": "inedita"
@@ -1218,11 +1218,11 @@
    "dif": "difícil",
    "enunciado": "No deslocamento padrão (standard) o navio:",
    "alts": {
-    "A": "Está sem tripulação.",
-    "B": "Está completo com tripulação, armamento, munição, provisões e água potável, mas sem combustível e água de alimentação de caldeiras.",
-    "C": "Está com tanques cheios.",
-    "D": "É o deslocamento mínimo.",
-    "E": "É o deslocamento em plena carga."
+    "A": "Está sem tripulação nem armamento, mas com combustível e água de caldeiras completos.",
+    "B": "Tem tripulação, armamento, munição e provisões, sem combustível nem água de caldeiras.",
+    "C": "Tem tripulação, armamento e munição, com todos os tanques de combustível cheios.",
+    "D": "Está apenas com o casco, as máquinas e os equipamentos fixos, como no deslocamento leve.",
+    "E": "Está em plena carga, com tripulação, munição, provisões, combustível e aguada completos."
    },
    "correta": "B",
    "coment": {
@@ -1293,11 +1293,11 @@
    "dif": "média",
    "enunciado": "Se um peso é embarcado exatamente na vertical do centro de flutuação, o que ocorre?",
    "alts": {
-    "A": "O navio apopa.",
-    "B": "O navio abica.",
-    "C": "Não há mudança de trim: os calados AV e AR variam igualmente (imersão paralela).",
-    "D": "O navio adorna.",
-    "E": "O calado não muda."
+    "A": "O navio apopa, pois o calado AR aumenta mais que o calado AV.",
+    "B": "O navio abica, pois o calado AV aumenta mais que o calado AR.",
+    "C": "Não muda o trim: os calados AV e AR aumentam igualmente.",
+    "D": "O navio aderna, pois o peso desloca o centro de carena para um bordo.",
+    "E": "O calado não muda, pois o peso fica equilibrado sobre o centro de flutuação."
    },
    "correta": "C",
    "coment": {
@@ -1393,19 +1393,19 @@
    "dif": "média",
    "enunciado": "A Convenção de Arqueação de 1969 (ICTM):",
    "alts": {
-    "A": "Mantém a tonelagem de arqueação bruta antiga.",
-    "B": "Substituiu TAB/TAL por AB/AL e não se aplica a navios de guerra, navios com menos de 24 m e navios que naveguem só em águas interiores.",
-    "C": "Aplica-se a todos os navios, sem exceção.",
-    "D": "Foi adotada em 1994.",
-    "E": "Só vale para petroleiros."
+    "A": "Manteve a arqueação bruta antiga (TAB) e se aplica a todos os navios, inclusive os de guerra.",
+    "B": "Trocou TAB/TAL por AB/AL e não se aplica a navios de guerra, menores de 24 m ou só de interior.",
+    "C": "Trocou TAB/TAL por AB/AL e se aplica a todos os navios, sem nenhuma exceção de porte ou uso.",
+    "D": "Trocou AB/AL por TAB/TAL e não se aplica a navios mercantes com menos de 100 m de comprimento.",
+    "E": "Criou o porte bruto em lugar da arqueação e se aplica apenas a petroleiros e graneleiros."
    },
    "correta": "B",
    "coment": {
     "A": "Errado: ela substituiu TAB/TAL.",
     "B": "Correta: AB/AL substituem TAB/TAL, com exceções.",
     "C": "Errado: há exceções.",
-    "D": "Errado: a AB substituiu a TAB a partir de 1994, mas a convenção é de 1969.",
-    "E": "Errado: vale para navios em geral."
+    "D": "Errado: AB/AL substituíram TAB/TAL, e o limite de comprimento é 24 m.",
+    "E": "Errado: a convenção trata de arqueação e vale para os navios em geral."
    },
    "fonte": "Fonseca, Arte Naval v.1, Cap. 2",
    "origem": "inedita"
@@ -1418,11 +1418,11 @@
    "dif": "média",
    "enunciado": "Em relação ao trim, por que é preferível um navio apopado a um abicado?",
    "alts": {
-    "A": "Porque o apopado tem mais velocidade sempre.",
-    "B": "Porque o abicado embarca mais água pela proa, prejudica a eficiência dos propulsores e é mais difícil de governar.",
-    "C": "Porque o apopado tem menos calado.",
-    "D": "Porque o abicado tem menor deslocamento.",
-    "E": "Não há preferência."
+    "A": "Porque o apopado desenvolve sempre mais velocidade, qualquer que seja o valor do trim.",
+    "B": "Porque o abicado embarca mais água a vante, perde propulsão e governa pior.",
+    "C": "Porque o apopado tem menor calado a ré e protege melhor o hélice e o leme.",
+    "D": "Porque o abicado tem menor deslocamento e, por isso, menor capacidade de carga.",
+    "E": "Não há preferência: apopado e abicado têm o mesmo efeito sobre governo e propulsão."
    },
    "correta": "B",
    "coment": {

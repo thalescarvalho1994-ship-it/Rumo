@@ -162,7 +162,7 @@
     "A": "Apenas I e II são verdadeiras.",
     "B": "Apenas II e III são verdadeiras.",
     "C": "Apenas I, II e IV são verdadeiras.",
-    "D": "Apenas III e IV são verdadeiras.",
+    "D": "Apenas I, III e IV são verdadeiras.",
     "E": "Todas são verdadeiras."
    },
    "correta": "C",
@@ -184,11 +184,11 @@
    "dif": "fácil",
    "enunciado": "Pela LESTA, com a redação da Lei 14.813/2024, o serviço de praticagem compreende:",
    "alts": {
-    "A": "Somente o prático.",
-    "B": "O prático e a atalaia.",
+    "A": "O prático e a empresa de praticagem.",
+    "B": "O prático e a atalaia de praticagem.",
     "C": "O prático, o rebocador e a lancha.",
     "D": "O prático, a lancha de prático e a atalaia.",
-    "E": "O prático e o VTS."
+    "E": "O prático, a atalaia e o VTS do porto."
    },
    "correta": "D",
    "coment": {
@@ -209,11 +209,11 @@
    "dif": "média",
    "enunciado": "Pela LESTA (redação da Lei 14.813/2024), o serviço de praticagem é obrigatório em todas as zonas de praticagem para embarcações com arqueação bruta:",
    "alts": {
-    "A": "Superior a 100.",
-    "B": "Superior a 300.",
-    "C": "Superior a 3.000, sem exceções.",
-    "D": "De qualquer porte.",
-    "E": "Superior a 500, salvo as hipóteses previstas pela AM e as embarcações regionais, empurradores, balsas e comboios integrados classificados só para navegação interior, de bandeira brasileira."
+    "A": "Superior a 100, salvo as embarcações de apoio portuário e as de pesca de qualquer bandeira.",
+    "B": "Superior a 300, salvo as embarcações de cabotagem de bandeira brasileira com comandante habilitado.",
+    "C": "Superior a 3.000, sem nenhuma exceção quanto à bandeira, ao tipo ou à área de navegação.",
+    "D": "De qualquer porte, salvo as embarcações militares e as de esporte e recreio de qualquer bandeira.",
+    "E": "Superior a 500, salvo hipóteses da AM e regionais, empurradores, balsas e comboios de interior."
    },
    "correta": "E",
    "coment": {
@@ -234,11 +234,11 @@
    "dif": "difícil",
    "enunciado": "Pela LESTA (redação da Lei 14.813/2024), o Certificado de Isenção de Praticagem pode ser concedido exclusivamente a comandantes brasileiros de navios de bandeira brasileira com:",
    "alts": {
-    "A": "Até 100 m de comprimento e tripulação de no mínimo 2/3 de brasileiros.",
-    "B": "Até 150 m e tripulação toda brasileira.",
-    "C": "Qualquer comprimento, desde que com 12 fainas assistidas.",
-    "D": "Até 100 m, sem exigência de tripulação.",
-    "E": "Até 200 m e 1/3 de brasileiros."
+    "A": "Até 100 m de comprimento e tripulação com no mínimo 2/3 de brasileiros.",
+    "B": "Até 150 m de comprimento e tripulação integralmente de brasileiros.",
+    "C": "Qualquer comprimento, com no mínimo 2/3 de tripulantes brasileiros.",
+    "D": "Até 100 m de comprimento, sem exigência quanto à nacionalidade da tripulação.",
+    "E": "Até 200 m de comprimento e tripulação com no mínimo 1/3 de brasileiros."
    },
    "correta": "A",
    "coment": {
@@ -259,11 +259,11 @@
    "dif": "difícil",
    "enunciado": "Pela LESTA (redação da Lei 14.813/2024), a fixação extraordinária do preço do serviço de praticagem pela Autoridade Marítima:",
    "alts": {
-    "A": "É permanente e anual.",
-    "B": "Vale por até 12 meses, prorrogável por igual período, e é precedida de parecer de comissão temporária, paritária e consultiva (praticagem, armador e Antaq), em até 45 dias.",
-    "C": "É feita pela Antaq, sem participação da AM.",
-    "D": "Vale por até 24 meses, sem prorrogação.",
-    "E": "Dispensa provocação das partes."
+    "A": "É permanente, revista a cada ano, após parecer da Antaq, que o emite em até 90 dias.",
+    "B": "Vale até 12 meses, prorrogável por igual período, após parecer de comissão paritária em 45 dias.",
+    "C": "É fixada pela Antaq, sem participação da Autoridade Marítima, e vale enquanto durar o impasse.",
+    "D": "Vale até 24 meses, sem prorrogação, após parecer de comissão formada só por práticos e armadores.",
+    "E": "Vale até 6 meses, prorrogável sem limite, e dispensa provocação das partes e parecer prévio."
    },
    "correta": "B",
    "coment": {
@@ -309,11 +309,11 @@
    "dif": "média",
    "enunciado": "Pela LESTA, art. 2º, a navegação interior é a realizada em:",
    "alts": {
-    "A": "Rios e lagos, somente.",
-    "B": "Qualquer área dentro do mar territorial.",
-    "C": "Águas marítimas consideradas desabrigadas.",
-    "D": "Hidrovias interiores: rios, lagos, canais, lagoas, baías, angras, enseadas e áreas marítimas consideradas abrigadas.",
-    "E": "Áreas portuárias, somente."
+    "A": "Apenas em rios e lagos, excluídos os canais, as lagoas e quaisquer áreas marítimas.",
+    "B": "Em qualquer área dentro do mar territorial, abrigada ou não, e nas hidrovias interiores.",
+    "C": "Em águas marítimas desabrigadas próximas à costa e nos estuários dos grandes rios.",
+    "D": "Em hidrovias interiores: rios, lagos, canais, lagoas, baías e áreas marítimas abrigadas.",
+    "E": "Apenas nas áreas portuárias, nos canais de acesso e nas respectivas bacias de evolução."
    },
    "correta": "D",
    "coment": {
@@ -334,10 +334,10 @@
    "dif": "média",
    "enunciado": "Pela LESTA, art. 15, o prático que se recusar a prestar o serviço de praticagem:",
    "alts": {
-    "A": "Recebe advertência escrita.",
-    "B": "Paga multa em dobro.",
-    "C": "É desligado da escala por 30 dias.",
-    "D": "Responde apenas perante o Tribunal Marítimo.",
+    "A": "Recebe advertência escrita e, em caso de reincidência, multa fixada pelo Capitão dos Portos.",
+    "B": "Paga multa em dobro e, em caso de reincidência, fica sujeito à demissão da entidade.",
+    "C": "É afastado da escala por 30 dias e, em caso de reincidência, por 90 dias consecutivos.",
+    "D": "Responde apenas perante o Tribunal Marítimo, que pode suspender o prático por 24 meses.",
     "E": "Tem o certificado de habilitação suspenso e, em caso de reincidência, cancelado."
    },
    "correta": "E",
@@ -384,18 +384,18 @@
    "dif": "difícil",
    "enunciado": "Pela LESTA, lavrado o Auto de Infração:",
    "alts": {
-    "A": "O infrator tem 30 dias corridos para a defesa; o recurso tem efeito suspensivo.",
-    "B": "O infrator tem 15 dias úteis para a defesa; a autoridade decide em 30 dias; cabe recurso em 5 dias úteis, sem efeito suspensivo.",
-    "C": "O recurso contra multa exige depósito prévio do valor.",
-    "D": "A defesa é dispensada quando há prova documental.",
-    "E": "O prazo de recurso é de 15 dias úteis, com efeito suspensivo."
+    "A": "Há 30 dias corridos para a defesa; decisão em 30 dias; recurso em 5 dias úteis, com efeito suspensivo.",
+    "B": "Há 15 dias úteis para a defesa; decisão em 30 dias; recurso em 5 dias úteis, sem efeito suspensivo.",
+    "C": "Há 15 dias úteis para a defesa; decisão em 60 dias; recurso em 10 dias úteis, mediante depósito prévio.",
+    "D": "Há 5 dias úteis para a defesa; decisão em 30 dias; recurso em 15 dias úteis, sem efeito suspensivo.",
+    "E": "Há 15 dias úteis para a defesa; decisão em 15 dias; recurso em 15 dias úteis, com efeito suspensivo."
    },
    "correta": "B",
    "coment": {
     "A": "Prazos errados; o recurso não tem efeito suspensivo.",
     "B": "Correta: arts. 23 §1º e 24 caput e §1º.",
-    "C": "O depósito prévio (art. 24 §2º) foi REVOGADO pela Lei 14.813/2024.",
-    "D": "São assegurados o contraditório e a ampla defesa (art. 22).",
+    "C": "Errado: a decisão é em 30 dias, o recurso em 5 dias úteis e o depósito prévio foi revogado.",
+    "D": "Errado: a defesa é em 15 dias úteis e o recurso em 5 dias úteis.",
     "E": "O recurso é em 5 dias úteis e sem efeito suspensivo."
    },
    "fonte": "Lei 9.537/1997 (LESTA), texto compilado, arts. 22–24, PDF 8",
@@ -409,11 +409,11 @@
    "dif": "média",
    "enunciado": "Sobre as penalidades da LESTA, é correto afirmar:",
    "alts": {
-    "A": "A suspensão do certificado pode chegar a 24 meses.",
-    "B": "O cancelamento é definitivo, sem possibilidade de reabilitação.",
-    "C": "Multa e demolição de obras podem ser cumuladas com qualquer das outras penalidades; a suspensão não pode passar de 12 meses.",
-    "D": "A reincidência é circunstância atenuante.",
-    "E": "O valor das multas é fixado pela autoridade marítima a cada cinco anos."
+    "A": "A suspensão do certificado pode chegar a 24 meses, e a multa não se cumula com outra pena.",
+    "B": "O cancelamento do certificado é definitivo, sem qualquer possibilidade de reabilitação.",
+    "C": "Multa e demolição podem ser cumuladas com outra pena; a suspensão não passa de 12 meses.",
+    "D": "A reincidência é circunstância atenuante quando a nova infração for de natureza diferente.",
+    "E": "O valor das multas é fixado pela Autoridade Marítima uma única vez a cada cinco anos."
    },
    "correta": "C",
    "coment": {
@@ -434,11 +434,11 @@
    "dif": "difícil",
    "enunciado": "Durante inquérito administrativo sobre acidente ou fato da navegação, constata-se uma infração à LESTA. Pela lei:",
    "alts": {
-    "A": "A sanção é aplicada imediatamente pela Capitania.",
-    "B": "A sanção é aplicada pelo Tribunal Marítimo, sem inquérito.",
-    "C": "A infração prescreve se não for punida em 30 dias.",
-    "D": "É vedada a aplicação das sanções da LESTA antes da decisão final do Tribunal Marítimo, exceto no caso de poluição das águas.",
-    "E": "A sanção depende de acordo com o armador."
+    "A": "A sanção é aplicada de imediato pela Capitania, sem prejuízo do andamento do inquérito.",
+    "B": "A sanção passa a ser aplicada pelo Tribunal Marítimo, dispensado o inquérito administrativo.",
+    "C": "A infração prescreve se não for punida em 30 dias, contados da instauração do inquérito.",
+    "D": "Veda-se a sanção antes da decisão final do Tribunal Marítimo, exceto na poluição das águas.",
+    "E": "A sanção fica condicionada a termo de acordo entre a Capitania, o armador e o comandante."
    },
    "correta": "D",
    "coment": {
@@ -459,11 +459,11 @@
    "dif": "média",
    "enunciado": "Uma embarcação estrangeira, submetida à inspeção naval, apresenta condições operacionais precárias que ameaçam o meio ambiente. Pela LESTA, art. 5º, ela pode ser ordenada a:",
    "alts": {
-    "A": "Somente pagar multa e seguir viagem.",
-    "B": "Ser incorporada aos bens da União imediatamente.",
-    "C": "Trocar de bandeira.",
-    "D": "Embarcar um prático permanente.",
-    "E": "Não entrar no porto, não sair do porto, sair das águas jurisdicionais ou arribar em porto nacional."
+    "A": "Somente pagar a multa e prosseguir viagem, comunicando-se o fato ao Estado da bandeira.",
+    "B": "Ser incorporada de imediato aos bens da União, independentemente de processo administrativo.",
+    "C": "Trocar de bandeira ou de armador antes de deixar o primeiro porto nacional em que escalar.",
+    "D": "Embarcar prático em caráter permanente enquanto estiver em águas jurisdicionais brasileiras.",
+    "E": "Não entrar no porto, não sair dele, sair das águas jurisdicionais ou arribar em porto nacional."
    },
    "correta": "E",
    "coment": {
@@ -510,11 +510,11 @@
    "dif": "média",
    "enunciado": "A Portaria 37/MB/MD/2022 entrou em vigor em 3 de março de 2022 e revogou:",
    "alts": {
-    "A": "A Lei 9.537/97.",
+    "A": "A Lei 9.537, de 1997.",
     "B": "A Portaria 156/MB, de 2004.",
-    "C": "A LC 97/1999.",
-    "D": "As NORMAM em vigor.",
-    "E": "O Decreto 2.256/97."
+    "C": "A Lei Complementar 97, de 1999.",
+    "D": "As NORMAM então em vigor.",
+    "E": "O Decreto 2.256, de 1997."
    },
    "correta": "B",
    "coment": {
@@ -535,11 +535,11 @@
    "dif": "média",
    "enunciado": "Quem estabelece a política do Ensino Profissional Marítimo e quem baixa os atos e gere o FDEPM?",
    "alts": {
-    "A": "DPC estabelece a política; DGN baixa os atos.",
-    "B": "DGN estabelece a política; DPC baixa os atos e gere o FDEPM.",
-    "C": "ComOpNav e DHN, respectivamente.",
-    "D": "DHN estabelece a política; DPC baixa os atos.",
-    "E": "CEMA estabelece a política; DGN gere o FDEPM."
+    "A": "O DPC estabelece a política; o DGN baixa os atos e gere o FDEPM.",
+    "B": "O DGN estabelece a política; o DPC baixa os atos e gere o FDEPM.",
+    "C": "O ComOpNav estabelece a política; o DHN baixa os atos e gere o FDEPM.",
+    "D": "O DHN estabelece a política; o DPC baixa os atos e gere o FDEPM.",
+    "E": "O CEMA estabelece a política; o DGN baixa os atos e gere o FDEPM."
    },
    "correta": "B",
    "coment": {
@@ -562,9 +562,9 @@
    "alts": {
     "A": "ComOpNav, DGN e Comandante da Marinha.",
     "B": "DPC, DHN e Comandantes dos Distritos Navais.",
-    "C": "Apenas os Comandantes dos Distritos Navais.",
-    "D": "DGN e CEMA.",
-    "E": "DPC e ComOpMar."
+    "C": "DPC, ComOpNav e Capitães dos Portos.",
+    "D": "DGN, CEMA e Comandantes dos Distritos Navais.",
+    "E": "DHN, ComOpNav e Capitães dos Portos."
    },
    "correta": "B",
    "coment": {
@@ -610,11 +610,11 @@
    "dif": "difícil",
    "enunciado": "Quanto às atribuições subsidiárias particulares da Marinha (LC 97, art. 17), assinale a correta:",
    "alts": {
-    "A": "São três.",
-    "B": "São cinco (incisos I a V), e a LC 97 define a Autoridade Marítima no parágrafo único do art. 17.",
-    "C": "Estão no art. 18.",
-    "D": "Estão no art. 17-A.",
-    "E": "Incluem declarar guerra."
+    "A": "São três (incisos I a III), e a Autoridade Marítima é definida no art. 16 da LC 97.",
+    "B": "São cinco (incisos I a V), e a Autoridade Marítima é definida no parágrafo único.",
+    "C": "São quatro (incisos I a IV), e a Autoridade Marítima é definida no art. 18 da LC 97.",
+    "D": "São sete (incisos I a VII), e a Autoridade Marítima é definida no art. 17-A da LC 97.",
+    "E": "São seis (incisos I a VI), entre as quais declarar guerra e celebrar a paz no mar."
    },
    "correta": "B",
    "coment": {
@@ -635,11 +635,11 @@
    "dif": "fácil",
    "enunciado": "Segundo a LESTA, o prático é:",
    "alts": {
-    "A": "Tripulante da embarcação.",
-    "B": "Aquaviário não-tripulante que presta serviços de praticagem embarcado.",
-    "C": "Amador.",
-    "D": "Passageiro.",
-    "E": "Profissional não-tripulante eventual."
+    "A": "Tripulante da embarcação que presta serviços de praticagem.",
+    "B": "Aquaviário não tripulante que presta serviços de praticagem.",
+    "C": "Amador habilitado que presta serviços de praticagem.",
+    "D": "Passageiro habilitado que assessora o comandante.",
+    "E": "Profissional não tripulante que presta serviço eventual."
    },
    "correta": "B",
    "coment": {
@@ -661,10 +661,10 @@
    "enunciado": "O serviço de praticagem compreende:",
    "alts": {
     "A": "O prático, a lancha de prático e a atalaia.",
-    "B": "Somente o prático.",
-    "C": "O prático e o rebocador.",
-    "D": "O prático e o comandante.",
-    "E": "O prático e o agente marítimo."
+    "B": "O prático e a empresa de praticagem.",
+    "C": "O prático, o rebocador e a atalaia.",
+    "D": "O prático, a lancha de prático e o VTS.",
+    "E": "O prático, o rebocador e o agente marítimo."
    },
    "correta": "A",
    "coment": {
@@ -685,11 +685,11 @@
    "dif": "média",
    "enunciado": "A inscrição de aquaviário como prático é concedida:",
    "alts": {
-    "A": "Para qualquer porto do país.",
-    "B": "Especificamente para cada zona de praticagem, após aprovação em exame e estágio de qualificação.",
-    "C": "Sem exame, por tempo de serviço.",
-    "D": "Apenas para a zona onde nasceu.",
-    "E": "Por indicação da companhia."
+    "A": "Para qualquer zona de praticagem do país, após aprovação em exame único nacional.",
+    "B": "Para cada zona de praticagem, após aprovação em exame e estágio de qualificação.",
+    "C": "Para cada zona de praticagem, sem exame, mediante comprovação de tempo de serviço.",
+    "D": "Para a zona do domicílio do candidato, após estágio de qualificação sem exame prévio.",
+    "E": "Para a zona indicada pela empresa de praticagem, que aplica o exame de habilitação."
    },
    "correta": "B",
    "coment": {
@@ -710,11 +710,11 @@
    "dif": "difícil",
    "enunciado": "O Certificado de Isenção de Praticagem pode ser concedido a:",
    "alts": {
-    "A": "Qualquer comandante de navio estrangeiro.",
-    "B": "Comandantes brasileiros de navios de bandeira brasileira de até 100 m, com tripulação de pelo menos 2/3 de brasileiros.",
-    "C": "Qualquer comandante com mais de 10 anos de experiência.",
-    "D": "Comandantes de navios de qualquer porte.",
-    "E": "Comandantes de navios acima de 10.000 AB."
+    "A": "Comandantes estrangeiros de navios de bandeira brasileira de até 100 m de comprimento.",
+    "B": "Comandantes brasileiros, em navios brasileiros de até 100 m com 2/3 de brasileiros.",
+    "C": "Comandantes brasileiros, em navios de qualquer bandeira com mais de 10 anos de uso.",
+    "D": "Comandantes brasileiros, em navios brasileiros de qualquer comprimento, com 2/3 de brasileiros.",
+    "E": "Comandantes brasileiros, em navios brasileiros de até 150 m com 1/3 de brasileiros."
    },
    "correta": "B",
    "coment": {
@@ -722,7 +722,7 @@
     "B": "Correta: até 100 m, bandeira brasileira, 2/3 de brasileiros.",
     "C": "Errado: não é critério de tempo.",
     "D": "Errado: há limite de comprimento.",
-    "E": "Errado: o limite é de comprimento, não de AB nesse sentido."
+    "E": "Errado: o limite é de 100 m, com pelo menos 2/3 de brasileiros."
    },
    "fonte": "Lei 9.537/97 (LESTA) art. 13 §4º",
    "origem": "inedita"
@@ -735,11 +735,11 @@
    "dif": "média",
    "enunciado": "Quem fixa a tripulação de segurança, e há direito a recurso?",
    "alts": {
-    "A": "O armador, sem recurso.",
-    "B": "A Autoridade Marítima, e as partes que discordarem podem recorrer.",
-    "C": "O comandante da embarcação.",
-    "D": "O sindicato dos marítimos.",
-    "E": "A companhia de seguros."
+    "A": "O armador fixa, e as partes que discordarem não têm direito a recurso.",
+    "B": "A Autoridade Marítima fixa, e as partes que discordarem podem recorrer.",
+    "C": "O comandante fixa, e a Autoridade Marítima julga o recurso do armador.",
+    "D": "O sindicato dos marítimos fixa, e cabe recurso ao Tribunal Marítimo.",
+    "E": "A Autoridade Marítima fixa em caráter definitivo, sem direito a recurso."
    },
    "correta": "B",
    "coment": {
@@ -747,7 +747,7 @@
     "B": "Correta: a AM fixa; cabe recurso.",
     "C": "Errado: o comandante não a fixa.",
     "D": "Errado: não é atribuição do sindicato.",
-    "E": "Errado: não é atribuição da seguradora."
+    "E": "Errado: as partes que discordarem podem recorrer."
    },
    "fonte": "Lei 9.537/97 (LESTA)",
    "origem": "inedita"
@@ -785,18 +785,18 @@
    "dif": "média",
    "enunciado": "No auto de infração da LESTA, o prazo para a defesa e o prazo e efeito do recurso são:",
    "alts": {
-    "A": "15 dias úteis; recurso em 5 dias úteis, sem efeito suspensivo.",
-    "B": "5 dias; recurso em 15 dias úteis, com efeito suspensivo.",
-    "C": "30 dias; recurso em 10 dias, sem efeito suspensivo.",
-    "D": "15 dias corridos; recurso em 5 dias corridos.",
-    "E": "10 dias úteis; recurso em 10 dias úteis."
+    "A": "Defesa em 15 dias úteis; recurso em 5 dias úteis, sem efeito suspensivo.",
+    "B": "Defesa em 5 dias úteis; recurso em 15 dias úteis, com efeito suspensivo.",
+    "C": "Defesa em 30 dias úteis; recurso em 10 dias úteis, sem efeito suspensivo.",
+    "D": "Defesa em 15 dias úteis; recurso em 5 dias úteis, com efeito suspensivo.",
+    "E": "Defesa em 10 dias úteis; recurso em 10 dias úteis, sem efeito suspensivo."
    },
    "correta": "A",
    "coment": {
     "A": "Correta: defesa em 15 dias úteis; recurso em 5 dias úteis, sem efeito suspensivo.",
     "B": "Errado: valores trocados e efeito incorreto.",
     "C": "Errado: 30 dias é o prazo da autoridade para decidir.",
-    "D": "Errado: os prazos são em dias úteis.",
+    "D": "Errado: o recurso não tem efeito suspensivo.",
     "E": "Errado: valores incorretos."
    },
    "fonte": "Lei 9.537/97 (LESTA) arts. 21–24",
@@ -810,17 +810,17 @@
    "dif": "média",
    "enunciado": "As penalidades previstas no art. 25 da LESTA são:",
    "alts": {
-    "A": "Advertência, multa, suspensão e prisão.",
-    "B": "Multa, suspensão do certificado, cancelamento do certificado e demolição de obras e benfeitorias.",
-    "C": "Apenas multa.",
-    "D": "Multa, apreensão e leilão.",
-    "E": "Advertência, multa e demolição."
+    "A": "Advertência, multa, suspensão do certificado e prisão do infrator.",
+    "B": "Multa, suspensão do certificado, cancelamento e demolição de obras.",
+    "C": "Advertência, multa, apreensão do certificado e interdição do porto.",
+    "D": "Multa, apreensão da embarcação, leilão e cancelamento do registro.",
+    "E": "Advertência, multa, suspensão do certificado e demolição de obras."
    },
    "correta": "B",
    "coment": {
     "A": "Errado: não há prisão nem advertência.",
     "B": "Correta: quatro penalidades.",
-    "C": "Errado: há outras.",
+    "C": "Errado: não é o rol do art. 25.",
     "D": "Errado: apreensão é medida administrativa.",
     "E": "Errado: não inclui advertência."
    },
@@ -885,11 +885,11 @@
    "dif": "média",
    "enunciado": "Em relação ao depósito prévio para recorrer de multa, é correto afirmar que:",
    "alts": {
-    "A": "Continua obrigatório.",
+    "A": "Continua obrigatório para o recurso contra multa.",
     "B": "Foi revogado pela Lei 14.813/2024.",
-    "C": "Só vale para navios estrangeiros.",
-    "D": "Só vale para práticos.",
-    "E": "Foi criado pela Lei 14.813/2024."
+    "C": "Passou a valer apenas para navios estrangeiros.",
+    "D": "Passou a valer apenas para as infrações de práticos.",
+    "E": "Foi instituído pela Lei 14.813/2024."
    },
    "correta": "B",
    "coment": {
@@ -910,18 +910,18 @@
    "dif": "difícil",
    "enunciado": "O prazo para pagamento da multa é de:",
    "alts": {
-    "A": "5 dias úteis.",
+    "A": "15 dias úteis, a contar da autuação.",
     "B": "15 dias corridos, a contar da intimação.",
-    "C": "30 dias úteis.",
-    "D": "60 dias.",
-    "E": "Imediato."
+    "C": "30 dias úteis, a contar da intimação.",
+    "D": "30 dias corridos, a contar da autuação.",
+    "E": "5 dias úteis, a contar da intimação."
    },
    "correta": "B",
    "coment": {
-    "A": "Errado: prazo incorreto.",
+    "A": "Errado: são 15 dias corridos, contados da intimação.",
     "B": "Correta: 15 dias corridos a contar da intimação.",
     "C": "Errado: prazo incorreto.",
-    "D": "Errado: prazo incorreto.",
+    "D": "Errado: são 15 dias corridos, contados da intimação.",
     "E": "Errado: há prazo."
    },
    "fonte": "Lei 9.537/97 (LESTA) art. 32",
@@ -935,11 +935,11 @@
    "dif": "média",
    "enunciado": "Quais são as circunstâncias agravantes do art. 30 da LESTA?",
    "alts": {
-    "A": "Reincidência; emprego da embarcação em ato ilícito; embriaguez ou outra substância entorpecente ou tóxica; grave ameaça à integridade física de pessoas.",
-    "B": "Somente a reincidência.",
-    "C": "Atraso no pagamento e falta de documentos.",
-    "D": "Nacionalidade estrangeira e porte da embarcação.",
-    "E": "Primeira infração e boa-fé."
+    "A": "Reincidência, uso da embarcação em ilícito, embriaguez e grave ameaça à integridade.",
+    "B": "Reincidência, atraso no pagamento da multa, falta de documentos e resistência à vistoria.",
+    "C": "Reincidência, bandeira estrangeira, porte da embarcação e navegação em área restrita.",
+    "D": "Uso da embarcação em ilícito, embriaguez, navegação noturna e excesso de passageiros.",
+    "E": "Embriaguez, dano ao meio ambiente, falta de prático a bordo e omissão de socorro."
    },
    "correta": "A",
    "coment": {
@@ -947,7 +947,7 @@
     "B": "Errado: há outras.",
     "C": "Errado: não estão no rol.",
     "D": "Errado: não estão no rol.",
-    "E": "Errado: seriam atenuantes."
+    "E": "Errado: não é o rol do art. 30."
    },
    "fonte": "Lei 9.537/97 (LESTA) art. 30",
    "origem": "inedita"

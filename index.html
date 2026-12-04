@@ -789,6 +789,7 @@ function viewEdital(h){
 /* ---------- ATIVIDADES ---------- */
 function qFiltradas(){
   if(ui.qDone&&ui.qFix) return ui.qFix;   // respondida: a lista não muda até sair da questão
+  if(ui.atv!=='misto'&&!ui.qOnly) return ui.qSet?doConjunto(ui.qSet):[];
   if(ui.qOnly){ const q=allQ().find(x=>x.id===ui.qOnly); return q?[q]:[]; }
   const f=ui.qf,rev=uget('questoes',{}).revisar||{},lib=liberadas();
   return intercala(allQ().filter(q=>(ui.qTodas||questaoLiberada(q,lib))&&(f.disc==='todas'||q.disc===f.disc)&&(f.origem==='todas'||q.origem===f.origem)&&
@@ -801,24 +802,51 @@ function qCard(q,{done:dn,sel,simulado,idx,total}){
      return `<button class="alt ${c}" data-act="${simulado?'simsel':'qsel'}" data-v="${k}" ${dn?'disabled':''}><b>${k}</b><span>${esc(v)}${dn?`<span class="why">${esc(q.coment[k]||'')}</span>`:''}</span></button>`;}).join('')}
    ${dn&&q.atencao?`<div class="attn">⚠ ${esc(q.atencao)}</div>`:''}${dn?`<div style="font-size:12px;color:var(--muted)">Fonte: ${esc(q.fonte)}</div>`:''}</article>`;
 }
+/* fixação por matéria: abrir uma unidade ou sessão mostra todas as questões dela */
+const doConjunto=k=>allQ().filter(q=>q.unidade===k||q.s===k).map(q=>[hashStr(q.id+'|fix'),q]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const nomeSess=k=>k.replace(/-0?/,' ').trim();
+function placar(qs,res){let f=0,c=0;for(const q of qs){const r=res.get(q.id);if(r){f++;if(r.certa)c++;}}return{n:qs.length,f,c};}
+const linhaPlacar=p=>`${p.n} questões${p.f?` · ${p.f} feitas · ${Math.round(100*p.c/p.f)}% de acerto`:''}`;
+function viewMaterias(){
+  const res=new Map(respostas().sort((a,b)=>a.em<b.em?-1:1).map(r=>[r.q,r])),qs=allQ();
+  if(!qs.length) return `<div class="card empty-state">${ic('database')}<br>Carregando as questões…</div>`;
+  return DISC_ORDER.filter(d=>qs.some(q=>q.disc===d)).map(d=>{const l=qs.filter(q=>q.disc===d),aberta=ui.qDisc===d;
+    return `<section class="mat" style="--c:var(--${d})"><button class="math" data-act="qdisc" data-v="${d}" aria-expanded="${aberta}"><span><b>${esc(discNome(d))}</b><small>${linhaPlacar(placar(l,res))}</small></span>${ic(aberta?'chevron-up':'chevron-down')}</button>
+    ${aberta?[...new Set(l.map(q=>q.unidade))].sort().map(u=>{const lu=l.filter(q=>q.unidade===u),ss=[...new Set(lu.map(q=>q.s))].sort();
+      return `<div class="uni"><button class="unih" data-act="qset" data-v="${u}"><b style="color:var(--${d}-t)">${nomeSess(u)} · ${esc(unidade(u)?.titulo||u)}</b><small>Todas: ${linhaPlacar(placar(lu,res))}</small></button>
+      <div class="subs">${ss.map(s=>{const p=placar(lu.filter(q=>q.s===s),res);return `<button data-act="qset" data-v="${s}"><b>${nomeSess(s)}</b><small>${p.f}/${p.n}</small></button>`;}).join('')}</div></div>`;}).join(''):''}</section>`;}).join('');
+}
 function viewAtividades(){
-  let h=header('Atividades','Questões e caderno de erros')+`<div class="seg" role="group"><button aria-pressed="${ui.atv!=='erros'}" data-act="atv" data-v="questoes">Questões</button><button aria-pressed="${ui.atv==='erros'}" data-act="atv" data-v="erros">Erros</button></div>`;
-  if(ui.atv==='erros') return h+viewErros();
+  const modo=ui.atv==='erros'?'erros':ui.atv==='misto'?'misto':'mat';
+  let h=header('Atividades','Fixação por matéria, mistas e erros')+`<div class="seg" role="group">${[['mat','questoes','Por matéria'],['misto','misto','Misturadas'],['erros','erros','Erros']].map(([m,v,l])=>`<button aria-pressed="${modo===m}" data-act="atv" data-v="${v}">${l}</button>`).join('')}</div>`;
+  if(modo==='erros') return h+viewErros();
+  if(modo==='mat'&&!ui.qOnly){
+    if(!ui.qSet) return h+viewMaterias();
+    const l=doConjunto(ui.qSet),res=new Map(respostas().sort((a,b)=>a.em<b.em?-1:1).map(r=>[r.q,r])),u=ui.qSet.split('.')[0];
+    if(ui.qIdx>=l.length) ui.qIdx=0;
+    h+=`<button class="btn" data-act="qsetx" style="margin-bottom:8px">${ic('arrow-left')}Matérias</button><div class="setinfo"><b>${nomeSess(ui.qSet)} · ${esc(unidade(u)?.titulo||u)}</b><small>${linhaPlacar(placar(l,res))}</small></div>`;
+    if(!l.length) return h+`<div class="card empty-state">Sem questões aqui ainda.</div>`;
+  }
   const f=ui.qf,lista=qFiltradas(); if(ui.qIdx>=lista.length) ui.qIdx=0;
+  if(modo==='mat'&&!ui.qOnly) return h+questaoHTML(lista);
   const discs=[...new Set(allQ().map(q=>q.disc))];
   if(ui.qOnly) h+=`<button class="btn" data-act="qonlyx" style="margin-bottom:10px">${ic('arrow-left')}Voltar ao caderno de erros</button>`;
   else h+=`<div class="filters" role="group" aria-label="Matéria"><button class="fchip" aria-pressed="${f.disc==='todas'}" data-act="qf" data-k="disc" data-v="todas">Todas</button>${discs.map(d=>`<button class="fchip" aria-pressed="${f.disc===d}" data-act="qf" data-k="disc" data-v="${d}"><span class="dot" style="width:8px;height:8px;background:var(--${d})"></span>${d}</button>`).join('')}</div>
   <div class="filters" role="group" aria-label="Situação">${[['todas','Todas'],['nao','Não feitas'],['erradas','Erradas'],['marcadas','Marcadas']].map(([k,l])=>`<button class="fchip" aria-pressed="${f.status===k}" data-act="qf" data-k="status" data-v="${k}">${l}</button>`).join('')}${[['todas','Oficiais + inéditas'],['prova','Só oficiais'],['inedita','Só inéditas']].map(([k,l])=>`<button class="fchip" aria-pressed="${f.origem===k}" data-act="qf" data-k="origem" data-v="${k}">${l}</button>`).join('')}<button class="fchip" aria-pressed="${!!ui.qTodas}" data-act="qtodas">${ui.qTodas?'Mostrando também as não estudadas':'Só o que já estudei'}</button></div>`;
   if(!lista.length) return h+`<div class="card empty-state">${ic('search-x')}<br>${!ui.qTodas&&!allQ().some(q=>questaoLiberada(q,liberadas()))?'Nenhuma questão liberada ainda. As questões de cada assunto entram assim que você conclui a sessão (ou uma parte dela).':'Nenhuma questão com esses filtros.'}</div>`;
+  h+=questaoHTML(lista);
+  const libQ=liberadas();
+  h+=`<p style="font-size:12px;color:var(--muted);margin-top:12px">${allQ().filter(q=>questaoLiberada(q,libQ)).length} questões liberadas de ${allQ().length} no plano (${allQ().filter(q=>q.origem==='prova').length} oficiais). Você já respondeu ${new Set(respostas().map(r=>r.q)).size}.</p>`;
+  return h;
+}
+function questaoHTML(lista){
   const q=lista[ui.qIdx],marc=(uget('questoes',{}).revisar||{})[q.id];
-  h+=qCard(q,{done:ui.qDone,sel:ui.qSel,idx:ui.qIdx,total:lista.length});
+  let h=qCard(q,{done:ui.qDone,sel:ui.qSel,idx:ui.qIdx,total:lista.length});
   if(!ui.qDone) h+=`<div class="btns" style="margin-top:10px"><button class="btn" data-act="qprev" aria-label="Anterior">${ic('chevron-left')}</button><span style="flex:1;text-align:center;align-self:center;font-size:12.5px;color:var(--muted)">Toque na alternativa para responder</span><button class="btn" data-act="qnext" aria-label="Próxima">${ic('chevron-right')}</button></div>`;
   else{const certa=ui.qSel===q.correta;
     h+=`<div class="card q" style="margin-top:10px"><div style="font-weight:800;color:${certa?'var(--ok)':'var(--late)'}">${certa?'Certo.':'Errado — gabarito '+q.correta+'.'}</div>
      ${certa?'':`<div style="font-size:13px;font-weight:700">Por que errei?</div><div class="motivos">${[['N','não sabia'],['C','confundi'],['L','li mal'],['V','vocab. EN']].map(([k,l])=>`<button aria-pressed="${ui.motivo===k}" data-act="motivo" data-v="${k}"><b>${k}</b>${l}</button>`).join('')}</div>`}
      <div class="btns"><button class="btn" data-act="qmark">${ic(marc?'bookmark-check':'bookmark')}${marc?'Marcada':'Revisar depois'}</button><button class="btn" data-act="qreset">Refazer</button>${ui.qOnly?'':`<button class="btn pri block" data-act="qnext">Próxima</button>`}</div></div>`;}
-  const libQ=liberadas();
-  h+=`<p style="font-size:12px;color:var(--muted);margin-top:12px">${allQ().filter(q=>questaoLiberada(q,libQ)).length} questões liberadas de ${allQ().length} no plano (${allQ().filter(q=>q.origem==='prova').length} oficiais). Você já respondeu ${new Set(respostas().map(r=>r.q)).size}.</p>`;
   return h;
 }
 function viewErros(){
@@ -1209,7 +1237,7 @@ document.addEventListener('click',async e=>{
      try{await downloads.save({filename:`rumo-backup-${todayISO()}.json`,data:blob});toast('Backup salvo');}catch(err){if(err.code!=='declined')toast('Não foi possível salvar');}break;}
    case 'gotab': closeSheet(); tab=v; toTop(); render(); break;
    case 'goerros': tab='atividades'; ui.atv='erros'; toTop(); render(); break;
-   case 'goq': closeSheet();tab='atividades';ui.atv='questoes';ui.qOnly=null;ui.qf={disc:v,origem:'todas',status:'todas'};ui.qIdx=0;ui.qSel=null;ui.qDone=false;toTop();render();break;
+   case 'goq': closeSheet();tab='atividades';ui.atv='questoes';ui.qSet=null;ui.qDisc=v;ui.qOnly=null;ui.qf={disc:v,origem:'todas',status:'todas'};ui.qIdx=0;ui.qSel=null;ui.qDone=false;toTop();render();break;
    case 'gofc': closeSheet();tab='flash';ui.fcDeck=v;ui.fcFlip=false;toTop();render();break;
    case 'mode': if(timer().estado==='parado')await usave('timer',{modo:v,fase:'estudo'});else toast('Finalize a sessão para trocar o modo');break;
    case 'tstart': await startTimer(); break;
@@ -1217,7 +1245,9 @@ document.addEventListener('click',async e=>{
    case 'tstop': await finishRun(); break;
    case 'exp': ui.open[v]=!ui.open[v]; render(true); break;
    case 'filtro': ui.filtro=v; render(); break;
-   case 'atv': ui.atv=v; ui.qOnly=null; render(); break;
+   case 'atv': ui.atv=v; ui.qOnly=null; ui.qSet=null; ui.qIdx=0; ui.qSel=null; ui.qDone=false; ui.motivo=null; toTop(); render(); break;
+   case 'qdisc': ui.qDisc=ui.qDisc===v?null:v; render(true); break;
+   case 'qset': case 'qsetx': ui.qSet=a==='qset'?v:null; ui.qIdx=0; ui.qSel=null; ui.qDone=false; ui.motivo=null; ui.qStart=Date.now(); toTop(); render(); break;
    case 'qf': ui.qf[t.dataset.k]=v;ui.qIdx=0;ui.qSel=null;ui.qDone=false;ui.qStart=Date.now();render();break;
    case 'qtodas': ui.qTodas=!ui.qTodas;ui.qIdx=0;ui.qSel=null;ui.qDone=false;ui.qStart=Date.now();render();break;
    case 'qsel': {if(ui.qDone)break;ui.qFix=qFiltradas();const q=ui.qFix[ui.qIdx];ui.qSel=v;const tid='t'+Date.now()+DEVICE;const dia=todayISO();ui.qDone=true;

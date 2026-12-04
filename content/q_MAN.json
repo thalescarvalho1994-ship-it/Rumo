@@ -60,11 +60,11 @@
    "dif": "fácil",
    "enunciado": "No sistema de eixos fixo ao navio adotado por Santos (convenção SNAME), os eixos x, y e z são positivos, respectivamente, para:",
    "alts": {
-    "A": "Vante, bombordo e para cima.",
-    "B": "Ré, boreste e para baixo.",
+    "A": "Vante, bombordo e para cima (afastando-se da quilha).",
+    "B": "Ré, boreste e para baixo (em direção à quilha).",
     "C": "Vante, boreste e para baixo (em direção à quilha).",
-    "D": "Vante, boreste e para cima.",
-    "E": "Norte, leste e para baixo."
+    "D": "Vante, boreste e para cima (afastando-se da quilha).",
+    "E": "Norte, leste e para baixo (em direção ao fundo)."
    },
    "correta": "C",
    "coment": {
@@ -160,11 +160,11 @@
    "dif": "média",
    "enunciado": "Ao montar a equação de movimento, Santos considera a massa do navio constante durante a manobra porque:",
    "alts": {
-    "A": "A massa adicional anula a variação de massa do navio.",
-    "B": "Na maioria dos navios mercantes a taxa de variação de massa pelo consumo de combustível é desprezível.",
-    "C": "O navio é tratado como partícula sem dimensões.",
-    "D": "A segunda lei de Newton só vale para massa constante no referencial NED.",
-    "E": "A variação de massa é compensada pelo lastro automático."
+    "A": "A massa adicional da água anula, a cada instante, a variação da massa do navio.",
+    "B": "Na maioria dos mercantes a variação de massa pelo consumo de combustível é desprezível.",
+    "C": "O navio é tratado como partícula sem dimensões, cuja massa não pode variar no tempo.",
+    "D": "A segunda lei de Newton só pode ser escrita para massa constante no referencial NED.",
+    "E": "A variação de massa é compensada continuamente pelo sistema automático de lastro."
    },
    "correta": "B",
    "coment": {
@@ -210,11 +210,11 @@
    "dif": "difícil",
    "enunciado": "Quando a origem do sistema fixo ao navio não coincide com o centro de gravidade G, as equações de força ganham termos que multiplicam xG, yG e zG. Segundo Santos, esses termos adicionais com ω × (ω × RG):",
    "alts": {
-    "A": "Representam a força de sustentação do casco.",
-    "B": "Desaparecem sempre que o navio guina.",
-    "C": "Representam o empuxo atuando no centro de carena.",
-    "D": "Representam forças centrífugas, que só existem porque o centro de referência é não inercial.",
-    "E": "São as forças ambientais de vento e corrente."
+    "A": "Representam a força de sustentação do casco, que surge do ângulo de deriva na curva.",
+    "B": "Desaparecem sempre que o navio guina, pois a origem passa a coincidir com o ponto G.",
+    "C": "Representam o empuxo atuando no centro de carena, deslocado do centro de gravidade.",
+    "D": "Representam forças centrífugas, existentes só porque o centro de referência é não inercial.",
+    "E": "São as forças ambientais de vento e corrente transferidas da origem para o ponto G."
    },
    "correta": "D",
    "coment": {
@@ -235,11 +235,11 @@
    "dif": "média",
    "enunciado": "Por que, segundo Santos, dois dos três eixos do sistema fixo ao navio devem estar no plano de simetria (plano da linha central)?",
    "alts": {
-    "A": "Porque o referencial NED exige isso.",
-    "B": "Para que o eixo z coincida com o eixo do hélice.",
-    "C": "Porque o centro de gravidade está sempre na linha d'água.",
-    "D": "Para eliminar o grau de liberdade de heave.",
-    "E": "Para aproveitar a simetria boreste-bombordo e simplificar as expressões das forças hidrodinâmicas."
+    "A": "Porque o referencial NED, tomado como inercial, impõe essa posição aos eixos do navio.",
+    "B": "Para que o eixo z coincida com o eixo do hélice e anule o momento do propulsor.",
+    "C": "Porque o centro de gravidade está sempre na linha d'água e no plano de simetria.",
+    "D": "Para eliminar o grau de liberdade de arfagem vertical (heave) das equações de manobra.",
+    "E": "Para aproveitar a simetria boreste-bombordo e simplificar as forças hidrodinâmicas."
    },
    "correta": "E",
    "coment": {
@@ -260,11 +260,11 @@
    "dif": "fácil",
    "enunciado": "Para Santos, ao aplicar o conceito de derivadas hidrodinâmicas, deve-se ter sempre em mente que:",
    "alts": {
-    "A": "O casco é uma asa em movimento com ângulo de ataque (ângulo de deriva), e o leme é o seu flape.",
-    "B": "O leme é a asa principal e o casco é um corpo sem sustentação.",
-    "C": "O casco só gera arrasto, nunca sustentação.",
-    "D": "O navio deve ser tratado como uma esfera em fluido ideal.",
-    "E": "As forças do casco são desprezíveis diante das forças do leme."
+    "A": "O casco é uma asa em movimento com ângulo de ataque (a deriva), e o leme é o seu flape.",
+    "B": "O leme é a asa principal em movimento, e o casco é um corpo rombudo sem qualquer sustentação.",
+    "C": "O casco é um corpo que só gera arrasto, cabendo ao leme produzir toda a sustentação do navio.",
+    "D": "O navio deve ser tratado como uma esfera em fluido ideal, sem sustentação e sem arrasto.",
+    "E": "As forças geradas pelo casco são desprezíveis diante das forças geradas pelo leme e hélice."
    },
    "correta": "A",
    "coment": {
@@ -285,10 +285,10 @@
    "dif": "média",
    "enunciado": "Considerando a superfície livre como base plana (teoria do corpo duplo), o casco de um navio passa a ter razão de aspecto efetiva igual a:",
    "alts": {
-    "A": "O calado dividido pelo comprimento.",
+    "A": "O calado dividido pelo comprimento do navio.",
     "B": "Duas vezes o calado dividido pelo comprimento.",
-    "C": "A boca dividida pelo comprimento.",
-    "D": "O comprimento dividido pelo calado.",
+    "C": "A boca dividida pelo comprimento do navio.",
+    "D": "O comprimento dividido pelo dobro do calado.",
     "E": "Duas vezes a boca dividida pelo calado."
    },
    "correta": "B",
@@ -310,11 +310,11 @@
    "dif": "média",
    "enunciado": "Segundo Santos, para avaliar as forças de arrasto do casco como asa, a influência da irradiação de ondas pode ser desprezada e a superfície livre tratada como base plana sólida (groundboard) quando:",
    "alts": {
-    "A": "O número de Froude é superior a 0,5.",
-    "B": "O ângulo de deriva passa de 25°.",
-    "C": "O número de Froude é inferior a 0,25.",
-    "D": "O navio está em águas rasas.",
-    "E": "O leme está a mais de 15°."
+    "A": "O número de Froude for superior a 0,5.",
+    "B": "O ângulo de deriva do casco passar de 25°.",
+    "C": "O número de Froude for inferior a 0,25.",
+    "D": "O navio estiver navegando em águas rasas.",
+    "E": "O ângulo de leme for superior a 15°."
    },
    "correta": "C",
    "coment": {
@@ -360,11 +360,11 @@
    "dif": "média",
    "enunciado": "Segundo Santos, “é um erro comum pensar que o momento gerado pela força do leme guina um navio”. Isso porque:",
    "alts": {
-    "A": "O leme não gera força alguma quando o navio está em movimento.",
-    "B": "A guinada é causada apenas pelo hélice.",
-    "C": "O leme tem área maior que a do casco.",
-    "D": "O momento do leme é sempre maior que o do casco, mas atua com atraso.",
-    "E": "O leme induz no casco um pequeno ângulo de deriva; é a hidrodinâmica do escoamento no casco que faz o navio guinar."
+    "A": "O leme não gera força apreciável quando o navio está em movimento, apenas quando parado.",
+    "B": "A guinada é causada pelo empuxo lateral do hélice, e o leme apenas a estabiliza depois.",
+    "C": "A área do leme é maior que a área lateral do casco, e a força prevalece sobre o momento.",
+    "D": "O momento do leme é sempre maior que o do casco, mas atua sobre o navio com atraso.",
+    "E": "O leme induz no casco um pequeno ângulo de deriva; a hidrodinâmica do casco faz a guinada."
    },
    "correta": "E",
    "coment": {
@@ -410,11 +410,11 @@
    "dif": "média",
    "enunciado": "Quando o navio começa a guinar depois de carregado o leme, o ângulo de ataque do leme:",
    "alts": {
-    "A": "Aumenta, porque o casco passa a ajudar o leme.",
-    "B": "Diminui, porque o ângulo de deriva do casco aumenta.",
-    "C": "Fica constante até o fim da guinada.",
-    "D": "Inverte de sinal imediatamente.",
-    "E": "Passa a ser igual ao ângulo de leme."
+    "A": "Aumenta, porque o casco passa a reforçar o escoamento que chega ao leme.",
+    "B": "Diminui, porque o ângulo de deriva desenvolvido pelo casco aumenta.",
+    "C": "Fica constante, igual ao ângulo comandado, até o fim da guinada.",
+    "D": "Inverte de sinal imediatamente, pois a popa passa a cair para o bordo oposto.",
+    "E": "Passa a ser igual ao ângulo de leme somado ao ângulo de deriva do casco."
    },
    "correta": "B",
    "coment": {
@@ -435,11 +435,11 @@
    "dif": "média",
    "enunciado": "Segundo Santos, a trajetória do navio passa a ser um círculo de giro constante quando:",
    "alts": {
-    "A": "O leme volta a zero.",
-    "B": "A velocidade lateral fica igual à longitudinal.",
-    "C": "O momento de Munk, o momento da força de sustentação, o momento do leme e os momentos de amortecimento viscoso entram em equilíbrio.",
-    "D": "O momento de Munk se anula.",
-    "E": "O ângulo de deriva chega a 25°."
+    "A": "O leme volta a meio e o momento de amortecimento viscoso anula o momento de Munk acumulado.",
+    "B": "A velocidade lateral se iguala à longitudinal e a razão de guinada deixa de depender do leme.",
+    "C": "Os momentos de Munk, da sustentação, do leme e do amortecimento viscoso se equilibram.",
+    "D": "O momento de Munk se anula e resta apenas o momento do leme a sustentar a rotação do navio.",
+    "E": "O ângulo de deriva atinge 25° e o arrasto cruzado passa a substituir a sustentação do casco."
    },
    "correta": "C",
    "coment": {
@@ -510,11 +510,11 @@
    "dif": "média",
    "enunciado": "Sobre a massa adicional, segundo Santos, é correto afirmar:",
    "alts": {
-    "A": "A força necessária para acelerar um corpo num fluido é sempre maior que a massa do corpo vezes a aceleração; essa força nasce da aceleração do corpo e sempre se opõe ao movimento.",
-    "B": "É a massa de água que o navio efetivamente carrega consigo de forma permanente.",
-    "C": "Só existe quando o navio navega com velocidade constante.",
-    "D": "Depende principalmente da viscosidade da água.",
-    "E": "Só aparece em águas rasas."
+    "A": "A força para acelerar o corpo no fluido supera massa × aceleração e opõe-se ao movimento.",
+    "B": "É a massa de água que o navio carrega consigo de forma permanente, mesmo sem acelerar.",
+    "C": "É uma força que só existe quando o navio navega em velocidade constante e em linha reta.",
+    "D": "É uma força que depende principalmente da viscosidade da água e da rugosidade do casco.",
+    "E": "É um efeito que só se manifesta em águas rasas e desaparece por completo em águas profundas."
    },
    "correta": "A",
    "coment": {
@@ -535,11 +535,11 @@
    "dif": "média",
    "enunciado": "O princípio do arrasto cruzado (cross flow) é aplicado à manobra do navio quando:",
    "alts": {
-    "A": "O navio navega a toda força em linha reta.",
-    "B": "A velocidade lateral é próxima da longitudinal e o ângulo de deriva é alto, geralmente maior que 25°.",
-    "C": "O ângulo de deriva é menor que 5°.",
-    "D": "O número de Froude passa de 0,3.",
-    "E": "O leme está a meio."
+    "A": "O navio navega a toda força em linha reta e o ângulo de deriva é praticamente nulo.",
+    "B": "A velocidade lateral se aproxima da longitudinal e a deriva é alta, em geral acima de 25°.",
+    "C": "O ângulo de deriva é menor que 5° e a sustentação linear do casco domina o movimento.",
+    "D": "O número de Froude passa de 0,3 e a formação de ondas domina a força lateral no casco.",
+    "E": "O leme está a meio e a única força lateral relevante é o efeito do passo do hélice."
    },
    "correta": "B",
    "coment": {
@@ -585,11 +585,11 @@
    "dif": "média",
    "enunciado": "Segundo Santos, o arrasto do casco pode ser decomposto em três elementos:",
    "alts": {
-    "A": "Resistência de ondas, resistência do ar e resistência do leme.",
-    "B": "Massa adicional, momento de Munk e sustentação.",
-    "C": "Resistência friccional, amortecimento potencial (arrasto de forma) e arrasto por descolamento de vórtices.",
-    "D": "Arrasto induzido, empuxo e peso.",
-    "E": "Resistência friccional, sustentação e momento de Munk."
+    "A": "Resistência de formação de ondas, resistência aerodinâmica e resistência induzida pelo leme.",
+    "B": "Força de massa adicional, momento de Munk e força de sustentação do casco em ângulo de ataque.",
+    "C": "Resistência friccional, amortecimento potencial (de forma) e arrasto por vórtices descolados.",
+    "D": "Arrasto induzido pela sustentação, empuxo hidrostático e peso do volume de água deslocado.",
+    "E": "Resistência friccional, força de sustentação do casco e momento de Munk em ângulo de deriva."
    },
    "correta": "C",
    "coment": {
@@ -886,11 +886,11 @@
    "dif": "média",
    "enunciado": "Sobre referenciais na dinâmica do navio, é correto afirmar que:",
    "alts": {
-    "A": "Um referencial solidário ao navio é sempre inercial.",
-    "B": "Referencial inercial é aquele em que valem as leis de Newton, e qualquer outro que se mova com velocidade constante em relação a ele também é inercial.",
-    "C": "O referencial NED tem x para leste, y para norte e z para cima.",
-    "D": "Um referencial que gira com o navio é inercial se a rotação for pequena.",
-    "E": "Só a Terra, considerada parada, constitui referencial inercial."
+    "A": "Um referencial solidário ao navio é sempre inercial, mesmo quando o navio acelera ou guina.",
+    "B": "Referencial inercial é o que obedece às leis de Newton; outro em velocidade constante também o é.",
+    "C": "O referencial NED tem o eixo x para leste, o eixo y para norte e o eixo z para cima.",
+    "D": "Um referencial que gira com o navio continua inercial se a velocidade de rotação for pequena.",
+    "E": "Só a Terra, considerada parada, pode constituir um referencial inercial no estudo da manobra."
    },
    "correta": "B",
    "coment": {
@@ -986,11 +986,11 @@
    "dif": "média",
    "enunciado": "Por que são nulos os produtos de inércia quando os eixos passam pelo CG e são paralelos aos principais de inércia?",
    "alts": {
-    "A": "Porque o navio é simétrico em relação ao plano horizontal.",
-    "B": "Porque a massa do navio é constante durante a manobra.",
-    "C": "Porque o navio é tratado como um corpo rígido.",
-    "D": "Porque os eixos escolhidos são principais de inércia, e o tensor de inércia fica só com Ix, Iy e Iz.",
-    "E": "Porque o centro de carena coincide com o CG."
+    "A": "Porque o navio é simétrico em relação ao plano horizontal que passa pelo centro de gravidade.",
+    "B": "Porque a massa do navio permanece constante durante todo o tempo em que dura a manobra.",
+    "C": "Porque o navio é tratado como corpo rígido, no qual os produtos de inércia não existem.",
+    "D": "Porque são eixos principais de inércia, e no tensor restam apenas os termos Ix, Iy e Iz.",
+    "E": "Porque o centro de carena coincide com o centro de gravidade quando o navio está aprumado."
    },
    "correta": "D",
    "coment": {
@@ -1011,11 +1011,11 @@
    "dif": "difícil",
    "enunciado": "A massa do navio é tomada como constante nas equações de manobra porque:",
    "alts": {
-    "A": "O navio é um corpo rígido e por isso não perde massa.",
-    "B": "A massa adicional compensa o consumo.",
-    "C": "A taxa de variação de massa por consumo de combustível é desprezível durante o tempo de uma manobra.",
-    "D": "O deslocamento é sempre constante em qualquer viagem.",
-    "E": "A segunda lei de Newton só vale para massa constante, então não há outra opção."
+    "A": "O navio é um corpo rígido e, por definição, um corpo rígido não pode perder massa em viagem.",
+    "B": "A massa adicional de água acelerada compensa exatamente o combustível que vai sendo consumido.",
+    "C": "A variação de massa pelo consumo de combustível é desprezível no tempo de uma manobra.",
+    "D": "O deslocamento do navio é sempre constante em qualquer viagem, seja qual for a sua duração.",
+    "E": "A segunda lei de Newton só vale para massa constante, e por isso não existe outra opção."
    },
    "correta": "C",
    "coment": {
@@ -1036,11 +1036,11 @@
    "dif": "fácil",
    "enunciado": "Na teoria de Santos para a manobrabilidade, o casco e o leme são tratados, respectivamente, como:",
    "alts": {
-    "A": "Um corpo rombudo e um propulsor.",
-    "B": "Uma asa com ângulo de ataque (a deriva) e o seu flape.",
-    "C": "Um flape e uma asa.",
-    "D": "Um corpo de revolução e um estabilizador.",
-    "E": "Uma placa plana e um perfil simétrico independente."
+    "A": "Um corpo rombudo gerador de arrasto e o seu propulsor auxiliar.",
+    "B": "Uma asa com ângulo de ataque (a deriva) e o flape dessa asa.",
+    "C": "Um flape em ângulo de ataque e a asa principal que ele comanda.",
+    "D": "Um corpo de revolução sem sustentação e o seu estabilizador.",
+    "E": "Uma placa plana sem sustentação e um perfil simétrico independente."
    },
    "correta": "B",
    "coment": {
@@ -1086,10 +1086,10 @@
    "dif": "média",
    "enunciado": "O momento de Munk sobre um corpo alongado em ângulo de ataque num fluido ideal é:",
    "alts": {
-    "A": "Estabilizador e produz força resultante lateral.",
-    "B": "Desestabilizador, pois tende a aumentar o ângulo de ataque, e é um momento puro, sem força resultante.",
-    "C": "Estabilizador, pois tende a alinhar o corpo ao escoamento.",
-    "D": "Nulo para qualquer forma, pelo paradoxo de d'Alembert.",
+    "A": "Estabilizador, e vem acompanhado de uma força resultante lateral no corpo.",
+    "B": "Desestabilizador, tende a aumentar o ataque e é momento puro, sem resultante.",
+    "C": "Estabilizador, pois tende a alinhar o eixo longitudinal do corpo ao escoamento.",
+    "D": "Nulo para qualquer forma de corpo, como decorre do paradoxo de d'Alembert.",
     "E": "Desestabilizador, mas acompanhado de uma força resultante igual ao arrasto."
    },
    "correta": "B",
@@ -1111,11 +1111,11 @@
    "dif": "média",
    "enunciado": "Sobre o efeito do leme na guinada, segundo Santos:",
    "alts": {
-    "A": "O leme produz a guinada diretamente, pela força que gera.",
-    "B": "O leme gera no casco um ângulo de deriva, e é a hidrodinâmica do casco que faz o navio guinar (efeito indireto).",
-    "C": "O leme só atua se o navio estiver com deriva zero.",
-    "D": "A área do leme é cerca de metade da do casco.",
-    "E": "Ao iniciar a guinada o ângulo de ataque do leme aumenta."
+    "A": "O leme produz a guinada diretamente, pelo momento da força que ele próprio gera.",
+    "B": "O leme induz deriva no casco, e a hidrodinâmica do casco é que faz o navio guinar.",
+    "C": "O leme só atua na guinada enquanto o casco se mantiver com ângulo de deriva zero.",
+    "D": "O leme guina o navio porque sua área equivale a cerca de metade da área do casco.",
+    "E": "Ao iniciar a guinada, o ângulo de ataque do leme aumenta e acelera a rotação."
    },
    "correta": "B",
    "coment": {
@@ -1161,11 +1161,11 @@
    "dif": "média",
    "enunciado": "Pela simetria BE-BB do casco, as forças hidrodinâmicas em função da velocidade lateral v se comportam assim:",
    "alts": {
-    "A": "X, Y e N são funções pares de v.",
-    "B": "X é função ímpar de v; Y e N são funções pares.",
-    "C": "X é função par de v; Y e N são funções ímpares de v.",
-    "D": "X, Y e N são funções ímpares de v.",
-    "E": "Nenhuma tem paridade definida."
+    "A": "X, Y e N são todas funções pares de v.",
+    "B": "X é função ímpar de v; Y e N são pares.",
+    "C": "X é função par de v; Y e N são ímpares.",
+    "D": "X, Y e N são todas funções ímpares de v.",
+    "E": "X e Y são pares de v; N é função ímpar."
    },
    "correta": "C",
    "coment": {
@@ -1186,11 +1186,11 @@
    "dif": "média",
    "enunciado": "A força de massa adicional, associada à aceleração do corpo no fluido:",
    "alts": {
-    "A": "Sempre ajuda o movimento.",
-    "B": "Sempre se opõe ao movimento, e a soma da massa do navio com a massa adicional forma a massa virtual.",
-    "C": "Existe só em águas rasas.",
-    "D": "É nula nos navios com Fn < 0,3.",
-    "E": "Depende do quadrado da velocidade."
+    "A": "Sempre favorece o movimento, e sua diferença para a massa do navio é a massa virtual.",
+    "B": "Sempre se opõe ao movimento; massa do navio mais massa adicional é a massa virtual.",
+    "C": "Só existe em águas rasas, onde a soma com a massa do navio é chamada massa virtual.",
+    "D": "É nula nos navios com Froude abaixo de 0,3, cuja massa virtual é a própria massa.",
+    "E": "Depende do quadrado da velocidade, e não da aceleração do corpo em relação ao fluido."
    },
    "correta": "B",
    "coment": {
@@ -1236,11 +1236,11 @@
    "dif": "difícil",
    "enunciado": "A derivada hidrodinâmica Y_v (força lateral devida à velocidade lateral) é:",
    "alts": {
-    "A": "Sempre positiva, pois a sustentação ajuda a guinada.",
-    "B": "Sempre negativa: é amortecimento lateral por sustentação mais arrasto.",
-    "C": "Nula nos navios simétricos.",
-    "D": "Positiva para Fn alto.",
-    "E": "Igual à massa adicional Y_v̇."
+    "A": "Sempre positiva, pois a sustentação do casco favorece a velocidade lateral.",
+    "B": "Sempre negativa: é amortecimento lateral, por sustentação somada ao arrasto.",
+    "C": "Sempre nula nos navios com simetria entre os bordos de boreste e bombordo.",
+    "D": "Positiva para número de Froude alto e negativa apenas em baixas velocidades.",
+    "E": "Numericamente igual à massa adicional lateral, representada pela derivada em v ponto."
    },
    "correta": "B",
    "coment": {
@@ -1261,11 +1261,11 @@
    "dif": "média",
    "enunciado": "A teoria do \"quadrado absoluto\" de Norrbin (1970) trata os termos de velocidade ao quadrado como:",
    "alts": {
-    "A": "v², mantendo-os funções pares.",
-    "B": "O produto da velocidade pelo seu módulo (v|v|), para que fiquem funções ímpares.",
-    "C": "Termos desprezíveis.",
-    "D": "Raiz quadrada da velocidade.",
-    "E": "Termos lineares apenas."
+    "A": "Como v², mantendo-os como funções pares da velocidade.",
+    "B": "Como v|v|, para que se comportem como funções ímpares.",
+    "C": "Como termos desprezíveis diante dos termos lineares.",
+    "D": "Como a raiz quadrada de v, preservando o sinal do termo.",
+    "E": "Como termos lineares em v, multiplicados por uma constante."
    },
    "correta": "B",
    "coment": {
@@ -1536,11 +1536,11 @@
    "dif": "fácil",
    "enunciado": "Segundo Santos, o movimento do navio é função:",
    "alts": {
-    "A": "Apenas da potência da máquina.",
-    "B": "De forças externas que atuam sobre ele, as quais dependem significativamente de sua geometria.",
-    "C": "Somente do ângulo de leme.",
-    "D": "Da massa do navio, independentemente da forma do casco.",
-    "E": "Apenas do vento e da corrente."
+    "A": "Apenas da potência da máquina e do passo do hélice, quaisquer que sejam as forças externas.",
+    "B": "De forças externas que atuam sobre ele, que dependem significativamente de sua geometria.",
+    "C": "Somente do ângulo de leme comandado, que determina sozinho a trajetória descrita pelo navio.",
+    "D": "Da massa do navio e da potência instalada, independentemente da forma que tenha o casco.",
+    "E": "Apenas das forças ambientais de vento e corrente, que independem da geometria do navio."
    },
    "correta": "B",
    "coment": {
@@ -1561,11 +1561,11 @@
    "dif": "média",
    "enunciado": "O vetor posição R_O de um elemento de massa dm do navio, no sistema NED, é dado por:",
    "alts": {
-    "A": "R_O = R_b − R_G.",
-    "B": "R_O = R_b + R_G, sendo R_b a posição do CG no referencial inercial e R_G a posição de dm em relação ao CG.",
-    "C": "R_O = R_b × R_G.",
-    "D": "R_O = Ω × R_G.",
-    "E": "R_O = R_G apenas."
+    "A": "R_O = R_b − R_G, sendo R_b a posição do CG no referencial inercial e R_G a de dm.",
+    "B": "R_O = R_b + R_G, sendo R_b a posição do CG no referencial inercial e R_G a de dm.",
+    "C": "R_O = R_b × R_G, sendo R_b a posição do CG no referencial inercial e R_G a de dm.",
+    "D": "R_O = Ω × R_G, sendo Ω a velocidade angular do navio e R_G a posição de dm.",
+    "E": "R_O = R_G − R_b, sendo R_b a posição do CG no referencial inercial e R_G a de dm."
    },
    "correta": "B",
    "coment": {
@@ -1586,19 +1586,19 @@
    "dif": "média",
    "enunciado": "Sendo Ω = p i + q j + r k o vetor velocidade angular do navio, é correto afirmar que:",
    "alts": {
-    "A": "p = dψ/dt, q = dθ/dt e r = dφ/dt.",
+    "A": "p = dψ/dt (yaw), q = dθ/dt (pitch) e r = dφ/dt (roll).",
     "B": "p = dφ/dt (roll), q = dθ/dt (pitch) e r = dψ/dt (yaw).",
-    "C": "p, q e r são velocidades lineares.",
-    "D": "r é a velocidade de roll.",
-    "E": "p, q e r são acelerações angulares."
+    "C": "p = dθ/dt (pitch), q = dφ/dt (roll) e r = dψ/dt (yaw).",
+    "D": "p = dφ/dt (roll), q = dψ/dt (yaw) e r = dθ/dt (pitch).",
+    "E": "p, q e r são as velocidades lineares segundo x, y e z."
    },
    "correta": "B",
    "coment": {
     "A": "Errado: p e r estão trocados.",
     "B": "Correta: p roll, q pitch e r yaw.",
-    "C": "Errado: são velocidades angulares.",
-    "D": "Errado: r é a de yaw.",
-    "E": "Errado: as acelerações angulares são ṗ, q̇ e ṙ."
+    "C": "Errado: p é a velocidade de roll e q a de pitch.",
+    "D": "Errado: q é a de pitch e r a de yaw.",
+    "E": "Errado: p, q e r são as velocidades angulares."
    },
    "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 2, 2.3",
    "origem": "inedita"
@@ -1636,11 +1636,11 @@
    "dif": "difícil",
    "enunciado": "Nas equações de Euler K = Ixṗ + (Iz − Iy)qr, M = Iyq̇ + (Ix − Iz)pr e N = Izṙ + (Iy − Ix)pq, os termos com produtos de velocidades angulares representam:",
    "alts": {
-    "A": "Forças de Coriolis.",
-    "B": "Forças centrífugas de um referencial fora do CG.",
-    "C": "Momentos dos efeitos giroscópicos, conhecidos como movimentos de precessão e nutação.",
-    "D": "Massas adicionais.",
-    "E": "Momentos hidrostáticos de endireitamento."
+    "A": "As forças de Coriolis sobre as massas que se deslocam dentro do navio durante a guinada.",
+    "B": "As forças centrífugas que surgem quando a origem do referencial está fora do ponto G.",
+    "C": "Os momentos dos efeitos giroscópicos, conhecidos como movimentos de precessão e nutação.",
+    "D": "Os momentos devidos às massas adicionais de água aceleradas junto com o casco do navio.",
+    "E": "Os momentos hidrostáticos de endireitamento que se opõem à banda e ao caturro do navio."
    },
    "correta": "C",
    "coment": {
@@ -1661,11 +1661,11 @@
    "dif": "média",
    "enunciado": "Quando o navio gira, as derivadas dos vetores unitários i, j e k fixos no navio não são nulas porque:",
    "alts": {
-    "A": "O comprimento deles aumenta com a velocidade.",
-    "B": "Eles mudam de sentido com a rotação, embora o comprimento não se altere; por exemplo, di/dt = Ω × i = r j − q k.",
-    "C": "Eles são medidos no NED.",
-    "D": "A massa do navio varia.",
-    "E": "O navio é tratado como partícula."
+    "A": "O comprimento deles aumenta com a velocidade do navio, embora o sentido não se altere.",
+    "B": "Eles mudam de sentido com a rotação, sem mudar de comprimento; por exemplo, di/dt = Ω × i.",
+    "C": "Eles são medidos no referencial NED, que acompanha o navio na translação e na rotação.",
+    "D": "A massa do navio varia durante a guinada e altera a escala dos vetores unitários do navio.",
+    "E": "O navio é tratado como partícula, e os vetores unitários passam a depender da posição."
    },
    "correta": "B",
    "coment": {
