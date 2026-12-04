@@ -2604,6 +2604,456 @@
    "fonte": "Prova PSCPP 2012 · Rosa · Q25 · 1,3 pt",
    "origem": "prova",
    "s": "NAR-05.2"
+  },
+  {
+   "id": "N-NAR-03.1-01",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Quanto às propriedades desejáveis numa representação da Terra sobre um plano, associe e assinale a sequência correta:\n1) Conformidade   2) Equivalência   3) Equidistância\n( ) Constância das relações entre as distâncias representadas e as correspondentes na superfície da Terra.\n( ) Representação dos ângulos sem deformação.\n( ) Inalterabilidade das dimensões relativas das áreas.",
+   "alts": {
+    "A": "3 – 2 – 1",
+    "B": "2 – 3 – 1",
+    "C": "3 – 1 – 2",
+    "D": "1 – 3 – 2",
+    "E": "2 – 1 – 3"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: ângulos são conformidade.",
+    "B": "Errado: as três estão deslocadas.",
+    "C": "Correta: seção 2.2.",
+    "D": "Errado: conformidade refere-se aos ângulos.",
+    "E": "Errado: equivalência refere-se às áreas."
+   },
+   "fonte": "Miguens, Navegação: Ciência e Arte, v.1, Cap. 2, 2.2, p. 16 (PDF 18)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-02",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "As projeções perspectivas são classificadas conforme a posição do ponto de vista. Nas projeções gnomônica, estereográfica e ortográfica, o ponto de vista está, respectivamente:",
+   "alts": {
+    "A": "No centro da Terra, na superfície da Terra e no infinito.",
+    "B": "No centro da Terra, na superfície da Terra e no polo.",
+    "C": "Na superfície da Terra, no centro da Terra e no infinito.",
+    "D": "No infinito, na superfície da Terra e no centro da Terra.",
+    "E": "No centro da Terra, no infinito e na superfície da Terra."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: seção 2.3.",
+    "B": "Errado: ortográfica tem o ponto de vista no infinito.",
+    "C": "Errado: gnomônica é no centro.",
+    "D": "Errado: gnomônica e ortográfica trocadas.",
+    "E": "Errado: ortográfica é no infinito."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.3, p. 17 (PDF 19)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-03",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A Projeção de Mercator é classificada como uma projeção:",
+   "alts": {
+    "A": "Cilíndrica transversa equivalente.",
+    "B": "Cilíndrica equatorial equivalente.",
+    "C": "Plana polar gnomônica.",
+    "D": "Cônica normal equidistante.",
+    "E": "Cilíndrica equatorial conforme."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é equatorial e conforme.",
+    "B": "Errado: conserva ângulos, não áreas.",
+    "C": "Errado: é cilíndrica.",
+    "D": "Errado: é cilíndrica.",
+    "E": "Correta: seção 2.5.2."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.5.2, p. 22 (PDF 24)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-04",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Assinale a opção que apresenta uma LIMITAÇÃO da Projeção de Mercator.",
+   "alts": {
+    "A": "As loxodromias são representadas por linhas curvas que tendem para os polos.",
+    "B": "Os círculos máximos, exceto o equador e os meridianos, não são representados por linhas retas.",
+    "C": "Os paralelos são representados por arcos que não são perpendiculares aos meridianos.",
+    "D": "É difícil plotar um ponto conhecendo-se suas coordenadas geográficas.",
+    "E": "Os ângulos medidos na superfície da Terra são deformados na carta."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: na Mercator são retas.",
+    "B": "Correta: limitação 3.",
+    "C": "Errado: são retas perpendiculares.",
+    "D": "Errado: é uma vantagem.",
+    "E": "Errado: a projeção é conforme."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.5.3, p. 24 (PDF 26)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-05",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre a Projeção de Mercator, analise as afirmativas:\nI) Meridianos e paralelos são representados por famílias de retas perpendiculares entre si.\nII) Há deformação excessiva nas altas latitudes e impossibilidade de representar os polos.\nIII) Por ser conforme, as áreas mantêm as mesmas proporções em qualquer latitude.\nAssinale a opção correta:",
+   "alts": {
+    "A": "Apenas I e III são verdadeiras.",
+    "B": "I, II e III são verdadeiras.",
+    "C": "Apenas II é verdadeira.",
+    "D": "Apenas I e II são verdadeiras.",
+    "E": "Apenas II e III são verdadeiras."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: III é falsa.",
+    "B": "Errado: conformidade não conserva áreas.",
+    "C": "Errado: I também é verdadeira.",
+    "D": "Correta: III é falsa: há enormes deformações de área nas altas latitudes.",
+    "E": "Errado: III é falsa e I é verdadeira."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.5.3, p. 24 (PDF 26)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-06",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A exigência básica para o uso de um sistema de projeção em Cartografia Náutica, atendida pela Mercator, é que:",
+   "alts": {
+    "A": "As distâncias sejam medidas indistintamente nas duas escalas.",
+    "B": "Os polos sejam representados sem distorção de escala.",
+    "C": "As loxodromias, ou linhas de rumo, sejam representadas por linhas retas.",
+    "D": "As ortodromias sejam representadas por linhas retas em qualquer latitude.",
+    "E": "As áreas sejam representadas sem deformação em toda a carta."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: mede-se na escala de latitudes.",
+    "B": "Errado: a Mercator não os representa.",
+    "C": "Correta: seção 2.5.1.",
+    "D": "Errado: só o equador e os meridianos.",
+    "E": "Errado: não é a exigência."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.5.1, p. 21 (PDF 23)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.1-07",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "A menor distância entre dois pontos na superfície da Terra, considerada esférica, e a linha que faz ângulo constante com os sucessivos meridianos são, respectivamente:",
+   "alts": {
+    "A": "A loxodromia e o paralelo médio.",
+    "B": "A ortodromia e a loxodromia.",
+    "C": "A ortodromia e a isogônica.",
+    "D": "O paralelo médio e a loxodromia.",
+    "E": "A loxodromia e a ortodromia."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: a menor distância é a ortodromia.",
+    "B": "Correta: seção 2.5.1.",
+    "C": "Errado: isogônica é de igual declinação.",
+    "D": "Errado: a menor distância é o círculo máximo.",
+    "E": "Errado: os nomes estão invertidos."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.5.1, p. 21 (PDF 23)",
+   "origem": "inedita",
+   "s": "NAR-03.1"
+  },
+  {
+   "id": "N-NAR-03.2-01",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Em uma Carta de Mercator, a escala onde devem sempre ser medidas as distâncias está representada:",
+   "alts": {
+    "A": "Ao longo dos meridianos extremos da carta (escala de latitudes).",
+    "B": "Ao longo dos paralelos superior e inferior (escala de longitudes).",
+    "C": "No título da carta, apenas como escala gráfica de longitudes.",
+    "D": "Ao longo do equador representado na margem inferior.",
+    "E": "Em torno das rosas de rumos verdadeiros e magnéticos."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: reticulado.",
+    "B": "Errado: essa escala é a de longitudes.",
+    "C": "Errado: mede-se na escala de latitudes.",
+    "D": "Errado: não é onde se mede.",
+    "E": "Errado: a rosa serve para direções."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.6.2, p. 40 (PDF 42)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-02",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Complete: denomina-se escala natural a escala de ______ em um determinado paralelo, normalmente o ______ da área abrangida.",
+   "alts": {
+    "A": "latitudes; paralelo inferior",
+    "B": "longitudes; equador",
+    "C": "longitudes; paralelo médio",
+    "D": "latitudes; paralelo superior",
+    "E": "latitudes; paralelo médio"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: normalmente o paralelo médio.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: é a escala de latitudes.",
+    "D": "Errado: normalmente o paralelo médio.",
+    "E": "Correta: seção 2.6.2."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.6.2, p. 40 (PDF 42)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-03",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "fácil",
+   "enunciado": "Uma distância de 2.000 metros na superfície da Terra é representada, em uma carta na escala 1:50.000, por um comprimento de:",
+   "alts": {
+    "A": "100 mm",
+    "B": "400 mm",
+    "C": "4 mm",
+    "D": "40 mm",
+    "E": "25 mm"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: seria a escala 1:20.000.",
+    "B": "Errado: erro de uma casa decimal.",
+    "C": "Errado: erro de uma casa decimal.",
+    "D": "Correta: 1 mm = 50 m; 2.000/50 = 40.",
+    "E": "Errado: não corresponde à razão."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.6.2, p. 41 (PDF 44)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-04",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Uma dimensão de 15 mm medida em uma carta na escala 1:25.000 corresponde, no terreno, a:",
+   "alts": {
+    "A": "37,5 m",
+    "B": "250 m",
+    "C": "375 m",
+    "D": "600 m",
+    "E": "3.750 m"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: erro de uma casa decimal.",
+    "B": "Errado: corresponde a 10 mm.",
+    "C": "Correta: 15 × 25.000 mm = 375.000 mm.",
+    "D": "Errado: não corresponde à escala.",
+    "E": "Errado: erro de uma casa decimal."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.6.2, p. 41 (PDF 44)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-05",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Que comprimento representa uma distância de 500 m em cartas nas escalas 1:100.000 e 1:25.000, respectivamente?",
+   "alts": {
+    "A": "2 mm e 8 mm.",
+    "B": "5 mm e 20 mm.",
+    "C": "50 mm e 200 mm.",
+    "D": "5 mm e 12,5 mm.",
+    "E": "20 mm e 5 mm."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não corresponde às escalas.",
+    "B": "Correta: 500/100 e 500/25.",
+    "C": "Errado: erro de uma casa decimal.",
+    "D": "Errado: 500/25 = 20.",
+    "E": "Errado: a escala maior (1:25.000) dá o maior comprimento."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.6.2, p. 41 (PDF 44)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-06",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O valor de uma carta náutica depende principalmente:",
+   "alts": {
+    "A": "Do sistema de projeção, sendo a Mercator a única que dispensa a avaliação do levantamento.",
+    "B": "Do número de rosas de rumos impressas, sendo a escala de longitudes um bom guia para estimá-la.",
+    "C": "Da data de impressão do exemplar, sendo a reimpressão mais recente garantia de levantamento novo.",
+    "D": "Da escala adotada, sendo as cartas de pequena escala sempre mais confiáveis que as de grande escala.",
+    "E": "Da precisão do levantamento em que é baseada, sendo a data do levantamento um bom guia para estimá-la."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é critério.",
+    "B": "Errado: não é critério.",
+    "C": "Errado: reimpressão não implica novo levantamento.",
+    "D": "Errado: quanto menor a escala, maior o risco de omissões.",
+    "E": "Correta: seção 2.8."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.8, p. 55–56 (PDF 58–59)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-07",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Segundo Miguens, nas cartas costeiras, em uma costa rochosa, não se deve navegar, sem toda precaução, por dentro da linha de profundidade de:",
+   "alts": {
+    "A": "100 metros.",
+    "B": "50 metros.",
+    "C": "10 metros.",
+    "D": "20 metros.",
+    "E": "5 metros."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o valor citado é 20 m.",
+    "B": "Errado: o valor citado é 20 m.",
+    "C": "Errado: o valor citado é 20 m.",
+    "D": "Correta: seção 2.8.",
+    "E": "Errado: o valor citado é 20 m."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.8, p. 56 (PDF 59)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-08",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Sobre os espaços em branco entre as profundidades de uma carta, é correto afirmar que:",
+   "alts": {
+    "A": "Quando há pouca água em volta e existem pedras e altos-fundos no restante da carta, devem ser considerados suspeitos.",
+    "B": "Indicam área de fundeio recomendada, pois a ausência de sondagens significa fundo regular de areia.",
+    "C": "São proibidos nas cartas editadas pela DHN, em que todo o fundo é examinado minuciosamente.",
+    "D": "Indicam que a carta está desatualizada e deve ser substituída antes de qualquer uso.",
+    "E": "Significam sempre que o trecho foi sondado e tem profundidade grande e uniforme, qualquer que seja o entorno."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: seção 2.8.",
+    "B": "Errado: podem significar ausência de sondagem.",
+    "C": "Errado: nenhum levantamento é totalmente minucioso.",
+    "D": "Errado: não é esse o significado.",
+    "E": "Errado: só quando há bastante fundo em torno."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.8, p. 56 (PDF 59)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-09",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Na correção de cartas a bordo, associe o tipo de aviso ao modo de inserção e assinale a sequência correta:\n1) Aviso Permanente   2) Aviso Temporário   3) Aviso-Rádio\n( ) Inserido a lápis e apagado quando novo aviso o cancelar ou na data determinada.\n( ) Feito a tinta violeta, com registro do ano e número no canto esquerdo da margem inferior.\n( ) Feito a lápis, anotando-se junto à correção, também a lápis, o número e o ano do aviso, seguido de (T).",
+   "alts": {
+    "A": "2 – 3 – 1",
+    "B": "2 – 1 – 3",
+    "C": "3 – 1 – 2",
+    "D": "3 – 2 – 1",
+    "E": "1 – 3 – 2"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o Permanente vai a tinta violeta.",
+    "B": "Errado: a anotação (T) é do Temporário.",
+    "C": "Correta: seção 2.9.",
+    "D": "Errado: tinta violeta é do Permanente.",
+    "E": "Errado: o Permanente não é a lápis."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.9, p. 57 (PDF 60)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-10",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre a atualização das cartas pela DHN, assinale a opção INCORRETA.",
+   "alts": {
+    "A": "A nova edição é publicada quando a carta fica desatualizada, geralmente por novos levantamentos.",
+    "B": "A nova edição cancela a edição anterior.",
+    "C": "A reimpressão é nova impressão da edição em vigor, sem alteração significativa não divulgada por Avisos.",
+    "D": "A data das edições posteriores à primeira vai no centro da margem inferior.",
+    "E": "A reimpressão cancela a impressão anterior da mesma edição."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Errado: correto.",
+    "D": "Errado: correto.",
+    "E": "Correta: a reimpressão não cancela."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.9, p. 57 (PDF 60)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-03.2-11",
+   "unidade": "NAR-03",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Ao inserir a bordo as correções de Avisos aos Navegantes, o navegante deve:",
+   "alts": {
+    "A": "Colocar as notas de precaução na margem inferior, mesmo que o Aviso especifique outra posição.",
+    "B": "Inserir a tinta as alterações de Aviso-Rádio, por serem as de caráter mais urgente.",
+    "C": "Apagar completamente as informações canceladas em caráter permanente, para não poluir a carta.",
+    "D": "Riscar a tinta violeta as informações canceladas ou corrigidas em caráter permanente, sem rasurá-las.",
+    "E": "Usar tinta preta e convenções próprias do navio, desde que registradas no diário de navegação."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: de preferência junto ao título, se não especificado.",
+    "B": "Errado: vão a lápis.",
+    "C": "Errado: nunca rasurar.",
+    "D": "Correta: critérios da seção 2.9.",
+    "E": "Errado: usam-se as convenções da Carta 12.000."
+   },
+   "fonte": "Miguens, v.1, Cap. 2, 2.9, p. 57 (PDF 60)",
+   "origem": "inedita",
+   "s": "NAR-03.2"
   }
  ]
 }

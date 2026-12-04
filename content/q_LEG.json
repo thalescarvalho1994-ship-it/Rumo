@@ -1276,6 +1276,856 @@
    "fonte": "LESTA (Lei 9.537/1997, compilada), art. 33, parágrafo único",
    "origem": "inedita",
    "s": "LEG-03.2"
+  },
+  {
+   "id": "N-LEG-02.1-01",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Sobre a aplicação da LESTA, analise as afirmativas:\nI) As embarcações brasileiras, exceto as de guerra, continuam sujeitas à lei mesmo fora das águas sob jurisdição nacional, respeitada a soberania do Estado costeiro.\nII) As embarcações estrangeiras em águas sob jurisdição nacional estão sujeitas, no que couber, à lei.\nIII) As aeronaves, ainda que na superfície das águas sob jurisdição nacional, ficam fora do alcance da lei.\nAssinale a opção correta:",
+   "alts": {
+    "A": "Todas as afirmativas são verdadeiras.",
+    "B": "Apenas as afirmativas I e III são verdadeiras.",
+    "C": "Apenas a afirmativa II é verdadeira.",
+    "D": "Apenas as afirmativas II e III são verdadeiras.",
+    "E": "Apenas as afirmativas I e II são verdadeiras."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: III é falsa.",
+    "B": "Errado: III é falsa: o §2º inclui as aeronaves na superfície das águas.",
+    "C": "Errado: I também é verdadeira.",
+    "D": "Errado: III é falsa e I é verdadeira.",
+    "E": "Correta: I é o art. 1º §1º e II o §2º."
+   },
+   "fonte": "LESTA (Lei 9.537/1997) compilada, art. 1º, PDF 1",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-02",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Complete corretamente: pela LESTA, amador é todo aquele com habilitação certificada pela autoridade marítima para operar embarcações de ______, em caráter ______; aquaviário é o habilitado para operar embarcações em caráter ______.",
+   "alts": {
+    "A": "esporte e recreio; não-profissional; profissional",
+    "B": "apoio portuário; eventual; permanente",
+    "C": "esporte e recreio; eventual; comercial",
+    "D": "pesca e turismo; não-profissional; profissional",
+    "E": "esporte e recreio; profissional; não-profissional"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2º, I e II.",
+    "B": "Errado: não são os termos da lei.",
+    "C": "Errado: a lei usa não-profissional e profissional.",
+    "D": "Errado: o amador opera embarcações de esporte e recreio.",
+    "E": "Errado: os caracteres estão invertidos."
+   },
+   "fonte": "LESTA compilada, art. 2º, incisos I e II, PDF 1",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-03",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Associe os termos às definições da LESTA e assinale a sequência correta, de cima para baixo.\n1) Armador   2) Proprietário   3) Comandante   4) Tripulante\n( ) Aquaviário ou amador que exerce funções, embarcado, na operação da embarcação.\n( ) Quem, em seu nome e sob sua responsabilidade, apresta a embarcação com fins comerciais.\n( ) Tripulante responsável pela operação e manutenção da embarcação em condições de segurança.\n( ) Pessoa em nome de quem a propriedade da embarcação é inscrita na autoridade marítima.",
+   "alts": {
+    "A": "4, 1, 2, 3",
+    "B": "4, 1, 3, 2",
+    "C": "3, 2, 4, 1",
+    "D": "3, 1, 4, 2",
+    "E": "4, 2, 3, 1"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: comandante e proprietário estão trocados.",
+    "B": "Correta: incisos XX, III, IV e XVII do art. 2º.",
+    "C": "Errado: há duas trocas de definição.",
+    "D": "Errado: comandante e tripulante estão trocados.",
+    "E": "Errado: armador e proprietário estão trocados."
+   },
+   "fonte": "LESTA compilada, art. 2º, PDF 1–2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-04",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Pela LESTA, é correto afirmar que “embarcação” é:",
+   "alts": {
+    "A": "Qualquer construção flutuante com mais de 100 de arqueação bruta, sujeita à inscrição na AM e destinada exclusivamente ao transporte comercial de pessoas ou cargas.",
+    "B": "Qualquer construção, inclusive todas as plataformas fixas em operação, sujeita ao registro no Tribunal Marítimo e capaz de transportar cargas por meios próprios.",
+    "C": "Qualquer construção naval inscrita no Tribunal Marítimo, com propulsão própria ou rebocada, destinada à navegação em mar aberto ou em hidrovias interiores.",
+    "D": "Qualquer construção, inclusive plataformas flutuantes e, quando rebocadas, as fixas, sujeita à inscrição na AM e capaz de se locomover na água, por meios próprios ou não.",
+    "E": "Qualquer construção dotada de propulsão própria, sujeita à inscrição na AM e capaz de se locomover na água transportando pessoas ou cargas, excluídas as plataformas."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não há limite de arqueação na definição.",
+    "B": "Errado: as fixas só contam quando rebocadas, e a sujeição é à inscrição na AM.",
+    "C": "Errado: a definição não exige registro no TM.",
+    "D": "Correta: texto do art. 2º, V.",
+    "E": "Errado: a propulsão própria não é exigida e as plataformas flutuantes se incluem."
+   },
+   "fonte": "LESTA compilada, art. 2º, V, PDF 1",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-05",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "De acordo com a LESTA, a Inspeção Naval é atividade de cunho:",
+   "alts": {
+    "A": "Administrativo, que fiscaliza exclusivamente a arrecadação de taxas e emolumentos portuários e a regularidade dos contratos de afretamento das embarcações.",
+    "B": "Judicial, exercida pelo Tribunal Marítimo, que apura acidentes e fatos da navegação e aplica as sanções previstas em lei às embarcações e aos tripulantes.",
+    "C": "Administrativo, que fiscaliza o cumprimento da lei, das normas e dos atos internacionais ratificados, quanto à salvaguarda da vida humana, segurança da navegação e prevenção da poluição.",
+    "D": "Técnico, eventual ou periódico, que verifica requisitos de normas nacionais e internacionais sobre poluição, segurança e habitabilidade de embarcações e plataformas.",
+    "E": "Policial, que fiscaliza crimes ambientais e aduaneiros cometidos por embarcações no mar territorial e nas hidrovias interiores, em apoio à Polícia Federal."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: não é o objeto da inspeção naval.",
+    "B": "Errado: a inspeção naval é administrativa.",
+    "C": "Correta: art. 2º, VII.",
+    "D": "Errado: essa é a definição de Vistoria (inciso XXI).",
+    "E": "Errado: a lei não lhe dá esse caráter."
+   },
+   "fonte": "LESTA compilada, art. 2º, VII, PDF 1",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-06",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Analise as definições da LESTA:\nI) Margens das águas são as bordas dos terrenos onde as águas tocam, em regime de cheia normal sem transbordar ou de preamar de sizígia.\nII) Navegação em mar aberto é a realizada em águas marítimas consideradas desabrigadas.\nIII) Baías, angras e enseadas são consideradas, para a lei, hidrovias interiores.\nIV) Lotação é a quantidade mínima de tripulantes necessária para operar a embarcação.\nSão verdadeiras:",
+   "alts": {
+    "A": "I, II, III e IV.",
+    "B": "Apenas I e II.",
+    "C": "Apenas II, III e IV.",
+    "D": "Apenas I, III e IV.",
+    "E": "Apenas I, II e III."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: IV confunde lotação com tripulação de segurança.",
+    "B": "Errado: III também é verdadeira (inciso XII).",
+    "C": "Errado: IV é falsa e I é verdadeira.",
+    "D": "Errado: IV é falsa e II é verdadeira.",
+    "E": "Correta: IV é falsa: lotação é o máximo de pessoas autorizadas a embarcar."
+   },
+   "fonte": "LESTA compilada, art. 2º, X a XII, PDF 1–2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-07",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Pessoa que, sem exercer atribuições diretamente ligadas à operação da embarcação, presta serviços eventuais a bordo é denominada:",
+   "alts": {
+    "A": "Profissional não-tripulante.",
+    "B": "Aquaviário não-tripulante.",
+    "C": "Passageiro em serviço.",
+    "D": "Tripulante eventual.",
+    "E": "Preposto do armador."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2º, XVI.",
+    "B": "Errado: essa expressão é usada na definição de prático.",
+    "C": "Errado: passageiro não presta serviço profissional a bordo.",
+    "D": "Errado: tripulante exerce funções na operação.",
+    "E": "Errado: não é o conceito do inciso XVI."
+   },
+   "fonte": "LESTA compilada, art. 2º, XVI e XIII, PDF 2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-08",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "O Registro de Propriedade da Embarcação, nos termos da LESTA, é feito:",
+   "alts": {
+    "A": "Na Antaq, com a expedição do Registro Especial Brasileiro da embarcação.",
+    "B": "No Tribunal Marítimo, com a expedição da Provisão de Registro da Propriedade Marítima.",
+    "C": "Na Capitania dos Portos, com a expedição do Título de Inscrição de Embarcação.",
+    "D": "No Tribunal Marítimo, com a expedição do Certificado de Segurança da Navegação.",
+    "E": "Na Diretoria de Portos e Costas, com a expedição do Certificado de Arqueação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: a LESTA não atribui isso à Antaq.",
+    "B": "Correta: art. 2º, XVIII.",
+    "C": "Errado: inscrição na AM é outro conceito (inciso VI).",
+    "D": "Errado: o documento é a Provisão de Registro.",
+    "E": "Errado: não é o registro de propriedade."
+   },
+   "fonte": "LESTA compilada, art. 2º, XVIII, PDF 2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-09",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "A Lei 14.813/2024 incluiu na LESTA a definição de Zona de Praticagem como a área geográfica delimitada:",
+   "alts": {
+    "A": "Em razão do volume anual de cargas movimentadas no porto, exigindo serviço de praticagem disponível nos períodos de maior tráfego de embarcações.",
+    "B": "Pelo Tribunal Marítimo, em função do histórico de acidentes, exigindo a presença de dois práticos em toda manobra de atracação ou desatracação.",
+    "C": "Em razão de peculiaridades locais que dificultam a livre e segura movimentação de embarcações, exigindo serviço de praticagem permanentemente disponível.",
+    "D": "Em razão de peculiaridades meteorológicas sazonais, exigindo serviço de praticagem apenas quando a Capitania dos Portos declarar restrições.",
+    "E": "Em torno de cada porto organizado, num raio fixo a partir do farol principal, na qual o emprego do prático é sempre facultativo ao Comandante."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o critério são as peculiaridades locais.",
+    "B": "Errado: quem estabelece as zonas é a AM.",
+    "C": "Correta: art. 2º, XXII.",
+    "D": "Errado: a disponibilidade é permanente.",
+    "E": "Errado: não há raio fixo nem facultatividade geral."
+   },
+   "fonte": "LESTA compilada, art. 2º, XXII, PDF 2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-10",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Segundo a LESTA, no exterior, a autoridade marítima é representada, no que for pertinente à lei, pela:",
+   "alts": {
+    "A": "Sociedade classificadora da embarcação.",
+    "B": "Autoridade consular da bandeira da embarcação mais próxima.",
+    "C": "Autoridade marítima do Estado do porto.",
+    "D": "Autoridade diplomática.",
+    "E": "Adidância naval, exclusivamente."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: sociedade classificadora não representa a AM nesse sentido.",
+    "B": "Errado: a lei cita a autoridade diplomática.",
+    "C": "Errado: é representante brasileiro.",
+    "D": "Correta: art. 3º, parágrafo único.",
+    "E": "Errado: não é o que diz o parágrafo único."
+   },
+   "fonte": "LESTA compilada, art. 3º, PDF 2",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-11",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO apresenta uma atribuição da autoridade marítima prevista no art. 4º da LESTA.",
+   "alts": {
+    "A": "Definir áreas de refúgio provisório onde as embarcações possam fundear ou varar para reparos.",
+    "B": "Determinar a tripulação de segurança, assegurado às partes interessadas o direito de recurso.",
+    "C": "Estabelecer os limites da navegação interior nas águas sob jurisdição nacional.",
+    "D": "Regulamentar o serviço de praticagem e especificar as embarcações dispensadas dele.",
+    "E": "Fixar anualmente o valor das multas, considerando a gravidade da infração."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: art. 4º, VIII.",
+    "B": "Errado: art. 4º, III.",
+    "C": "Errado: art. 4º, VI.",
+    "D": "Errado: art. 4º, II.",
+    "E": "Correta: pelo art. 26 quem fixa é o Poder Executivo."
+   },
+   "fonte": "LESTA compilada, art. 4º, PDF 2–3",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-12",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "A autoridade marítima poderá delegar aos municípios:",
+   "alts": {
+    "A": "A fiscalização do tráfego de embarcações que ponham em risco a integridade física de qualquer pessoa nas áreas adjacentes às praias.",
+    "B": "A habilitação de amadores que operem embarcações de esporte e recreio nas praias marítimas, fluviais ou lacustres do município.",
+    "C": "A inscrição das embarcações miúdas que trafeguem exclusivamente nas áreas adjacentes às praias marítimas, fluviais ou lacustres.",
+    "D": "O estabelecimento de sinais e auxílios à navegação nas áreas adjacentes às praias marítimas, fluviais ou lacustres do município.",
+    "E": "A execução das vistorias em marinas e clubes náuticos localizados nas áreas adjacentes às praias do respectivo município."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 6º.",
+    "B": "Errado: habilitação não é delegada aos municípios por esse artigo.",
+    "C": "Errado: o art. 6º trata de fiscalização do tráfego.",
+    "D": "Errado: isso é norma da AM.",
+    "E": "Errado: vistorias seguem o art. 4º, X."
+   },
+   "fonte": "LESTA compilada, art. 6º, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-13",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Sobre o Comandante, segundo o art. 8º da LESTA, analise:\nI) Compete-lhe comunicar à autoridade marítima qualquer alteração dos sinais náuticos que encontrar.\nII) Compete-lhe comunicar infração à lei cometida por outra embarcação.\nIII) O descumprimento do artigo sujeita-o a multa ou suspensão do certificado, que não podem ser cumuladas.\nAssinale a opção correta:",
+   "alts": {
+    "A": "I, II e III são verdadeiras.",
+    "B": "Apenas I e III são verdadeiras.",
+    "C": "Apenas II e III são verdadeiras.",
+    "D": "Apenas I e II são verdadeiras.",
+    "E": "Apenas I é verdadeira."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: III é falsa.",
+    "B": "Errado: III é falsa.",
+    "C": "Errado: III é falsa e I é verdadeira.",
+    "D": "Correta: III é falsa: as penalidades podem ser cumulativas (parágrafo único).",
+    "E": "Errado: II também é verdadeira (art. 8º, V, c)."
+   },
+   "fonte": "LESTA compilada, art. 8º, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-14",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "No exercício de suas funções e para garantir a segurança das pessoas, da embarcação e da carga, o Comandante pode, segundo a LESTA:",
+   "alts": {
+    "A": "Determinar o alijamento de carga somente após autorização expressa do armador e do proprietário da carga, registrada no diário de navegação.",
+    "B": "Ordenar a detenção de qualquer pessoa em compartimento fechado por até 24 horas, sem uso de algemas, mediante prévia autorização da autoridade marítima.",
+    "C": "Ordenar a detenção de pessoa em camarote ou alojamento, se necessário com algemas, quando imprescindível à integridade de terceiros, da embarcação ou da carga.",
+    "D": "Cassar provisoriamente o certificado de habilitação do tripulante que ameaçar a disciplina, a segurança das pessoas ou a integridade da carga.",
+    "E": "Aplicar multa a passageiros e tripulantes indisciplinados, recolhendo o valor à autoridade marítima no primeiro porto nacional de escala."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o art. 10, IV não condiciona o alijamento.",
+    "B": "Errado: não há prazo nem autorização prévia no texto.",
+    "C": "Correta: art. 10, III.",
+    "D": "Errado: não está entre os poderes do art. 10.",
+    "E": "Errado: o art. 10 não lhe permite multar."
+   },
+   "fonte": "LESTA compilada, art. 10, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-15",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Qual destas providências compete ao Comandante, nos termos da LESTA?",
+   "alts": {
+    "A": "Habilitar tripulantes para funções superiores durante a viagem.",
+    "B": "Proceder, em viagem, à lavratura de termos de nascimento e óbito ocorridos a bordo.",
+    "C": "Instaurar inquérito administrativo sobre os acidentes e fatos da navegação.",
+    "D": "Julgar infrações disciplinares com recurso ao Tribunal Marítimo.",
+    "E": "Fixar a tripulação de segurança da embarcação que comanda."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: habilitação é da AM.",
+    "B": "Correta: art. 8º, IV, a.",
+    "C": "Errado: o inquérito é instaurado pela AM (art. 33).",
+    "D": "Errado: não consta da lei.",
+    "E": "Errado: cabe à AM (art. 4º, III)."
+   },
+   "fonte": "LESTA compilada, art. 8º, IV, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-16",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "De acordo com a LESTA, com a redação da Lei 14.813/2024, o serviço de praticagem é atividade essencial, de natureza:",
+   "alts": {
+    "A": "Privada, que visa ao interesse público da segurança da navegação, salvaguarda da vida e proteção ambiental, sendo dever do Estado garantir sua adequada e livre prestação.",
+    "B": "Pública, exercida diretamente pela Marinha do Brasil, que visa à defesa dos portos e à fiscalização das embarcações estrangeiras nas zonas de praticagem.",
+    "C": "Privada, de caráter facultativo, cuja disponibilidade pode ser suspensa pelas empresas nos períodos de baixa demanda das zonas de praticagem.",
+    "D": "Pública, delegada pela autoridade marítima mediante concessão, que visa à segurança da navegação e à arrecadação portuária, cabendo ao Estado fixar sempre o preço.",
+    "E": "Mista, prestada por práticos servidores civis da Marinha ou por empresas privadas, que visa ao interesse comercial dos armadores e das administrações portuárias."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 12, §§ 1º e 3º.",
+    "B": "Errado: não é a definição legal.",
+    "C": "Errado: deve estar permanentemente disponível.",
+    "D": "Errado: a natureza é privada e a fixação de preço é excepcional.",
+    "E": "Errado: não há práticos servidores nessa definição."
+   },
+   "fonte": "LESTA compilada, art. 12, §§ 1º a 3º, PDF 5",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-17",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Pela redação vigente do art. 13, § 2º, a manutenção da habilitação do prático depende:",
+   "alts": {
+    "A": "Dos cursos de aperfeiçoamento e de avaliação anual feita pela Antaq, dispensada a frequência mínima de manobras nas zonas de pouco movimento.",
+    "B": "Da frequência mínima de manobras, de novo exame de admissão a cada cinco anos e da filiação a uma entidade de praticagem da respectiva zona.",
+    "C": "Da frequência mínima de manobras, dos cursos de aperfeiçoamento determinados pela AM e do cumprimento das recomendações de organismos internacionais reconhecidas pela AM.",
+    "D": "Da frequência mínima de manobras e do cumprimento automático de qualquer recomendação internacional, ainda que não reconhecida pela AM.",
+    "E": "Somente da frequência mínima de manobras estabelecida pela AM, conforme a redação que não sofreu alteração pela Lei 14.813/2024."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: a Antaq não avalia e a frequência é exigida.",
+    "B": "Errado: não há novo exame nem filiação obrigatória.",
+    "C": "Correta: incisos I a III.",
+    "D": "Errado: exige reconhecimento pela AM.",
+    "E": "Errado: a Lei 14.813 acrescentou cursos e recomendações."
+   },
+   "fonte": "LESTA compilada, art. 13, § 2º, PDF 5",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-18",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Sobre o Certificado de Isenção de Praticagem, analise e marque V (verdadeiro) ou F (falso):\n( ) É precedido de análise de risco que comprove não haver aumento do risco à navegação.\n( ) Desobriga o tomador de serviço de pagar a remuneração pela disponibilidade da praticagem local.\n( ) Leva em conta o cumprimento de períodos prévios de descanso do Comandante.\n( ) Pode depender de 6 meses de fainas assistidas, em total não inferior a 12 fainas.\nAssinale a sequência correta:",
+   "alts": {
+    "A": "F – F – V – V",
+    "B": "V – V – V – V",
+    "C": "V – F – V – F",
+    "D": "V – F – V – V",
+    "E": "V – V – F – V"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: a primeira é verdadeira (inciso II).",
+    "B": "Errado: a segunda é falsa.",
+    "C": "Errado: a quarta é verdadeira (inciso IV, b).",
+    "D": "Correta: a isenção não desobriga o pagamento (inciso I).",
+    "E": "Errado: segunda é falsa e terceira é verdadeira."
+   },
+   "fonte": "LESTA compilada, art. 13, § 4º, incisos I a IV, PDF 5–6",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-19",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Quanto à experiência que pode ser exigida do Comandante para a isenção de praticagem, a LESTA menciona:",
+   "alts": {
+    "A": "6 meses como Imediato do navio na zona ou subzona e, depois, 12 meses de fainas assistidas por prático, no total mínimo de 12 fainas.",
+    "B": "6 meses como Comandante do navio na zona ou subzona e, depois, 6 meses de fainas assistidas por prático, no total mínimo de 12 fainas.",
+    "C": "12 meses como Comandante do navio na zona ou subzona e, depois, 6 meses de fainas assistidas por prático, no total mínimo de 24 fainas.",
+    "D": "3 meses como Comandante do navio na zona ou subzona e, depois, 3 meses de fainas assistidas por prático, no total mínimo de 6 fainas.",
+    "E": "6 meses como Comandante de qualquer navio no país e, depois, 12 fainas sem assistência de prático, acompanhadas à distância pela atalaia."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: exige atuação como Comandante e 6 meses de fainas.",
+    "B": "Correta: art. 13, §4º, IV, a e b.",
+    "C": "Errado: os números são 6, 6 e 12.",
+    "D": "Errado: prazos e total incorretos.",
+    "E": "Errado: a atuação é no navio e na zona, e as fainas são assistidas."
+   },
+   "fonte": "LESTA compilada, art. 13, § 4º, IV, PDF 6",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-20",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Em cada zona de praticagem, o serviço é prestado de acordo com:",
+   "alts": {
+    "A": "Livre escolha do prático pelo armador, informada à atalaia.",
+    "B": "Escalas próprias de cada empresa, registradas na Antaq.",
+    "C": "Ordem de chegada dos pedidos, controlada pelo VTS local.",
+    "D": "Escala de rodízio única aprovada pela administração do porto.",
+    "E": "Escala de rodízio única homologada pela autoridade marítima."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: a lei exige rodízio.",
+    "B": "Errado: a escala é única e homologada pela AM.",
+    "C": "Errado: não é o que a lei prevê.",
+    "D": "Errado: quem homologa é a AM.",
+    "E": "Correta: art. 13, §5º."
+   },
+   "fonte": "LESTA compilada, art. 13, § 5º, PDF 6",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-21",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Considere as embarcações abaixo, todas de bandeira brasileira quando for o caso. Qual está dispensada do serviço de praticagem diretamente pelo art. 13, § 6º, II, independentemente da arqueação bruta?",
+   "alts": {
+    "A": "Navio de apoio marítimo com 3.000 de arqueação bruta.",
+    "B": "Rebocador de alto-mar classificado para navegação de longo curso.",
+    "C": "Empurrador classificado para operar exclusivamente na navegação interior.",
+    "D": "Navio de cabotagem com menos de 100 m e tripulação toda brasileira.",
+    "E": "Balsa estrangeira classificada para operar na navegação interior."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: não está no inciso II.",
+    "B": "Errado: não está no inciso II.",
+    "C": "Correta: inciso II.",
+    "D": "Errado: depende de certificado de isenção, não é dispensa direta.",
+    "E": "Errado: exige bandeira brasileira."
+   },
+   "fonte": "LESTA compilada, art. 13, § 6º, PDF 6",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.1-22",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Para assegurar a ininterruptibilidade do serviço de praticagem, a autoridade marítima poderá, EXCETO:",
+   "alts": {
+    "A": "Fixar, em caráter excepcional e temporário, o valor dos serviços.",
+    "B": "Estabelecer o número necessário de práticos para cada zona de praticagem.",
+    "C": "Revisar periodicamente o número de práticos de cada zona.",
+    "D": "Conceder o serviço a uma única empresa, mediante licitação periódica.",
+    "E": "Requisitar o serviço de práticos."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: inciso II.",
+    "B": "Errado: inciso I.",
+    "C": "Errado: parte final do inciso I.",
+    "D": "Correta: não há essa previsão no art. 14.",
+    "E": "Errado: inciso III."
+   },
+   "fonte": "LESTA compilada, art. 14, parágrafo único, PDF 6",
+   "origem": "inedita",
+   "s": "LEG-02.1"
+  },
+  {
+   "id": "N-LEG-02.2-01",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Caso seja necessário o revezamento de práticos, a LESTA determina que eles:",
+   "alts": {
+    "A": "Permaneçam no passadiço em regime de sobreaviso, cabendo ao Imediato definir os períodos de descanso.",
+    "B": "Sejam alojados nas mesmas condições dos oficiais, cabendo à autoridade portuária garantir a adequação das instalações.",
+    "C": "Sejam alojados em camarotes coletivos da guarnição, cabendo ao armador garantir a adequação das instalações.",
+    "D": "Retornem à atalaia entre as fainas, cabendo à empresa de praticagem garantir o transporte e o descanso.",
+    "E": "Sejam alojados nas mesmas condições dos oficiais de bordo, cabendo ao Comandante garantir a adequação das instalações."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: a lei prevê alojamento e descanso satisfatório.",
+    "B": "Errado: o responsável é o Comandante.",
+    "C": "Errado: as condições são as dos oficiais, e o responsável é o Comandante.",
+    "D": "Errado: não é o que dispõe o parágrafo.",
+    "E": "Correta: art. 15-A, §1º."
+   },
+   "fonte": "LESTA compilada, art. 15-A, § 1º, PDF 7",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-02",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Sobre o preço do serviço de praticagem, é INCORRETO afirmar que:",
+   "alts": {
+    "A": "No rito ordinário, é fixado pela autoridade marítima e revisto a cada 12 meses.",
+    "B": "A fixação extraordinária depende de provocação fundamentada de uma das partes.",
+    "C": "O abuso de poder econômico comprovado é uma das hipóteses de fixação extraordinária.",
+    "D": "No rito ordinário, é livremente negociado entre tomadores e prestadores do serviço.",
+    "E": "A fixação extraordinária não excede 12 meses, prorrogáveis por igual período."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: no rito ordinário o preço é livremente negociado (§2º).",
+    "B": "Errado: correto, §3º.",
+    "C": "Errado: correto, §3º, II.",
+    "D": "Errado: correto, §2º.",
+    "E": "Errado: correto, §3º."
+   },
+   "fonte": "LESTA compilada, art. 15-A, §§ 2º e 3º, PDF 7",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-03",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "A comissão temporária formada para opinar sobre o preço do serviço de praticagem é:",
+   "alts": {
+    "A": "Presidida pela autoridade marítima, paritária e deliberativa, com representantes da praticagem, do porto e do Tribunal Marítimo, com até 90 dias.",
+    "B": "Presidida pela autoridade marítima, paritária e consultiva, com representantes da praticagem, do armador tomador e da Antaq, com até 45 dias para o parecer.",
+    "C": "Presidida pela Antaq, paritária e deliberativa, com representantes da praticagem, do armador tomador e da autoridade marítima, com até 45 dias para decidir.",
+    "D": "Presidida pelo representante do armador, permanente e consultiva, com representantes da praticagem e da Antaq, com até 30 dias para o parecer.",
+    "E": "Presidida pela autoridade marítima, permanente e consultiva, com representantes apenas das entidades de praticagem, com até 60 dias para o parecer."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: composição, natureza e prazo errados.",
+    "B": "Correta: art. 15-A, §5º.",
+    "C": "Errado: quem preside é a AM e a natureza é consultiva.",
+    "D": "Errado: é temporária e presidida pela AM.",
+    "E": "Errado: é temporária, paritária e com prazo de 45 dias."
+   },
+   "fonte": "LESTA compilada, art. 15-A, § 5º, PDF 7",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-04",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Na fixação da lotação de práticos de cada zona, a autoridade marítima observa o número e a duração média das manobras com praticagem realizadas nos:",
+   "alts": {
+    "A": "60 meses anteriores à fixação.",
+    "B": "12 meses anteriores à fixação.",
+    "C": "24 meses anteriores à fixação.",
+    "D": "36 meses anteriores à fixação.",
+    "E": "6 meses anteriores à fixação."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o período é de 24 meses.",
+    "B": "Errado: o período é de 24 meses.",
+    "C": "Correta: art. 15-C, I.",
+    "D": "Errado: o período é de 24 meses.",
+    "E": "Errado: o período é de 24 meses."
+   },
+   "fonte": "LESTA compilada, art. 15-C, I, PDF 7",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-05",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Sobre as medidas administrativas da LESTA, é correto afirmar que:",
+   "alts": {
+    "A": "Têm caráter complementar às penalidades, sem eliminá-las, e são suspensas tão logo sanados os motivos que as impuseram.",
+    "B": "Têm caráter principal, sendo as penalidades apenas subsidiárias, e cessam automaticamente depois de noventa dias da imposição.",
+    "C": "Só podem ser aplicadas depois de decisão final do Tribunal Marítimo e vigoram por prazo nunca inferior a doze meses.",
+    "D": "Substituem as penalidades previstas na lei e são suspensas somente após o pagamento integral das multas aplicadas ao infrator.",
+    "E": "Aplicam-se apenas a embarcações estrangeiras e são suspensas quando a embarcação deixa as águas sob jurisdição nacional."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 16, §§1º e 2º.",
+    "B": "Errado: o caráter é complementar.",
+    "C": "Errado: podem até ser aplicadas liminarmente (art. 21).",
+    "D": "Errado: não substituem as penalidades.",
+    "E": "Errado: aplicam-se também às brasileiras."
+   },
+   "fonte": "LESTA compilada, art. 16, PDF 7–8",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-06",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Analise as afirmativas:\nI) Pelas despesas de recolhimento e guarda da embarcação apreendida respondem, nesta ordem, proprietário, armador ou preposto.\nII) O causador de danos a sinais náuticos deve repará-los ou indenizar, sem prejuízo da penalidade prevista.\nIII) A AM sustará o andamento de documentos de interesse de quem estiver em débito por infração da lei, até a quitação.\nSão verdadeiras:",
+   "alts": {
+    "A": "Apenas II e III.",
+    "B": "Apenas II.",
+    "C": "Apenas I e II.",
+    "D": "Apenas I e III.",
+    "E": "I, II e III."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: I também é verdadeira (art. 18).",
+    "B": "Errado: I e III também são verdadeiras.",
+    "C": "Errado: III também é verdadeira (art. 20).",
+    "D": "Errado: II também é verdadeira (art. 19).",
+    "E": "Correta: arts. 18, 19 e 20."
+   },
+   "fonte": "LESTA compilada, arts. 18 a 20, PDF 8",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-07",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Para salvaguarda da vida humana e segurança da navegação, a autoridade marítima poderá aplicar:",
+   "alts": {
+    "A": "A demolição de obras sem procedimento.",
+    "B": "A pena de cancelamento sem defesa.",
+    "C": "A multa em dobro com efeito imediato.",
+    "D": "As medidas administrativas liminarmente.",
+    "E": "As penalidades antes do auto de infração."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: demolição é penalidade.",
+    "B": "Errado: são assegurados contraditório e ampla defesa.",
+    "C": "Errado: não há essa previsão.",
+    "D": "Correta: art. 21, parágrafo único.",
+    "E": "Errado: o parágrafo fala de medidas administrativas."
+   },
+   "fonte": "LESTA compilada, art. 21, parágrafo único, PDF 8",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-08",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Sobre cancelamento do certificado e demolição de obras, é correto afirmar que:",
+   "alts": {
+    "A": "O cancelamento é definitivo e não admite reabilitação; a demolição é feita pelo município, que cobra do infrator apenas metade das despesas.",
+    "B": "A reabilitação pode ser requerida após dois anos do cancelamento; a demolição é feita pelo infrator, que arca também com a recomposição do local.",
+    "C": "A reabilitação pode ser requerida após dois anos, sem novos requisitos; a demolição é feita pelo infrator, dispensada a recomposição do local.",
+    "D": "A reabilitação é automática após cinco anos do cancelamento; a demolição depende sempre de autorização judicial prévia e de licença ambiental.",
+    "E": "A reabilitação pode ser requerida após um ano do cancelamento; a demolição é feita pela AM, que arca com os custos de recomposição do local."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: há reabilitação.",
+    "B": "Correta: arts. 28 e 29.",
+    "C": "Errado: exige os requisitos da certificação e a recomposição.",
+    "D": "Errado: não é automática nem há essa exigência.",
+    "E": "Errado: o prazo é de dois anos e as despesas são do infrator."
+   },
+   "fonte": "LESTA compilada, arts. 28 e 29, PDF 9",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-09",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Nos termos do art. 34, no caso de infração envolvendo embarcação, respondem solidária e isoladamente:",
+   "alts": {
+    "A": "O agente marítimo e o afretador, exclusivamente.",
+    "B": "O armador e a sociedade classificadora da embarcação.",
+    "C": "O Comandante e o prático, excluído o autor material.",
+    "D": "O proprietário, o armador ou preposto, além do autor material.",
+    "E": "O proprietário da carga e o operador portuário."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não estão no art. 34.",
+    "B": "Errado: classificadora não está no rol.",
+    "C": "Errado: o autor material responde.",
+    "D": "Correta: art. 34, I e IV.",
+    "E": "Errado: não estão no rol."
+   },
+   "fonte": "LESTA compilada, art. 34, PDF 9–10",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-10",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "As multas da LESTA, ressalvadas as arrecadadas pelos municípios (art. 31, I), são arrecadadas pela:",
+   "alts": {
+    "A": "Autoridade marítima, e o montante é empregado na fiscalização da lei e das normas decorrentes.",
+    "B": "Autoridade portuária, e o montante é empregado na dragagem e sinalização dos canais de acesso.",
+    "C": "Receita Federal, e o montante é destinado ao Tesouro sem vinculação a atividade específica.",
+    "D": "Antaq, e o montante é empregado na regulação econômica do transporte aquaviário.",
+    "E": "Autoridade marítima, e o montante é destinado integralmente ao Fundo de Ensino Profissional Marítimo."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 35.",
+    "B": "Errado: arrecada a AM.",
+    "C": "Errado: arrecada a AM.",
+    "D": "Errado: arrecada a AM.",
+    "E": "Errado: o emprego é na fiscalização."
+   },
+   "fonte": "LESTA compilada, art. 35, PDF 10",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-11",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "A arguição contra normas ou atos baixados em decorrência da LESTA deve ser encaminhada:",
+   "alts": {
+    "A": "Ao Tribunal Marítimo e, em grau de recurso, ao Ministro de Estado da Defesa.",
+    "B": "À Diretoria de Portos e Costas e, em grau de recurso, ao Congresso Nacional.",
+    "C": "À autoridade que os aprovou e, em grau de recurso, à autoridade a que esta estiver subordinada.",
+    "D": "À autoridade que os aprovou, em instância única, sem possibilidade de recurso administrativo.",
+    "E": "À Capitania dos Portos da área e, em grau de recurso, diretamente ao Poder Judiciário."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: não é o caminho do art. 37.",
+    "B": "Errado: não consta da lei.",
+    "C": "Correta: art. 37.",
+    "D": "Errado: há grau de recurso.",
+    "E": "Errado: o recurso é à autoridade superior."
+   },
+   "fonte": "LESTA compilada, arts. 37 e 38, PDF 10",
+   "origem": "inedita",
+   "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-02.2-12",
+   "unidade": "LEG-02",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Quando houver delegação aos municípios para fiscalização nas áreas adjacentes às praias, os órgãos municipais aplicam:",
+   "alts": {
+    "A": "A advertência apenas, cabendo a multa à autoridade marítima.",
+    "B": "A pena de multa, sem prejuízo das penalidades das leis e posturas municipais.",
+    "C": "A suspensão do certificado, sem prejuízo da multa aplicada pela autoridade marítima.",
+    "D": "O cancelamento do certificado, mediante homologação da Capitania.",
+    "E": "Todas as penalidades do art. 25, com recurso ao Tribunal Marítimo."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: o município aplica multa.",
+    "B": "Correta: art. 31, I.",
+    "C": "Errado: o município aplica multa.",
+    "D": "Errado: não é previsto.",
+    "E": "Errado: os demais casos ficam com a AM."
+   },
+   "fonte": "LESTA compilada, art. 31, PDF 9",
+   "origem": "inedita",
+   "s": "LEG-02.2"
   }
  ]
 }
