@@ -3054,6 +3054,1056 @@
    "fonte": "Miguens, v.1, Cap. 2, 2.9, p. 57 (PDF 60)",
    "origem": "inedita",
    "s": "NAR-03.2"
+  },
+  {
+   "id": "N-NAR-01.1-01",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Regulation 1: salvo disposição expressa em contrário, o Capítulo V aplica-se a todos os navios em todas as viagens, EXCETO:",
+   "alts": {
+    "A": "Navios de guerra, auxiliares navais e outros navios de governo usados só em serviço não comercial, e os que navegam somente nos Grandes Lagos da América do Norte.",
+    "B": "Navios de pesca de qualquer porte e os navios de carga com menos de 500 de arqueação bruta que não realizem viagens internacionais.",
+    "C": "Navios que operam exclusivamente em águas interiores às linhas de base e as unidades rígidas compostas de empurrador e embarcação empurrada.",
+    "D": "Navios de passageiros em viagens curtas e navios de carga com menos de 150 de arqueação bruta em qualquer tipo de viagem.",
+    "E": "Navios sem propulsão mecânica e plataformas móveis de perfuração, quando rebocados em viagens internacionais."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 1.1.1 e 1.1.2.",
+    "B": "Errado: esses têm aplicação parcial decidida pela Administração (1.4).",
+    "C": "Errado: a Administração decide a extensão; a unidade composta é um só navio.",
+    "D": "Errado: não são exceções do 1.1.",
+    "E": "Errado: não são exceções do 1.1."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 1.1, PDF 213",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-02",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "A Administração determina até que ponto as Regulations 15 a 28 não se aplicam a certas categorias de navios. Assinale a categoria que NÃO consta dessa lista.",
+   "alts": {
+    "A": "Ships below 150 gross tonnage engaged on any voyage.",
+    "B": "Ships below 500 gross tonnage not engaged on international voyages.",
+    "C": "Cargo ships below 150 gross tonnage on international voyages.",
+    "D": "Fishing vessels of any size.",
+    "E": "Passenger ships below 500 gross tonnage engaged on international voyages."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: 1.4.1.",
+    "B": "Errado: 1.4.2.",
+    "C": "Errado: abrangidos por 1.4.1.",
+    "D": "Errado: 1.4.3.",
+    "E": "Correta: não consta de 1.4."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 1.4, PDF 213",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-03",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Segundo a Regulation 2, para efeitos do Capítulo V, “length of a ship” significa:",
+   "alts": {
+    "A": "Its subdivision length.",
+    "B": "Its length overall.",
+    "C": "Its length between perpendiculars.",
+    "D": "Its length on the load waterline.",
+    "E": "Its registered length."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: é o comprimento total.",
+    "B": "Correta: Reg. 2.4.",
+    "C": "Errado: é o comprimento total.",
+    "D": "Errado: é o comprimento total.",
+    "E": "Errado: é o comprimento total."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 2, PDF 214",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-04",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Os Governos Contratantes comprometem-se a incentivar os comandantes a informar navios próximos e estações costeiras sempre que experimentarem vento de:",
+   "alts": {
+    "A": "64 knots or more (force 12 on the Beaufort scale).",
+    "B": "34 knots or more (force 8 on the Beaufort scale).",
+    "C": "50 knots or more (force 10 on the Beaufort scale).",
+    "D": "28 knots or more (force 7 on the Beaufort scale).",
+    "E": "40 knots or more (force 9 on the Beaufort scale)."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o texto cita 50 nós, força 10.",
+    "B": "Errado: o texto cita 50 nós, força 10.",
+    "C": "Correta: Reg. 5.2.9.",
+    "D": "Errado: o texto cita 50 nós, força 10.",
+    "E": "Errado: o texto cita 50 nós, força 10."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 5.2.9, PDF 215",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-05",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O período da “ice season” no Atlântico Norte, durante o qual os limites da região de icebergs são vigiados, vai de:",
+   "alts": {
+    "A": "1º de janeiro a 30 de junho.",
+    "B": "15 de março a 1º de agosto.",
+    "C": "15 de abril a 15 de setembro.",
+    "D": "15 de fevereiro a 1º de julho.",
+    "E": "1º de outubro a 1º de abril."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o período começa em 15/2.",
+    "B": "Errado: o período é 15/2 a 1/7.",
+    "C": "Errado: não é o período.",
+    "D": "Correta: Reg. 6.2.",
+    "E": "Errado: não é o período."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 6.2, PDF 216",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-06",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O plano de cooperação com os serviços de busca e salvamento em caso de emergência, previsto na Regulation 7.3, deve existir a bordo de:",
+   "alts": {
+    "A": "Ships engaged only on domestic voyages.",
+    "B": "Passenger ships to which chapter I applies.",
+    "C": "Tankers of 3,000 gross tonnage and upwards.",
+    "D": "Cargo ships of 500 gross tonnage and upwards.",
+    "E": "All ships irrespective of size."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é o critério.",
+    "B": "Correta: Reg. 7.3.",
+    "C": "Errado: é exigido de navios de passageiros.",
+    "D": "Errado: é exigido de navios de passageiros.",
+    "E": "Errado: é exigido de navios de passageiros."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 7.3, PDF 216",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-07",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO está entre os serviços hidrográficos e náuticos relacionados na Regulation 9.2.",
+   "alts": {
+    "A": "Emitir avisos de temporal e de ciclone tropical por meio das estações costeiras de radiocomunicação.",
+    "B": "Promulgar avisos aos navegantes para manter cartas e publicações atualizadas.",
+    "C": "Prover arranjos de gerenciamento de dados para apoiar esses serviços.",
+    "D": "Preparar e emitir cartas náuticas, roteiros, listas de faróis, tábuas de marés e outras publicações.",
+    "E": "Assegurar que os levantamentos hidrográficos sejam executados, quanto possível, adequados à segurança da navegação."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: é serviço meteorológico (Reg. 5).",
+    "B": "Errado: 9.2.3.",
+    "C": "Errado: 9.2.4.",
+    "D": "Errado: 9.2.2.",
+    "E": "Errado: 9.2.1."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 9.2, PDF 217",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-08",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre os ships’ routeing systems, analise:\nI) Podem ser tornados obrigatórios quando adotados e implementados segundo as diretrizes da Organização.\nII) A Organização é reconhecida como o único organismo internacional para desenvolver diretrizes e regras sobre o tema.\nIII) O navio que deixar de usar um sistema obrigatório por razão imperiosa não precisa registrar o motivo.\nAssinale a opção correta:",
+   "alts": {
+    "A": "I, II e III são verdadeiras.",
+    "B": "Apenas II é verdadeira.",
+    "C": "Apenas I e II são verdadeiras.",
+    "D": "Apenas II e III são verdadeiras.",
+    "E": "Apenas I e III são verdadeiras."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: III é falsa.",
+    "B": "Errado: I também é verdadeira.",
+    "C": "Correta: III é falsa: o motivo é registrado no livro de bordo (10.7).",
+    "D": "Errado: III é falsa e I é verdadeira.",
+    "E": "Errado: III é falsa."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 10, PDF 217",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-09",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A participação dos navios em sistemas de reporte (ship reporting systems) adotados é:",
+   "alts": {
+    "A": "Charged when the ship carries dangerous cargo.",
+    "B": "Charged according to the gross tonnage.",
+    "C": "Charged only to foreign flag ships.",
+    "D": "Free of charge to the ships concerned.",
+    "E": "Paid by the company on a yearly basis."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: é gratuita.",
+    "B": "Errado: é gratuita.",
+    "C": "Errado: é gratuita.",
+    "D": "Correta: Reg. 11.10.",
+    "E": "Errado: é gratuita."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 11.10, PDF 218",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-10",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Os Governos Contratantes comprometem-se a providenciar o estabelecimento de VTS quando, em sua opinião:",
+   "alts": {
+    "A": "A Organização determinar a instalação por resolução.",
+    "B": "Os armadores e a praticagem requererem conjuntamente.",
+    "C": "A área estiver situada além do mar territorial.",
+    "D": "O porto movimentar cargas perigosas em qualquer quantidade.",
+    "E": "O volume de tráfego ou o grau de risco justificarem tais serviços."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: a decisão é do Governo.",
+    "B": "Errado: não é o critério.",
+    "C": "Errado: a obrigatoriedade só no mar territorial.",
+    "D": "Errado: o critério é tráfego ou risco.",
+    "E": "Correta: Reg. 12.2."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 12.2, PDF 220",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-11",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre o working language, é correto afirmar:",
+   "alts": {
+    "A": "É estabelecido apenas em navios com tripulação multinacional e registrado no plano de segurança pelo prático.",
+    "B": "É definido pelo oficial de quarto a cada serviço, bastando comunicação verbal aos tripulantes envolvidos.",
+    "C": "É sempre o inglês em todos os navios e dispensa registro, cabendo à Administração da bandeira impô-lo à tripulação.",
+    "D": "É estabelecido em todos os navios e registrado no livro de bordo, cabendo à companhia ou ao comandante determiná-lo.",
+    "E": "É o idioma oficial do Estado do porto visitado, cabendo ao agente marítimo informá-lo antes da chegada."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: aplica-se a todos os navios.",
+    "B": "Errado: deve ser registrado.",
+    "C": "Errado: o working language não é necessariamente o inglês.",
+    "D": "Correta: Reg. 14.3.",
+    "E": "Errado: não é a regra."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 14.3, PDF 221",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-12",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "As decisões sobre projeto do passadiço, arranjo de equipamentos e procedimentos (Regulation 15) têm, entre seus objetivos, EXCETO:",
+   "alts": {
+    "A": "Promoting effective and safe bridge resource management.",
+    "B": "Reducing the number of persons required for the bridge team and eliminating the need for a pilot.",
+    "C": "Facilitating the tasks of the bridge team and the pilot in making full appraisal of the situation.",
+    "D": "Minimizing the risk of human error and detecting such error if it occurs.",
+    "E": "Indicating the operational status of automated functions and integrated components."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: 15.2.",
+    "B": "Correta: não é objetivo da regra.",
+    "C": "Errado: 15.1.",
+    "D": "Errado: 15.7.",
+    "E": "Errado: 15.4."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 15, PDF 221–222",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-13",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Os equipamentos elétricos e eletrônicos no passadiço ou nas proximidades devem ser testados quanto à compatibilidade eletromagnética nos navios construídos em ou após:",
+   "alts": {
+    "A": "1º de julho de 2002.",
+    "B": "1º de julho de 1998.",
+    "C": "1º de julho de 2012.",
+    "D": "1º de setembro de 1984.",
+    "E": "1º de janeiro de 2009."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 17.1.",
+    "B": "Errado: é a data da Reg. 22.",
+    "C": "Errado: não é a data da regra.",
+    "D": "Errado: é data de requisitos antigos.",
+    "E": "Errado: não é a data da regra."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 17.1, PDF 222",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.1-14",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Quanto ao VDR e ao AIS, a Regulation 18 exige:",
+   "alts": {
+    "A": "Teste semestral do VDR e do AIS, feito pelo próprio oficial de quarto, sem emissão de relatório.",
+    "B": "Teste dos dois somente após avaria ou substituição de sensores conectados ao sistema.",
+    "C": "Teste anual de desempenho do VDR e teste anual do AIS, mantendo-se a bordo cópia do certificado ou relatório.",
+    "D": "Teste anual apenas do VDR, estando o AIS dispensado por transmitir continuamente os seus dados.",
+    "E": "Teste do VDR a cada cinco anos e teste anual do AIS, ficando os relatórios somente com a companhia."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: feito por instalação ou vistoriador aprovado.",
+    "B": "Errado: é anual.",
+    "C": "Correta: 18.8 e 18.9.",
+    "D": "Errado: o AIS também é testado.",
+    "E": "Errado: ambos são anuais, com cópia a bordo."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 18.8 e 18.9, PDF 224",
+   "origem": "inedita",
+   "s": "NAR-01.1"
+  },
+  {
+   "id": "N-NAR-01.2-01",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que apresenta somente itens exigidos de TODOS os navios, independentemente do porte (Regulation 19.2.1).",
+   "alts": {
+    "A": "Agulha magnética padrão, AIS, VDR e receptor de navegação por satélite ou terrestre.",
+    "B": "Agulha magnética padrão, ecobatímetro, cartas e publicações náuticas e receptor de navegação por satélite ou terrestre.",
+    "C": "Agulha giroscópica, meios para tomar marcações em 360°, cartas e publicações náuticas e radar de 9 GHz.",
+    "D": "Agulha magnética padrão, agulha magnética sobressalente, lâmpada de sinalização diurna e cartas náuticas.",
+    "E": "Agulha magnética padrão, meios para tomar marcações em 360°, cartas e publicações náuticas e receptor de navegação por satélite ou terrestre."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: AIS e VDR têm limites.",
+    "B": "Errado: o ecobatímetro é a partir de 300 AB e passageiros.",
+    "C": "Errado: giro é a partir de 500 AB e radar de 300 AB.",
+    "D": "Errado: sobressalente e lâmpada são a partir de 150 AB e passageiros.",
+    "E": "Correta: 19.2.1.1, .2, .4 e .6."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.1, PDF 224–225",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-02",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "O bridge navigational watch alarm system (BNWAS), uma vez instalado, deve estar em operação:",
+   "alts": {
+    "A": "Only when the pilot is on board.",
+    "B": "Whenever the ship is underway at sea.",
+    "C": "Only in restricted visibility.",
+    "D": "Only during night watches.",
+    "E": "At all times, including alongside."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: sempre que o navio estiver em viagem no mar.",
+    "B": "Correta: 19.2.2.3.",
+    "C": "Errado: sempre que o navio estiver em viagem no mar.",
+    "D": "Errado: sempre que o navio estiver em viagem no mar.",
+    "E": "Errado: o texto diz underway at sea."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.2.3, PDF 225",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-03",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Além dos itens anteriores, os navios de 300 AB ou mais e os de passageiros de qualquer porte devem ter, entre outros:",
+   "alts": {
+    "A": "Segundo radar de 9 GHz, controle automático de rumo, indicadores de leme e VDR.",
+    "B": "Repetidora da giroscópica, auxílio de acompanhamento automático, LRIT e BNWAS.",
+    "C": "Ecobatímetro, radar de 9 GHz, auxílio de plotagem eletrônica e medidor de velocidade e distância na água.",
+    "D": "Ecobatímetro, radar de 3 GHz, ECDIS e medidor de velocidade e distância no fundo.",
+    "E": "Agulha giroscópica, radar de 3 GHz, ARPA para 20 alvos e indicador de razão de guinada."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: não são dessa faixa.",
+    "B": "Errado: não são dessa faixa.",
+    "C": "Correta: 19.2.3.1 a .4.",
+    "D": "Errado: radar é o de 9 GHz.",
+    "E": "Errado: pertencem a faixas maiores."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.3, PDF 226",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-04",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO é uma função exigida do AIS.",
+   "alts": {
+    "A": "Record the bridge audio and radar images for casualty investigation.",
+    "B": "Receive automatically such information from similarly fitted ships.",
+    "C": "Exchange data with shore-based facilities.",
+    "D": "Provide automatically the ship's identity, type, position, course and speed.",
+    "E": "Monitor and track ships."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: isso é função do VDR.",
+    "B": "Errado: 19.2.4.5.2.",
+    "C": "Errado: 19.2.4.5.4.",
+    "D": "Errado: 19.2.4.5.1.",
+    "E": "Errado: 19.2.4.5.3."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.4.5, PDF 226",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-05",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Nos navios de 500 AB ou mais, os indicadores de leme, hélice, empuxo, passo e modo de operação devem ser legíveis a partir:",
+   "alts": {
+    "A": "Das duas asas do passadiço apenas.",
+    "B": "Do posto de governo de emergência.",
+    "C": "Da praça de máquinas.",
+    "D": "Apenas do posto de governo principal.",
+    "E": "Da posição de manobra (conning position)."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é a conning position.",
+    "B": "Errado: é a conning position.",
+    "C": "Errado: é a conning position.",
+    "D": "Errado: é a conning position.",
+    "E": "Correta: 19.2.5.4."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.5, PDF 227",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-06",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O ARPA exigido dos navios de 10.000 AB ou mais deve plotar automaticamente pelo menos quantos alvos, conectado a medidor de velocidade e distância na água?",
+   "alts": {
+    "A": "30",
+    "B": "100",
+    "C": "10",
+    "D": "20",
+    "E": "40"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: são pelo menos 20.",
+    "B": "Errado: são pelo menos 20.",
+    "C": "Errado: são pelo menos 20.",
+    "D": "Correta: 19.2.8.1.",
+    "E": "Errado: são pelo menos 20."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.8.1, PDF 227",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-07",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Os navios de 50.000 AB ou mais devem ter, adicionalmente:",
+   "alts": {
+    "A": "Indicador de ângulo de leme e medidor de velocidade e distância na água, para vante e para ré.",
+    "B": "ARPA para 40 alvos e indicador de empuxo lateral.",
+    "C": "Terceiro radar de 9 GHz e sistema automático de controle de rumo ou derrota.",
+    "D": "Indicador de razão de guinada e medidor de velocidade e distância sobre o fundo, para vante e de través.",
+    "E": "ECDIS duplicado e ecobatímetro com transdutores a vante e a ré."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: leme é desde 500 AB.",
+    "B": "Errado: não consta.",
+    "C": "Errado: não há terceiro radar.",
+    "D": "Correta: 19.2.9.",
+    "E": "Errado: não consta."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.9, PDF 227–228",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-08",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Para navios em viagem internacional construídos a partir das datas indicadas, o ECDIS é exigido de:",
+   "alts": {
+    "A": "Todos os navios a partir de 10.000 AB, sem distinção de tipo ou data de construção.",
+    "B": "Passageiros a partir de 500 AB; navios-tanque a partir de 3.000 AB; demais cargueiros a partir de 3.000 AB.",
+    "C": "Passageiros a partir de 3.000 AB; navios-tanque a partir de 10.000 AB; demais cargueiros a partir de 50.000 AB.",
+    "D": "Passageiros de qualquer porte; navios-tanque a partir de 500 AB; demais cargueiros a partir de 500 AB.",
+    "E": "Passageiros a partir de 500 AB; navios-tanque a partir de 150 AB; demais cargueiros a partir de 300 AB."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: há distinção por tipo.",
+    "B": "Correta: 19.2.10.1 a .4.",
+    "C": "Errado: limites incorretos.",
+    "D": "Errado: os limites são 500 e 3.000.",
+    "E": "Errado: limites incorretos."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19.2.10, PDF 228",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-09",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "As informações transmitidas automaticamente pelo LRIT são:",
+   "alts": {
+    "A": "Identidade do navio, rumo, velocidade e condição de navegação.",
+    "B": "Posição, rumo, ângulo de leme e rotação do hélice.",
+    "C": "Identidade do navio, posição (latitude e longitude) e data e hora da posição.",
+    "D": "Posição, porto de destino, tipo de carga e número de tripulantes.",
+    "E": "Identidade do navio, calado, carga perigosa e rota planejada."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: isso se aproxima do AIS.",
+    "B": "Errado: não consta.",
+    "C": "Correta: 19-1.5.",
+    "D": "Errado: não consta.",
+    "E": "Errado: não consta."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19-1.5, PDF 230",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-10",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Se o comandante desligar o equipamento LRIT em circunstâncias excepcionais, por considerar que sua operação compromete a segurança do navio, ele deve:",
+   "alts": {
+    "A": "Comunicar o VTS mais próximo, que assume a transmissão dos dados.",
+    "B": "Manter o AIS desligado pelo mesmo período e registrar no plano de viagem.",
+    "C": "Pedir autorização prévia à Organização e aguardar a resposta antes de desligar.",
+    "D": "Informar apenas a companhia no próximo porto, sem necessidade de registro a bordo.",
+    "E": "Informar a Administração sem demora e registrar as razões e o período no registro de atividades de navegação."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a regra.",
+    "B": "Errado: não é a regra.",
+    "C": "Errado: não há autorização prévia.",
+    "D": "Errado: deve informar a Administração e registrar.",
+    "E": "Correta: 19-1.7.2."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 19-1.7.2, PDF 230",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-11",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Além do Código Internacional de Sinais (nos navios obrigados a ter instalação rádio), todos os navios devem ter a bordo um exemplar atualizado de:",
+   "alts": {
+    "A": "Volume III do Manual IAMSAR.",
+    "B": "Volume I do Manual IAMSAR.",
+    "C": "SMCP em sua edição impressa.",
+    "D": "Manual de VTS da IALA.",
+    "E": "Volume II do Manual IAMSAR."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 21.2.",
+    "B": "Errado: é o Volume III.",
+    "C": "Errado: a regra 21 não o exige.",
+    "D": "Errado: não é exigido por essa regra.",
+    "E": "Errado: é o Volume III."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 21, PDF 231–232",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-12",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Em navios de 55 m ou mais, a vista da superfície do mar desde a posição de manobra não pode ser obstruída, a vante da proa até 10° em cada bordo, por mais que:",
+   "alts": {
+    "A": "Dois comprimentos do navio ou 500 m, o que for menor.",
+    "B": "Quatro comprimentos do navio, sem limite em metros.",
+    "C": "Dois comprimentos do navio ou 500 m, o que for maior.",
+    "D": "Um comprimento do navio ou 500 m, o que for menor.",
+    "E": "Três comprimentos do navio ou 1.000 m, o que for menor."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 22.1.1.",
+    "B": "Errado: há o limite de 500 m.",
+    "C": "Errado: é o menor.",
+    "D": "Errado: são dois comprimentos.",
+    "E": "Errado: valores incorretos."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 22.1.1, PDF 232",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-13",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre os setores cegos a vante do través, causados por obstruções fora da casa do leme:",
+   "alts": {
+    "A": "Nenhum excede 10°, o total não excede 30° e os setores livres entre eles têm pelo menos 2°.",
+    "B": "Nenhum excede 20°, o total não excede 40° e os setores livres entre eles têm pelo menos 5°.",
+    "C": "Nenhum excede 5°, o total não excede 10° e os setores livres entre eles têm pelo menos 10°.",
+    "D": "Nenhum excede 10°, o total não excede 20° e os setores livres entre eles têm pelo menos 5°.",
+    "E": "Nenhum excede 15°, o total não excede 20° e os setores livres entre eles têm pelo menos 10°."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: total é 20° e livres 5°.",
+    "B": "Errado: valores dobrados.",
+    "C": "Errado: 5° vale para a vista do item .1.",
+    "D": "Correta: 22.1.2.",
+    "E": "Errado: valores incorretos."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 22.1.2, PDF 232",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-14",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "O campo de visão horizontal mínimo, desde a posição de manobra e desde o posto de governo principal, é:",
+   "alts": {
+    "A": "Manobra: pelo menos 225°; governo: de proa até pelo menos 22,5° em cada bordo.",
+    "B": "Manobra: pelo menos 225°; governo: de proa até pelo menos 60° em cada bordo.",
+    "C": "Manobra: pelo menos 180°; governo: de proa até pelo menos 45° em cada bordo.",
+    "D": "Manobra: pelo menos 270°; governo: de proa até pelo menos 60° em cada bordo.",
+    "E": "Manobra: pelo menos 360°; governo: de proa até pelo menos 90° em cada bordo."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: no governo são 60°.",
+    "B": "Correta: 22.1.3 e 22.1.5.",
+    "C": "Errado: valores incorretos.",
+    "D": "Errado: manobra é 225°.",
+    "E": "Errado: não é exigido 360°."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 22.1.3 a 22.1.5, PDF 232",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-15",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre as janelas do passadiço, é INCORRETO afirmar que:",
+   "alts": {
+    "A": "As janelas frontais devem ser inclinadas para fora no topo, entre 10° e 25° da vertical.",
+    "B": "Deve haver visão clara por pelo menos duas janelas frontais em qualquer tempo.",
+    "C": "Janelas polarizadas ou escurecidas são recomendadas para reduzir o ofuscamento.",
+    "D": "A borda inferior das janelas frontais deve ser tão baixa quanto possível.",
+    "E": "As molduras entre janelas devem ser mínimas e não ficar imediatamente a vante de postos de trabalho."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Correta: não devem ser instaladas (22.1.9.3).",
+    "D": "Errado: correto (22.1.7).",
+    "E": "Errado: correto."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 22.1.9, PDF 232",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-16",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A armação dos arranjos de transferência e o embarque do prático devem ser supervisionados por:",
+   "alts": {
+    "A": "O chefe de máquinas, quando houver içador mecânico de prático em uso.",
+    "B": "Um marinheiro experiente sem necessidade de comunicação, que aguarda o prático no passadiço.",
+    "C": "O comandante pessoalmente, que não pode delegar a supervisão a nenhum oficial.",
+    "D": "O agente marítimo, embarcado na lancha, por meio de rádio com o convés.",
+    "E": "Um oficial responsável com meios de comunicação com o passadiço, que também providencia a escolta do prático por rota segura."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: içadores mecânicos são proibidos.",
+    "B": "Errado: deve ser oficial com comunicação.",
+    "C": "Errado: é um oficial responsável.",
+    "D": "Errado: não é a regra.",
+    "E": "Correta: 23.2.2."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 23.2.2, PDF 233",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-17",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Quanto à posição da escada de prático, assinale a opção INCORRETA.",
+   "alts": {
+    "A": "Deve ficar dentro do comprimento do corpo paralelo do navio.",
+    "B": "Deve ficar o mais próximo possível da popa, para facilitar a aproximação da lancha.",
+    "C": "Deve ficar livre de possíveis descargas do navio.",
+    "D": "Cada degrau deve apoiar firmemente no costado.",
+    "E": "Um único lance deve alcançar a água, considerando carregamento, trim e banda adversa de 15°."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Correta: deve ficar no corpo paralelo e, quanto possível, na meia-nau.",
+    "C": "Errado: correto.",
+    "D": "Errado: correto.",
+    "E": "Errado: correto."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 23.3.3.1, PDF 233",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-18",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "No arranjo combinado, a escada de portaló deve:",
+   "alts": {
+    "A": "Ficar transversal ao navio, e a escada de prático ser fixada cerca de 3 m acima da plataforma inferior.",
+    "B": "Ficar voltada para vante, e a escada de prático ser fixada ao costado cerca de 1,5 m abaixo da plataforma inferior.",
+    "C": "Ficar voltada para ré, e a escada de prático e os cabos de mão ser fixados ao costado cerca de 1,5 m acima da plataforma inferior.",
+    "D": "Ficar voltada para vante, e os cabos de mão ser dispensados quando houver alçapão na plataforma.",
+    "E": "Ficar voltada para ré, e a escada de prático ser fixada somente no convés, sem prender ao costado."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: não é o texto.",
+    "B": "Errado: é voltada para ré e a fixação é acima.",
+    "C": "Correta: 23.3.3.2.",
+    "D": "Errado: com alçapão, passam por ele.",
+    "E": "Errado: deve ser fixada ao costado."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 23.3.3.2, PDF 233–234",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-19",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Quanto às portas no costado usadas para transferência de prático e aos içadores mecânicos:",
+   "alts": {
+    "A": "As portas devem abrir para fora, e os içadores mecânicos são permitidos se certificados.",
+    "B": "As portas podem abrir em qualquer sentido, e os içadores exigem autorização do prático.",
+    "C": "As portas não devem abrir para dentro, e os içadores mecânicos são obrigatórios acima de 9 m.",
+    "D": "As portas não devem abrir para fora, e os içadores mecânicos de prático não devem ser usados.",
+    "E": "As portas são proibidas para esse fim, e os içadores são permitidos em navios antigos."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o contrário.",
+    "B": "Errado: não é a regra.",
+    "C": "Errado: o contrário.",
+    "D": "Correta: 23.5 e 23.6.",
+    "E": "Errado: portas são permitidas, se não abrirem para fora."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 23.5 e 23.6, PDF 234",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-20",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O equipamento associado que deve estar à mão na transferência de pessoas inclui:",
+   "alts": {
+    "A": "Dois cabos de mão de 28 a 32 mm, rede de resgate e rádio VHF portátil para o marinheiro.",
+    "B": "Dois cabos de mão de qualquer diâmetro, boia sem facho e croque de abordagem.",
+    "C": "Dois cabos de mão de 18 a 22 mm, balsa salva-vidas pronta para lançamento e pistola lança-retinida.",
+    "D": "Um cabo de mão de 40 mm, colete salva-vidas para o prático e boia com sinal fumígeno.",
+    "E": "Dois cabos de mão de 28 a 32 mm, se exigidos pelo prático, boia salva-vidas com facho de acendimento automático e retinida."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: a lista é cabos, boia com facho e retinida.",
+    "B": "Errado: há diâmetro definido e facho.",
+    "C": "Errado: diâmetro e itens incorretos.",
+    "D": "Errado: não é a lista.",
+    "E": "Correta: 23.7.1."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 23.7.1, PDF 234",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-21",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Sobre o uso de controle automático de rumo/derrota em áreas de tráfego intenso ou visibilidade restrita, analise:\nI) Deve ser possível estabelecer imediatamente o governo manual.\nII) A passagem de automático para manual deve ser feita por ou sob a supervisão de um oficial responsável.\nIII) O governo manual deve ser testado após uso prolongado do automático e antes de entrar em áreas que exijam cautela especial.\nSão verdadeiras:",
+   "alts": {
+    "A": "I, II e III.",
+    "B": "Apenas I.",
+    "C": "Apenas II e III.",
+    "D": "Apenas I e III.",
+    "E": "Apenas I e II."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 24.1, .3 e .4.",
+    "B": "Errado: II e III também são verdadeiras.",
+    "C": "Errado: I também é verdadeira.",
+    "D": "Errado: II também é verdadeira.",
+    "E": "Errado: III também é verdadeira."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 24, PDF 234",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-22",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O aparelho de governo deve ser verificado e testado pela tripulação:",
+   "alts": {
+    "A": "Within 6 hours before arrival.",
+    "B": "Within 12 hours before departure.",
+    "C": "Within 1 hour after departure.",
+    "D": "Once a day while at anchor.",
+    "E": "Within 24 hours before departure."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: é antes da partida.",
+    "B": "Correta: Reg. 26.1.",
+    "C": "Errado: é antes da partida.",
+    "D": "Errado: não é a regra.",
+    "E": "Errado: são 12 horas."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 26.1, PDF 235",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-23",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Complete: os exercícios de governo de emergência são feitos ao menos uma vez a cada ______; navios em viagens regulares curtas, dispensados das verificações pré-partida, devem fazê-las ao menos uma vez por ______.",
+   "alts": {
+    "A": "um ano; trimestre",
+    "B": "seis meses; mês",
+    "C": "um mês; semana",
+    "D": "três meses; semana",
+    "E": "três meses; mês"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: valores incorretos.",
+    "B": "Errado: valores incorretos.",
+    "C": "Errado: os exercícios são trimestrais.",
+    "D": "Correta: 26.4 e 26.5.",
+    "E": "Errado: as verificações são semanais."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 26.4 e 26.5, PDF 235",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-24",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "O relatório diário à companhia é exigido de navios:",
+   "alts": {
+    "A": "De qualquer porte em viagens internacionais de mais de 72 horas, contendo apenas a posição ao meio-dia.",
+    "B": "De 500 AB ou mais em viagens de cabotagem de mais de 12 horas, contendo posição e previsão de chegada.",
+    "C": "De 500 AB ou mais em viagens internacionais de mais de 48 horas, contendo posição, rumo e velocidade e condições que afetem a viagem.",
+    "D": "De 300 AB ou mais em qualquer viagem de mais de 24 horas, contendo posição, consumo e carga a bordo.",
+    "E": "De passageiros de qualquer porte em viagens de mais de 48 horas, contendo o número de pessoas a bordo."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: limites incorretos.",
+    "B": "Errado: é viagem internacional acima de 48 h.",
+    "C": "Correta: Reg. 28.2.",
+    "D": "Errado: limites e conteúdo incorretos.",
+    "E": "Errado: aplica-se a navios de 500 AB ou mais."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 28.2, PDF 236",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-25",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Após informar um ciclone tropical, é desejável que o comandante transmita novas observações:",
+   "alts": {
+    "A": "De hora em hora, se praticável, e em intervalos não superiores a 3 horas enquanto sob influência da tempestade.",
+    "B": "A cada 6 horas, se praticável, e em intervalos não superiores a 12 horas até a chegada ao porto.",
+    "C": "Apenas quando a pressão barométrica cair mais de 10 hPa em relação à primeira.",
+    "D": "Uma única vez ao dia, no horário sinótico principal, enquanto durar o ciclone.",
+    "E": "De 30 em 30 minutos, obrigatoriamente, até que a estação costeira dispense."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Reg. 32.3.",
+    "B": "Errado: intervalos incorretos.",
+    "C": "Errado: não é o critério.",
+    "D": "Errado: intervalos incorretos.",
+    "E": "Errado: é desejável, não obrigatório."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 32.3, PDF 237",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-26",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "As mensagens rádio sobre perigos à navegação emitidas conforme a Regulation 31 devem ser precedidas:",
+   "alts": {
+    "A": "Da palavra INFORMATION repetida.",
+    "B": "Do indicativo do VTS local.",
+    "C": "Do sinal de socorro (distress signal).",
+    "D": "Do sinal de urgência (urgency signal).",
+    "E": "Do sinal de segurança (safety signal)."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a regra.",
+    "B": "Errado: não é a regra.",
+    "C": "Errado: não são mensagens de socorro.",
+    "D": "Errado: é o de segurança.",
+    "E": "Correta: 31.4."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 31.4, PDF 237",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-27",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre a obrigação de prestar socorro, é correto afirmar que:",
+   "alts": {
+    "A": "Cessa sempre que outro navio responder ao alerta de socorro, ainda que ninguém tenha sido requisitado.",
+    "B": "Aplica-se independentemente da nacionalidade ou condição das pessoas; se o navio não prosseguir, o comandante registra o motivo no livro de bordo.",
+    "C": "Depende de autorização da companhia ou do afretador quando implicar desvio da viagem programada.",
+    "D": "Só existe quando o navio é requisitado pelo serviço de busca e salvamento; antes disso o comandante decide livremente.",
+    "E": "Aplica-se apenas a pessoas de nacionalidade do Estado de bandeira ou do Estado costeiro; se não prosseguir, nenhum registro é exigido."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: a liberação segue condições (33.3 e 33.4).",
+    "B": "Correta: Reg. 33.1.",
+    "C": "Errado: não depende de autorização.",
+    "D": "Errado: a obrigação surge ao receber a informação.",
+    "E": "Errado: independe de nacionalidade."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 33, PDF 238",
+   "origem": "inedita",
+   "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-01.2-28",
+   "unidade": "NAR-01",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "O plano de viagem (voyage plan) deve identificar uma rota que, EXCETO:",
+   "alts": {
+    "A": "Antecipe os perigos à navegação conhecidos e o mau tempo.",
+    "B": "Leve em conta os sistemas de roteamento pertinentes.",
+    "C": "Minimize o consumo de combustível, ainda que reduza a margem de manobra disponível.",
+    "D": "Garanta espaço de mar suficiente para a passagem segura.",
+    "E": "Considere as medidas de proteção do meio ambiente marinho."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: 34.2.3.",
+    "B": "Errado: 34.2.1.",
+    "C": "Correta: não está na Reg. 34.2.",
+    "D": "Errado: 34.2.2.",
+    "E": "Errado: 34.2.4."
+   },
+   "fonte": "SOLAS Cap. V, Reg. 34.1 e 34.2, PDF 239",
+   "origem": "inedita",
+   "s": "NAR-01.2"
   }
  ]
 }

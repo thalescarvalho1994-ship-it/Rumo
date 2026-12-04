@@ -2126,6 +2126,456 @@
    "fonte": "LESTA compilada, art. 31, PDF 9",
    "origem": "inedita",
    "s": "LEG-02.2"
+  },
+  {
+   "id": "N-LEG-01.1-01",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "A competência do Comandante da Marinha, como Autoridade Marítima, abrange os assuntos afetos às atribuições subsidiárias da Marinha que:",
+   "alts": {
+    "A": "Digam respeito apenas à segurança da navegação, excluídos o meio ambiente e a Marinha Mercante.",
+    "B": "Não sejam relacionadas com a defesa da Pátria e com a garantia dos poderes constitucionais, da lei e da ordem.",
+    "C": "Sejam relacionadas com a defesa da Pátria e com a garantia dos poderes constitucionais, da lei e da ordem.",
+    "D": "Estejam previstas exclusivamente em convenções internacionais ratificadas pelo Brasil.",
+    "E": "Sejam delegadas pelos Estados e Municípios costeiros mediante convênio específico."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: abrange várias atribuições.",
+    "B": "Correta: art. 1º do Anexo.",
+    "C": "Errado: essas são excluídas.",
+    "D": "Errado: decorrem de norma legal.",
+    "E": "Errado: decorrem de norma legal."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 1º, PDF 1–2",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-02",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO é uma das atribuições subsidiárias relacionadas no art. 2º do Anexo.",
+   "alts": {
+    "A": "Contribuir para a formulação e condução de políticas nacionais que digam respeito ao mar.",
+    "B": "Orientar e controlar a Marinha Mercante no que interessa à Defesa Nacional.",
+    "C": "Cooperar com órgãos federais na repressão aos delitos quanto ao uso do mar e áreas portuárias.",
+    "D": "Prover a segurança da navegação aquaviária.",
+    "E": "Executar a defesa da soberania nas águas jurisdicionais contra ameaças externas."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: inciso III.",
+    "B": "Errado: inciso I.",
+    "C": "Errado: inciso V.",
+    "D": "Errado: inciso II.",
+    "E": "Correta: é missão de defesa, não atribuição subsidiária."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 2º, PDF 2",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-03",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Associe e assinale a sequência correta:\n1) Autoridade Marítima   2) Assessor da AM   3) Agentes da AM\n( ) Titulares de outras OM e seus prepostos com atribuições dadas pelas NORMAM.\n( ) Comandante da Marinha.\n( ) Chefe do Estado-Maior da Armada.",
+   "alts": {
+    "A": "2 – 1 – 3",
+    "B": "3 – 2 – 1",
+    "C": "1 – 3 – 2",
+    "D": "3 – 1 – 2",
+    "E": "2 – 3 – 1"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o CEMA é o Assessor.",
+    "B": "Errado: o CM é a AM.",
+    "C": "Errado: a AM é o CM.",
+    "D": "Correta: arts. 1º, 4º e 5º.",
+    "E": "Errado: as três estão deslocadas."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, arts. 4º e 5º, PDF 3",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-04",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "A supervisão dos Agentes da Autoridade Marítima subordinados compete:",
+   "alts": {
+    "A": "Ao Diretor-Geral de Navegação.",
+    "B": "Ao Comandante de Operações Navais.",
+    "C": "Aos Comandantes dos Distritos Navais aos quais estejam subordinados.",
+    "D": "Ao Chefe do Estado-Maior da Armada.",
+    "E": "Ao Diretor de Portos e Costas."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: são os Comandantes dos Distritos Navais.",
+    "B": "Errado: são os Comandantes dos Distritos Navais.",
+    "C": "Correta: art. 5º, parágrafo único.",
+    "D": "Errado: é o assessor da AM.",
+    "E": "Errado: são os Comandantes dos Distritos Navais."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 5º, parágrafo único, PDF 3",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-05",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Compete ao Assessor da AM, com delegação vedada a subdelegação:",
+   "alts": {
+    "A": "Propor os responsáveis por atribuições não especificadas na estrutura da AM e dirimir dúvidas sobre as atribuições.",
+    "B": "Instaurar procedimentos, lavrar Autos de Infração e aplicar as penalidades da LESTA.",
+    "C": "Estabelecer as zonas de praticagem obrigatória e determinar a tripulação de segurança das embarcações.",
+    "D": "Julgar em última instância os recursos sobre multas relativas à segurança da navegação.",
+    "E": "Determinar a elaboração do Plano Cartográfico Náutico Brasileiro e dos Avisos aos Navegantes."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 6º, I e II.",
+    "B": "Errado: cabe aos Distritos Navais.",
+    "C": "Errado: cabe ao DPC.",
+    "D": "Errado: cabe ao DPC.",
+    "E": "Errado: cabe ao DHN."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 6º, PDF 3",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-06",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "São Representantes da AM para orientar e controlar a Marinha Mercante:",
+   "alts": {
+    "A": "O Comandante em Chefe da Esquadra e os Comandantes dos Distritos Navais.",
+    "B": "O Comandante de Operações Navais e o Diretor-Geral de Navegação.",
+    "C": "O Diretor de Portos e Costas, o Diretor de Hidrografia e Navegação e os Comandantes dos Distritos Navais.",
+    "D": "O Diretor-Geral de Navegação, o Diretor de Portos e Costas e o Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
+    "E": "O Chefe do Estado-Maior da Armada, o Diretor de Portos e Costas e os Capitães dos Portos."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não é a lista.",
+    "B": "Errado: são os do art. 8º.",
+    "C": "Errado: são os da segurança da navegação (art. 9º).",
+    "D": "Correta: art. 7º.",
+    "E": "Errado: não é a lista."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 7º, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-07",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Compete ao Diretor de Portos e Costas, quanto ao Ensino Profissional Marítimo:",
+   "alts": {
+    "A": "Baixar os atos, cabendo o Fundo aos Distritos Navais, que prestam contas à Marinha.",
+    "B": "Estabelecer a Política do Ensino Profissional Marítimo e gerir o Fundo, prestando contas ao Congresso.",
+    "C": "Baixar os atos relativos ao ensino e gerir o Fundo de Desenvolvimento do EPM, prestando contas ao TCU.",
+    "D": "Estabelecer a Política do ensino e baixar os atos, cabendo o Fundo ao Chefe do Estado-Maior da Armada.",
+    "E": "Apenas fiscalizar os estabelecimentos, cabendo ao DGN baixar os atos e gerir o Fundo."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o DPC gere o Fundo.",
+    "B": "Errado: a política cabe ao DGN.",
+    "C": "Correta: art. 7º, §2º, I e II.",
+    "D": "Errado: distribuição incorreta.",
+    "E": "Errado: o DPC baixa os atos e gere o Fundo."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 7º, § 2º, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-08",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Fornecer orientações aos navios de bandeira brasileira ou afretados por empresas brasileiras, com relação à sua proteção, compete ao:",
+   "alts": {
+    "A": "Diretor de Portos e Costas.",
+    "B": "Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
+    "C": "Diretor-Geral de Navegação.",
+    "D": "Comandante do Distrito Naval.",
+    "E": "Comandante de Operações Navais."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a competência delegada.",
+    "B": "Correta: art. 7º, §3º.",
+    "C": "Errado: o DGN supervisiona a Marinha Mercante quanto à defesa e segurança.",
+    "D": "Errado: não é a competência delegada.",
+    "E": "Errado: não é a competência delegada."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 7º, § 3º, PDF 4",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-09",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Associe a competência à autoridade e assinale a sequência correta:\n1) Comandante de Operações Navais   2) Diretor-Geral de Navegação\n( ) Aprovar normas, na MB, sobre socorro de vida humana em perigo no mar.\n( ) Atualizar o valor da Tarifa de Utilização de Faróis, mediante proposta do DHN.\n( ) Promover e supervisionar atividades voltadas à segurança da navegação aquaviária e ao meio ambiente.\n( ) Coordenar e controlar assistência e salvamento de embarcação em perigo.",
+   "alts": {
+    "A": "1 – 2 – 1 – 2",
+    "B": "1 – 1 – 2 – 2",
+    "C": "2 – 1 – 1 – 2",
+    "D": "2 – 2 – 2 – 1",
+    "E": "1 – 2 – 2 – 1"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: a promoção da segurança é do DGN.",
+    "B": "Errado: a tarifa é do DGN e o salvamento é do ComOpNav.",
+    "C": "Errado: autoridades invertidas.",
+    "D": "Errado: o socorro é do ComOpNav.",
+    "E": "Correta: §1º, I e II; §2º, I e II."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 8º, §§ 1º e 2º, PDF 5–6",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-10",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "São Representantes da AM para a segurança da navegação:",
+   "alts": {
+    "A": "O Diretor de Portos e Costas, o Diretor de Hidrografia e Navegação e os Comandantes dos Distritos Navais.",
+    "B": "O Comandante de Operações Navais, o Diretor de Hidrografia e Navegação e o CEMA.",
+    "C": "O Diretor-Geral de Navegação e o Comandante de Operações Navais.",
+    "D": "Somente o Diretor de Portos e Costas e os Comandantes dos Distritos Navais.",
+    "E": "O Diretor de Portos e Costas, o Diretor-Geral de Navegação e os Capitães dos Portos."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 9º.",
+    "B": "Errado: não é a lista.",
+    "C": "Errado: são os do art. 8º.",
+    "D": "Errado: esses são os do meio ambiente.",
+    "E": "Errado: não é a lista."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 9º, PDF 6",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-11",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO é competência delegada ao Diretor de Portos e Costas.",
+   "alts": {
+    "A": "Estabelecer as zonas de praticagem obrigatória e especificar as embarcações dispensadas.",
+    "B": "Determinar a elaboração e a edição das cartas e publicações náuticas.",
+    "C": "Estabelecer Regras Especiais Complementares ao RIPEAM para rios, canais, lagoas e lagos.",
+    "D": "Determinar a tripulação de segurança das embarcações.",
+    "E": "Julgar em última instância recursos sobre multas relativas à segurança da navegação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: §1º, II.",
+    "B": "Correta: cabe ao DHN.",
+    "C": "Errado: §1º, XVII.",
+    "D": "Errado: §1º, III.",
+    "E": "Errado: §1º, XI."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 9º, § 1º, PDF 6–8",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-12",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Compete ao Diretor de Hidrografia e Navegação aprovar as NORMAM relativas a, EXCETO:",
+   "alts": {
+    "A": "Levantamentos hidrográficos e cartas náuticas.",
+    "B": "Utilização de faróis.",
+    "C": "Tráfego e permanência das embarcações nas águas sob jurisdição nacional.",
+    "D": "Atividades de meteorologia marítima.",
+    "E": "Estabelecimento e funcionamento de sinais e auxílios à navegação."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: §2º, VII, b.",
+    "B": "Errado: §2º, VII, c.",
+    "C": "Correta: aprovada pelo DPC.",
+    "D": "Errado: §2º, VII, d.",
+    "E": "Errado: §2º, VII, a."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 9º, § 2º, PDF 8–9",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-13",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "São competências delegadas aos Comandantes dos Distritos Navais na segurança da navegação, EXCETO:",
+   "alts": {
+    "A": "Delegar aos municípios a fiscalização do tráfego nas áreas adjacentes às praias.",
+    "B": "Promover a execução da Inspeção Naval e da Patrulha Naval.",
+    "C": "Coordenar as atividades das Administrações dos Portos no que concerne à AM.",
+    "D": "Aprovar as NORMAM sobre habilitação e cadastro dos aquaviários e amadores.",
+    "E": "Ordenar ou providenciar a demolição de obra realizada em desacordo com as normas da AM."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: §3º, XII.",
+    "B": "Errado: §3º, II.",
+    "C": "Errado: §3º, I.",
+    "D": "Correta: cabe ao DPC.",
+    "E": "Errado: §3º, X."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 9º, § 3º, PDF 9–10",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-14",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Os Representantes da AM para o Socorro e Salvamento são:",
+   "alts": {
+    "A": "O Diretor de Portos e Costas e os Distritos Navais.",
+    "B": "O Diretor de Hidrografia e Navegação.",
+    "C": "O Comandante de Operações Navais e o DGN.",
+    "D": "Os Capitães dos Portos.",
+    "E": "Os Comandantes dos Distritos Navais."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: esses são os do meio ambiente.",
+    "B": "Errado: não é o representante.",
+    "C": "Errado: são os do art. 8º.",
+    "D": "Errado: são os Comandantes dos Distritos Navais.",
+    "E": "Correta: art. 10."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 10, PDF 10",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-15",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Julgar, em última instância, os recursos sobre multas aplicadas por agentes da AM por infração às leis relativas à poluição ambiental compete ao:",
+   "alts": {
+    "A": "Diretor de Portos e Costas.",
+    "B": "Diretor-Geral de Navegação.",
+    "C": "Tribunal Marítimo.",
+    "D": "Comandante da Marinha.",
+    "E": "Comandante do Distrito Naval."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 11, §1º, II.",
+    "B": "Errado: é do DPC.",
+    "C": "Errado: a Portaria atribui ao DPC.",
+    "D": "Errado: é delegado ao DPC.",
+    "E": "Errado: o julgamento em última instância é do DPC."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 11, § 1º, PDF 10–11",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-16",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "O Representante da AM para a Antártica e os Recursos do Mar é:",
+   "alts": {
+    "A": "O Secretário da Comissão Interministerial para os Recursos do Mar.",
+    "B": "O Diretor de Portos e Costas.",
+    "C": "O Chefe do Estado-Maior da Armada.",
+    "D": "O Diretor de Hidrografia e Navegação.",
+    "E": "O Diretor-Geral de Navegação."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 13.",
+    "B": "Errado: não é o representante.",
+    "C": "Errado: representa em outros temas (art. 12).",
+    "D": "Errado: representa em outros temas.",
+    "E": "Errado: é Secretário-Executivo da CCA-IMO."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 13, PDF 14",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-17",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "difícil",
+   "enunciado": "Elaborar, controlar e revisar normas afetas à Patrulha Naval e à Inspeção Naval compete ao:",
+   "alts": {
+    "A": "Diretor de Portos e Costas.",
+    "B": "Comandante de Operações Navais.",
+    "C": "Comandante em Chefe da Esquadra.",
+    "D": "Comandante do Distrito Naval.",
+    "E": "Chefe do Estado-Maior da Armada."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a competência.",
+    "B": "Correta: art. 14, §1º, I.",
+    "C": "Errado: promove eventualmente a execução.",
+    "D": "Errado: promove a execução.",
+    "E": "Errado: não é a competência."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, Anexo, art. 14, § 1º, PDF 14",
+   "origem": "inedita",
+   "s": "LEG-01.1"
+  },
+  {
+   "id": "N-LEG-01.1-18",
+   "unidade": "LEG-01",
+   "disc": "LEG",
+   "dif": "média",
+   "enunciado": "Sobre a Portaria 37/MB/MD, de 21 de fevereiro de 2022:",
+   "alts": {
+    "A": "Alterou a Portaria 156/MB/2004 e entrou em vigor na data de sua publicação.",
+    "B": "Manteve em vigor a Portaria 156/MB/2004 para as competências dos Distritos Navais.",
+    "C": "Revogou a Portaria 156/MB/2004 e entrou em vigor 180 dias após a publicação.",
+    "D": "Revogou a Lei Complementar 97/1999 no que se refere à Autoridade Marítima.",
+    "E": "Revogou a Portaria 156/MB/2004 e entrou em vigor em 3 de março de 2022."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: revogou, e há data certa.",
+    "B": "Errado: foi revogada.",
+    "C": "Errado: entrou em vigor em 3/3/2022.",
+    "D": "Errado: portaria não revoga lei complementar.",
+    "E": "Correta: arts. 3º e 4º."
+   },
+   "fonte": "Portaria 37/MB/MD/2022, arts. 3º e 4º, PDF 1",
+   "origem": "inedita",
+   "s": "LEG-01.1"
   }
  ]
 }
