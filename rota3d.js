@@ -65,6 +65,16 @@ const ship=new T.Group();S.add(ship);
  B(.58,1.3,.92,M(0xffffff,{map:win,emissive:0xffffff,emissiveMap:win,emissiveIntensity:.25}),-2.55,1.6,0,ship);B(.72,.22,1.22,white,-2.52,2.33,0,ship);B(.74,.07,1.18,E(0x39ff88),-2.5,2.36,0,ship);B(.34,.6,.4,dark,-3,2.25,0,ship);B(.05,.8,.05,white,-2.5,2.85,0,ship);B(.5,.04,.04,white,-2.5,3.05,0,ship);
  for(const z of[-.5,.5]){const o=mesh(new T.CapsuleGeometry(.1,.3,3,8),M(0xff9420,{emissive:0x5a2a00}),-3.05,1.2,z,ship);o.rotation.z=Math.PI/2}
  B(.05,.7,.05,E(0x39ff88),3.05,1.3,0,ship);glow(0x39ff88,.7,3.05,1.68,0,ship);glow(0x39ff88,7,0,.4,0,ship,.14);}
+const PROA=Math.PI/2,velho=ship.children.slice();
+/* navio 3D (arquivo .glb gerado no Tripo); se não carregar, fica o desenho simples */
+async function navioReal(){const buf=await (await fetch('img/navio.glb')).arrayBuffer(),dv=new DataView(buf),n=dv.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,20,n))),ini=28+n;
+ const vista=i=>{const v=j.bufferViews[i];return[ini+(v.byteOffset||0),v.byteLength]};
+ const atr=(i,k)=>{const a=j.accessors[i],[o]=vista(a.bufferView),Tipo={5126:Float32Array,5125:Uint32Array,5123:Uint16Array}[a.componentType];return new T.BufferAttribute(new Tipo(buf,o+(a.byteOffset||0),a.count*k),k)};
+ const p=j.meshes[0].primitives[0],g=new T.BufferGeometry();g.setAttribute('position',atr(p.attributes.POSITION,3));g.setAttribute('normal',atr(p.attributes.NORMAL,3));g.setAttribute('uv',atr(p.attributes.TEXCOORD_0,2));g.setIndex(atr(p.indices,1));
+ const mat=j.materials[p.material||0],foto=async(ref,cor)=>{const im=j.images[j.textures[ref.index].source],[o,l]=vista(im.bufferView),t=new T.Texture(await createImageBitmap(new Blob([new Uint8Array(buf,o,l)],{type:im.mimeType})));t.flipY=false;t.anisotropy=8;if(cor)t.colorSpace=T.SRGBColorSpace;t.needsUpdate=true;return t};
+ const[base,rel]=await Promise.all([foto(mat.pbrMetallicRoughness.baseColorTexture,true),foto(mat.normalTexture)]);
+ const casco=new T.Mesh(g,new T.MeshStandardMaterial({map:base,normalMap:rel,roughness:.6,metalness:.12,emissive:0xffffff,emissiveMap:base,emissiveIntensity:.22}));
+ casco.scale.setScalar(7.4);casco.rotation.y=PROA;casco.position.y=-.18;velho.forEach(o=>ship.remove(o));ship.add(casco);glow(0x39ff88,7,0,.4,0,ship,.14);if(on)wake();else R.render(S,cam)}
 const wk=tex(256,64,x=>{const g=x.createLinearGradient(256,0,0,0);g.addColorStop(0,'rgba(220,250,255,.75)');g.addColorStop(1,'rgba(220,250,255,0)');x.fillStyle=g;x.beginPath();x.moveTo(256,26);x.lineTo(0,0);x.lineTo(0,14);x.lineTo(220,32);x.lineTo(0,50);x.lineTo(0,64);x.lineTo(256,38);x.fill()});
 {const w=mesh(new T.PlaneGeometry(7,2.6),new T.MeshBasicMaterial({map:wk,transparent:true,blending:T.AdditiveBlending,depthWrite:false}),-6.6,.34,0,ship);w.rotation.x=-Math.PI/2}
 const alvo=()=>.085+D.atual*.075+D.frac*.037;let prog=alvo(),goal=prog;
@@ -91,5 +101,6 @@ $('#zi').onclick=()=>{to.dist=Math.max(9,to.dist*.75);wake()};$('#zo').onclick=(
 $('#flat').onclick=e=>{flat=!flat;to.pit=flat?1.45:.5;to.yaw=flat?0:.55;to.dist=flat?42:23;e.target.textContent=flat?'3D':'Mapa';wake()};
 cv.addEventListener('webglcontextlost',()=>{on=false;fallback()});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&on)wake()});
 place();cur.tg.copy(ship.position);
+navioReal().catch(e=>console.warn('navio 3D',e));
 return{show(){on=true;resize();wake()},hide(){on=false},resize,update(n){const mudou=n.frac!==D.frac||n.atual!==D.atual;Object.assign(D,n);if(!mudou)return;goal=alvo();$('#tip').innerHTML=infoAtual();if(on)wake();else{prog=goal;place()}}};
 }
