@@ -20,7 +20,6 @@ function alvoHTML(){const s=selS();if(!s)return'';const st=statusOf(s),c=st==='c
   <div class="aacts"><button class="btn" data-act="ptempo" data-id="${esc(s.id)}">${ic('play')}Iniciar tempo</button><button class="btn go" data-act="toggle" data-id="${esc(s.id)}">${ic('check')}${c?'Reabrir':'Concluir'}</button></div>
   ${['bloco','revisao'].includes(s.tipo)?`<button class="repor" data-act="recup" data-id="${esc(s.id)}" aria-pressed="${aRecuperar(s)}">${QSVG}<span>${aRecuperar(s)?`Recuperar em ${quandoRecupera(s)}<small>toque para tirar</small>`:`Fiz, mas preciso recuperar<small>entra em ${quandoRecupera(s)}</small>`}</span></button>`:''}
   <button class="mais" data-act="open" data-id="${esc(s.id)}">Notas e detalhes da sessão</button></div>`;}
-function linhaSessao(s){const st=statusOf(s);return `<button class="sli ${s.id===R.sel?'sel':''} ${st==='concluido'?'ok':''}" style="--c:${cor(s)}" data-act="rsel" data-id="${esc(s.id)}"><div><b>${esc(codigoSess(s))}</b><p>${esc(titulo(s))}</p></div><small class="${aRecuperar(s)?'amb':''}">${aRecuperar(s)?'recuperar':st==='concluido'?'feito':st==='andamento'?'estudando':hfmt(s.horas)}</small></button>`;}
 function radarPinta(){const c=document.getElementById('radar');if(!c||!c.clientWidth)return;const r=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*r)){c.width=w*r;c.height=h*r}const x=c.getContext('2d');x.setTransform(r,0,0,r,0,0);x.clearRect(0,0,w,h);
   const tl=R.tl,Rr=Math.max(40,Math.min(w/2-34,h/2-14-(1-tl)*34)),cx=w/2,cy=h/2+20,ky=1-.4*tl;
   const P=(a,k,z=0)=>{const A=a+R.rot,X=Math.sin(A)*Rr*k,Y=-Math.cos(A)*Rr*k,s=1+tl*Y/Rr*.14;return[cx+X*s,cy+Y*ky*s-z*tl,s]};
@@ -46,7 +45,7 @@ function radarPinta(){const c=document.getElementById('radar');if(!c||!c.clientW
     const lab=alvoRotulo(s);x.font="600 12px 'Chakra Petch',sans-serif";const lw=x.measureText(lab).width+12,ly=y-n-(sel?30:22);x.fillStyle='rgba(3,12,26,.85)';x.fillRect(px-lw/2,ly,lw,17);x.fillStyle=sel?'#fff':col;x.fillText(lab,px,ly+12.5);R.hit.push([px,y,s.id])});
   if(R.flash){const i=L.findIndex(s=>s.id===R.flash.id),k=(performance.now()-R.flash.t)/900;if(i>=0&&k<1){const q=P(angR(i),radR(i));x.strokeStyle=`rgba(57,255,136,${1-k})`;x.lineWidth=3;x.beginPath();x.ellipse(q[0],q[1],10+k*70,(10+k*70)*ky,0,0,7);x.stroke()}else R.flash=null}}
 function radarGira(ms=5000){cancelAnimationFrame(R.raf);if(calmo()){R.tl=R.tlg;R.lock=1;R.flash=null;radarPinta();return}const end=performance.now()+ms;R.fim=end;(function f(n){if(n-R.last>30){const dt=Math.min(60,n-R.last);R.last=n;R.sw=(R.sw+dt*.0019)%6.2832;R.tl+=(R.tlg-R.tl)*.18;R.lock+=(1-R.lock)*.2;radarPinta()}if(n<end&&tab==='hoje'&&!document.hidden)R.raf=requestAnimationFrame(f);else{R.tl=R.tlg;R.lock=1;radarPinta()}})(performance.now())}
-function radarEscolhe(id){R.sel=id;R.lock=0;const a=document.getElementById('alvo');if(a){a.innerHTML=alvoHTML();icons();}document.querySelectorAll('.sli[data-act="rsel"]').forEach(b=>b.classList.toggle('sel',b.dataset.id===id));radarGira(1800);}
+function radarEscolhe(id){R.sel=id;R.lock=0;const a=document.getElementById('alvo');if(a){a.innerHTML=alvoHTML();icons();}radarGira(1800);}
 function radarMonta(soft){const c=document.getElementById('radar');if(!c)return;
   const dia=ui.dia||todayISO(),feitos=new Set(R.itens.filter(done).map(s=>s.id));
   let novo=null;if(R.feitos&&R.dia===dia)novo=[...feitos].find(id=>!R.feitos.has(id))||null;R.feitos=feitos;R.dia=dia;
@@ -100,7 +99,6 @@ window.addEventListener('resize',()=>{radarPinta();rotaApi&&tab==='rota'&&rotaAp
 
 /* ---------- ações próprias ---------- */
 document.addEventListener('click',async e=>{const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act,id=t.dataset.id,v=t.dataset.v;
-  if(a==='rsel'){radarEscolhe(id);document.getElementById('alvo')?.scrollIntoView({behavior:calmo()?'auto':'smooth',block:'center'});}
   if(a==='r3d'){R.tlg=R.tlg?0:1;t.textContent=R.tlg?'2D':'3D';radarGira(1500);}
   if(a==='onde')sheetOnde(id);
   if(a==='ptempo'){const s=sessoes().find(x=>x.id===id);if(!s)return;if(!done(s))await usave('blocos',{status:{[id]:{s:'andamento',em:new Date().toISOString()}}});if(timer().estado==='rodando')await usave('timer',{tarefa:id});else await startTimer(id);toast('Cronômetro ligado a esta sessão');}

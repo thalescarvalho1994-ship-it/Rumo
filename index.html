@@ -683,8 +683,7 @@ function viewHoje(){
   <div class="hoje2"><div class="hl">
    <section class="card hero" aria-label="Progresso">${voyage('Dia',horas(propriasTodas.filter(s=>origem(s)>=dia)),emptyDia)}${voyage(`Semana ${semAtual}${antes?' (adiantando)':''}`,hs,'Sem meta nesta semana')}</section>
    ${radarHTML(itens,emptyDia)}</div><div class="hr">
-  <div class="sec"><h2>${dia===hoje?'Hoje':'Neste dia'}</h2></div>
-  <div class="list">${proprias.length?proprias.map(linhaSessao).join(''):`<div class="card empty-state">${ic('anchor')}<br>${feitasDia.length?'Tudo do dia concluído.':emptyDia+'.'}</div>`}
+  <div class="list posradar">${proprias.length?'':`<div class="card empty-state">${ic('anchor')}<br>${feitasDia.length?'Tudo do dia concluído.':emptyDia+'.'}</div>`}
    ${prox?`<button class="adiantar" data-act="puxar" data-id="${esc(prox.id)}">${ic('fast-forward')}<span style="flex:1"><b>Adiantar: ${esc(codigoSess(prox))}</b><br><span style="font-size:12.5px;color:var(--muted)">${esc(titulo(prox))} · sugerida para ${ddmm(prox.data)} · ${hfmt(prox.horas)}</span></span>${ic('plus')}</button>`:''}</div>
   ${paraRecuperar(recs)}
   <div class="sec"><h2>Cronômetro</h2></div>
