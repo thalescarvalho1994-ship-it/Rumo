@@ -785,6 +785,7 @@ function viewEdital(h){
 
 /* ---------- ATIVIDADES ---------- */
 function qFiltradas(){
+  if(ui.qDone&&ui.qFix) return ui.qFix;   // respondida: a lista não muda até sair da questão
   if(ui.qOnly){ const q=allQ().find(x=>x.id===ui.qOnly); return q?[q]:[]; }
   const f=ui.qf,rev=uget('questoes',{}).revisar||{},lib=liberadas();
   return intercala(allQ().filter(q=>(ui.qTodas||questaoLiberada(q,lib))&&(f.disc==='todas'||q.disc===f.disc)&&(f.origem==='todas'||q.origem===f.origem)&&
@@ -808,7 +809,7 @@ function viewAtividades(){
   if(!lista.length) return h+`<div class="card empty-state">${ic('search-x')}<br>${!ui.qTodas&&!allQ().some(q=>questaoLiberada(q,liberadas()))?'Nenhuma questão liberada ainda. As questões de cada assunto entram assim que você conclui a sessão (ou uma parte dela).':'Nenhuma questão com esses filtros.'}</div>`;
   const q=lista[ui.qIdx],marc=(uget('questoes',{}).revisar||{})[q.id];
   h+=qCard(q,{done:ui.qDone,sel:ui.qSel,idx:ui.qIdx,total:lista.length});
-  if(!ui.qDone) h+=`<div class="btns" style="margin-top:10px"><button class="btn" data-act="qprev" aria-label="Anterior">${ic('chevron-left')}</button><button class="btn pri block" data-act="qans" ${ui.qSel?'':'disabled'}>Responder</button><button class="btn" data-act="qnext" aria-label="Próxima">${ic('chevron-right')}</button></div>`;
+  if(!ui.qDone) h+=`<div class="btns" style="margin-top:10px"><button class="btn" data-act="qprev" aria-label="Anterior">${ic('chevron-left')}</button><span style="flex:1;text-align:center;align-self:center;font-size:12.5px;color:var(--muted)">Toque na alternativa para responder</span><button class="btn" data-act="qnext" aria-label="Próxima">${ic('chevron-right')}</button></div>`;
   else{const certa=ui.qSel===q.correta;
     h+=`<div class="card q" style="margin-top:10px"><div style="font-weight:800;color:${certa?'var(--ok)':'var(--late)'}">${certa?'Certo.':'Errado — gabarito '+q.correta+'.'}</div>
      ${certa?'':`<div style="font-size:13px;font-weight:700">Por que errei?</div><div class="motivos">${[['N','não sabia'],['C','confundi'],['L','li mal'],['V','vocab. EN']].map(([k,l])=>`<button aria-pressed="${ui.motivo===k}" data-act="motivo" data-v="${k}"><b>${k}</b>${l}</button>`).join('')}</div>`}
@@ -1214,10 +1215,10 @@ document.addEventListener('click',async e=>{
    case 'atv': ui.atv=v; ui.qOnly=null; render(); break;
    case 'qf': ui.qf[t.dataset.k]=v;ui.qIdx=0;ui.qSel=null;ui.qDone=false;ui.qStart=Date.now();render();break;
    case 'qtodas': ui.qTodas=!ui.qTodas;ui.qIdx=0;ui.qSel=null;ui.qDone=false;ui.qStart=Date.now();render();break;
-   case 'qsel': ui.qSel=v; render(true); break;
-   case 'qprev': case 'qnext': {const n=qFiltradas().length;ui.qIdx=(ui.qIdx+(a==='qnext'?1:-1)+n)%n;ui.qSel=null;ui.qDone=false;ui.motivo=null;ui.qStart=Date.now();toTop();render();break;}
-   case 'qans': {const q=qFiltradas()[ui.qIdx];const tid='t'+Date.now()+DEVICE;const dia=todayISO();ui.qDone=true;
+   case 'qsel': {if(ui.qDone)break;ui.qFix=qFiltradas();const q=ui.qFix[ui.qIdx];ui.qSel=v;const tid='t'+Date.now()+DEVICE;const dia=todayISO();ui.qDone=true;
+     render(true);
      await usave('respostas-'+monthKey(dia),{itens:{[tid]:{q:q.id,marcada:ui.qSel,certa:ui.qSel===q.correta,ms:Date.now()-ui.qStart,em:new Date().toISOString(),dia}}});render(true);break;}
+   case 'qprev': case 'qnext': {const l=qFiltradas(),n=l.length,alvo=l[(ui.qIdx+(a==='qnext'?1:-1)+n)%n]?.id;ui.qSel=null;ui.qDone=false;ui.motivo=null;ui.qIdx=Math.max(0,qFiltradas().findIndex(q=>q.id===alvo));ui.qStart=Date.now();toTop();render();break;}
    case 'motivo': {const q=qFiltradas()[ui.qIdx];ui.motivo=v;await usave('questoes',{erros:{[q.id]:{motivo:v,unidade:q.unidade,em:new Date().toISOString(),regra:`Certa: (${q.correta}) ${q.alts[q.correta]} — ${q.coment[q.correta]}`}}});render(true);toast('Erro registrado: '+v);break;}
    case 'qmark': {const q=qFiltradas()[ui.qIdx];const on=(uget('questoes',{}).revisar||{})[q.id];await usave('questoes',{revisar:{[q.id]:on?{__delete__:true}:true}});render(true);break;}
    case 'qreset': ui.qSel=null;ui.qDone=false;ui.motivo=null;ui.qStart=Date.now();render();break;
