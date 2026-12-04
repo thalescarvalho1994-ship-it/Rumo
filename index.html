@@ -584,6 +584,7 @@ const navHTML=()=>NAV.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k||(k==='m
 function header(title,sub,extra='',withLogo=false){
   return `<header class="top"><div class="t">${withLogo?`<img class="logo" src="${LOGO}" alt="RUMO">`:''}<div class="sub">${sub}</div><h1>${title}</h1></div>
   <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button></div></header>
+  ${window.rumoPendentes&&rumoPendentes()?`<div class="note" role="status">${rumoPendentes()===1?'1 marcação guardada':rumoPendentes()+' marcações guardadas'} neste aparelho. Sobem quando a internet voltar.</div>`:''}
   ${dbOk?'':'<div class="note"><b>Sem banco nesta visualização.</b> Abra o RUMO pelo link do claude.ai para salvar e sincronizar.</div>'}`;
 }
 /* navio cargueiro (porta-contêineres), proa para a direita */

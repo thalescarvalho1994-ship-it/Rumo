@@ -16,10 +16,11 @@
   let sess = null;
   try { sess = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) { sess = null; }
   const salvaSessao = s => { sess = s; try { s ? localStorage.setItem(LS, JSON.stringify(s)) : localStorage.removeItem(LS); } catch (e) {} };
+  const limite = () => (typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(15000) : undefined);
   async function auth(path, body) {
-    const r = await fetch(SB_URL + '/auth/v1/' + path, { method: 'POST', headers: { apikey: SB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const r = await fetch(SB_URL + '/auth/v1/' + path, { method: 'POST', headers: { apikey: SB_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: limite() });
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw err('auth', j.msg || j.error_description || j.message || ('Erro ' + r.status));
+    if (!r.ok) throw Object.assign(err('auth', j.msg || j.error_description || j.message || ('Erro ' + r.status)), { status: r.status });
     return j;
   }
   const guarda = j => { if (j && j.access_token) salvaSessao({ access_token: j.access_token, refresh_token: j.refresh_token, expires_at: Date.now() + (j.expires_in || 3600) * 1000, user: j.user }); return j; };
@@ -28,7 +29,7 @@
     if (!sess) throw err('unauthenticated');
     if (Date.now() < sess.expires_at - 60000) return sess.access_token;
     if (!refreshing) refreshing = auth('token?grant_type=refresh_token', { refresh_token: sess.refresh_token }).then(guarda).finally(() => { refreshing = null; });
-    try { await refreshing; } catch (e) { if (navigator.onLine) { salvaSessao(null); location.reload(); } throw err('unavailable'); }
+    try { await refreshing; } catch (e) { if ([400, 401, 403].includes(e.status)) { salvaSessao(null); location.reload(); } throw err('unavailable'); }   // falha de rede não desconecta
     return sess.access_token;
   }
   async function rest(method, query, body, prefer) {
@@ -36,9 +37,9 @@
     const h = { apikey: SB_KEY, Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' };
     if (prefer) h.Prefer = prefer;
     let r;
-    try { r = await fetch(SB_URL + '/rest/v1/rumo_docs' + query, { method, headers: h, body: body ? JSON.stringify(body) : undefined }); }
+    try { r = await fetch(SB_URL + '/rest/v1/rumo_docs' + query, { method, headers: h, body: body ? JSON.stringify(body) : undefined, signal: limite() }); }
     catch (e) { throw err('unavailable'); }
-    if (!r.ok) { const j = await r.json().catch(() => ({})); throw err(r.status === 401 ? 'unauthenticated' : 'unavailable', j.message); }
+    if (!r.ok) { const j = await r.json().catch(() => ({})); throw err(r.status === 401 ? 'unauthenticated' : [400, 403, 409, 413, 422].includes(r.status) ? 'rejected' : 'unavailable', j.message); }
     return r.status === 204 ? null : r.json().catch(() => null);
   }
 
@@ -54,25 +55,71 @@
       jobs.push(fetch(url, { cache: 'no-cache' }).then(r => r.json()).then(j => { fixo[col + '/' + id] = j; }).catch(() => {}));
     await Promise.all(jobs);
   }
-  async function puxa() {
+  /* ---------- fila de envio: o que é marcado fica no aparelho até o servidor confirmar ---------- */
+  const chaveFila = () => 'rumo.fila.' + ((sess && sess.user && sess.user.id) || '');
+  const le = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) || def; } catch (e) { return def; } };
+  let memoria = null, parada = false;     // memoria: reserva se o navegador não deixar gravar
+  const fila = () => memoria || le(chaveFila(), []);
+  const salvaFila = q => { try { localStorage.setItem(chaveFila(), JSON.stringify(q)); memoria = null; } catch (e) { memoria = q; } };
+  const espelha = () => { try { localStorage.setItem('rumo.espelho', JSON.stringify(remoto)); } catch (e) {} };
+  const aplica = (atual, op) => op.t === 'del' ? undefined : op.t === 'set' ? clone(op.d) : merge(clone(atual) || {}, clone(op.d));
+  function sobrepoe() {
+    for (const op of fila()) { const v = aplica(remoto[op.p], op); if (v === undefined) delete remoto[op.p]; else remoto[op.p] = v; }
+  }
+  function enfileira(p, t, d) {
+    let q = fila(); if (t !== 'patch') q = q.filter(o => o.p !== p);
+    q.push({ n: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), p, t, d });
+    salvaFila(q);
+    const v = aplica(remoto[p], { t, d }); if (v === undefined) delete remoto[p]; else remoto[p] = v;
+    espelha(); notify(); envia();
+  }
+  /* envio e leitura passam pela mesma fila de espera, para uma resposta antiga não desfazer uma marcação */
+  let vez = Promise.resolve();
+  const emOrdem = f => { const r = vez.then(f); vez = r.catch(() => {}); return r; };
+  async function despacha() {
+    for (;;) {
+      const q = fila(); if (!q.length) break;
+      const p = q[0].p, lote = q.filter(o => o.p === p), ids = new Set(lote.map(o => o.n));
+      const filtro = 'path=eq.' + encodeURIComponent(p);
+      try {
+        // parte do que está no servidor agora, para não apagar o que o outro aparelho marcou
+        let v; if (lote[0].t === 'patch') { const rows = await rest('GET', '?select=path,data&' + filtro); v = rows && rows[0] ? rows[0].data : undefined; }
+        for (const op of lote) v = aplica(v, op);
+        if (v === undefined) await rest('DELETE', '?' + filtro, null, 'return=minimal');
+        else await rest('POST', '?on_conflict=owner,path', { path: p, data: v, updated_at: new Date().toISOString() }, 'resolution=merge-duplicates,return=minimal');
+        if (v === undefined) delete remoto[p]; else remoto[p] = v;
+      } catch (e) {
+        if (e.code !== 'rejected') throw e;
+        const k = 'rumo.recusados';   // o servidor não aceita: guarda à parte e segue com os demais
+        try { localStorage.setItem(k, JSON.stringify([...le(k, []), ...lote].slice(-50))); } catch (x) {}
+      }
+      salvaFila(fila().filter(o => !ids.has(o.n)));
+      sobrepoe(); espelha(); notify();
+    }
+  }
+  const marcaParada = v => { if (parada !== v) { parada = v; notify(); } };
+  const envia = () => emOrdem(async () => { if (!fila().length) return marcaParada(false); try { await despacha(); marcaParada(false); } catch (e) { marcaParada(true); } });
+  const puxa = () => emOrdem(async () => {
     const rows = await rest('GET', '?select=path,data');
     for (const k of Object.keys(remoto)) delete remoto[k];
     (rows || []).forEach(r => { remoto[r.path] = r.data; });
-    try { localStorage.setItem('rumo.espelho', JSON.stringify(remoto)); } catch (e) {}
-  }
+    sobrepoe(); espelha();
+  });
   function carrega() {
     if (!carregado) carregado = (async () => {
-      try { Object.assign(remoto, JSON.parse(localStorage.getItem('rumo.espelho') || '{}')); } catch (e) {}
+      Object.assign(remoto, le('rumo.espelho', {})); sobrepoe();
       await carregaFixo();
+      await envia();
       try { await puxa(); } catch (e) { /* offline: fica com o espelho local */ }
     })();
     return carregado;
   }
   let ultimo = 0;
-  async function sync() { if (Date.now() - ultimo < 4000) return; ultimo = Date.now(); try { await puxa(); notify(); } catch (e) {} }
+  async function sync(ja) { if (ja !== true && Date.now() - ultimo < 4000) return; ultimo = Date.now(); await envia(); try { await puxa(); notify(); } catch (e) {} }
   setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 20000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') sync(); });
-  window.addEventListener('online', sync);
+  window.addEventListener('online', () => sync(true));
+  window.rumoPendentes = () => (parada ? fila().length : 0);
 
   // cartões: o arquivo do site manda (assim os cartões novos sempre chegam); os que você criou no app (id "U…") ficam junto
   const valor = path => {
@@ -94,21 +141,12 @@
     return a;
   }
   const strip = o => { if (!o || typeof o !== 'object' || Array.isArray(o)) return o; const r = {}; for (const k in o) { const v = o[k]; if (v && typeof v === 'object' && v.__delete__) continue; r[k] = strip(v); } return r; };
-  async function grava(path, data) {
-    remoto[path] = data; notify();
-    await rest('POST', '?on_conflict=owner,path', { path, data, updated_at: new Date().toISOString() }, 'resolution=merge-duplicates,return=minimal');
-  }
   const doc = path => ({
     path,
     get: async () => { await carrega(); return snap(path); },
-    set: async d => { await carrega(); await grava(path, strip(clone(d))); },
-    update: async patch => {
-      await carrega();
-      const atual = valor(path);
-      if (atual === undefined) throw err('invalid_argument', 'documento não existe');
-      await grava(path, merge(clone(atual), clone(patch)));
-    },
-    delete: async () => { delete remoto[path]; notify(); await rest('DELETE', '?path=eq.' + encodeURIComponent(path), null, 'return=minimal'); },
+    set: async d => { await carrega(); enfileira(path, 'set', strip(clone(d))); },
+    update: async patch => { await carrega(); enfileira(path, 'patch', clone(patch)); },
+    delete: async () => { await carrega(); enfileira(path, 'del'); },
     onSnapshot(next) { const f = () => next(snap(path)); subs.add(f); carrega().then(f); return () => subs.delete(f); },
   });
   const collection = col => ({
