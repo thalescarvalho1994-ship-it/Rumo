@@ -351,7 +351,7 @@ label.f{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;fo
   <aside class="rail" aria-label="Navegação"><div class="brand"><img src="icons/logo.png" alt="RUMO"></div><div id="railBtns"></div></aside>
   <div class="col">
     <div id="scroller"><main id="main"><div class="loading"><img src="icons/icon-180.png" alt=""><br>Carregando o RUMO…</div></main></div>
-    <section id="rotaView" aria-label="Rota do ano" hidden><canvas id="sea" aria-label="Rota do ano em 3D"></canvas><div id="fb"></div><div class="hud"><h1>Rota 2027</h1><small>Arraste, aproxime com dois dedos e toque.</small></div><div class="zoom"><button id="zi" aria-label="Aproximar">+</button><button id="zo" aria-label="Afastar">−</button><button id="flat">Mapa</button></div><div id="chips"></div><div class="tip" id="tip" aria-live="polite"></div></section>
+    <section id="rotaView" aria-label="Rota do ano" hidden><canvas id="sea" aria-label="Rota do ano em 3D"></canvas><div id="fb"></div><div id="rotaTop"></div><div class="hud"><h1>Rota 2027</h1><small>Arraste, aproxime com dois dedos e toque.</small></div><div class="zoom"><button id="zi" aria-label="Aproximar">+</button><button id="zo" aria-label="Afastar">−</button><button id="flat">Mapa</button></div><div id="chips"></div><div class="tip" id="tip" aria-live="polite"></div></section>
     <nav class="tabs" id="tabs" aria-label="Abas"></nav>
   </div>
 </div>
@@ -573,17 +573,19 @@ async function startTimer(tarefa){
 }
 
 /* ===================== UI ===================== */
-const TABS=[['hoje','Hoje','compass'],['assuntos','Assuntos','book-open'],['atividades','Atividades','list-checks'],['flash','Flashcards','layers'],['progresso','Progresso','chart-no-axes-column'],['oracao','Oração','heart']];
+const TABS=[['hoje','Hoje','compass'],['rota','Rota','map'],['assuntos','Assuntos','book-open'],['atividades','Atividades','list-checks'],['flash','Flashcards','layers'],['progresso','Progresso','chart-no-axes-column'],['oracao','Oração','heart']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tic=(k,cls='')=>`<img class="tic ${cls}" src="img/ico/${k}.png" alt="" width="26" height="26">`;
 const ic=(n,extra='')=>`<i data-lucide="${n}" ${extra}></i>`;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),2300);}
-const NAV=[['hoje','Hoje','hoje'],['rota','Rota','rota'],['atividades','Atividades','atividades'],['flash','Flashcards','flash'],['mais','Mais','mais']];
-const navHTML=()=>NAV.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k||(k==='mais'&&['assuntos','progresso','oracao'].includes(tab))?'aria-current="page"':''}>${tic(i)}<span>${l}</span></button>`).join('');
+const navHTML=()=>TABS.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('');
+const menuBtn=()=>`<button class="iconbtn menubtn" data-act="menu" aria-label="Menu" aria-expanded="${ui.menu?'true':'false'}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>`;
+const menuPop=()=>ui.menu?`<div class="menupop" role="menu">${TABS.map(([k,l,i])=>`<button role="menuitem" data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('')}</div>`:'';
 function header(title,sub,extra='',withLogo=false){
   return `<header class="top"><div class="t">${withLogo?`<img class="logo" src="${LOGO}" alt="RUMO">`:''}<div class="sub">${sub}</div><h1>${title}</h1></div>
-  <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button></div></header>
+  <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button>${menuBtn()}</div></header>
+  ${menuPop()}
   ${window.rumoPendentes&&rumoPendentes()?`<div class="note" role="status">${rumoPendentes()===1?'1 marcação guardada':rumoPendentes()+' marcações guardadas'} neste aparelho. Sobem quando a internet voltar.</div>`:''}
   ${dbOk?'':'<div class="note"><b>Sem banco nesta visualização.</b> Abra o RUMO pelo link do claude.ai para salvar e sincronizar.</div>'}`;
 }
@@ -1107,6 +1109,7 @@ function sheetSettings(){const s=settings();
   <label class="f">Data prevista da prova<input type="date" id="cfProva" value="${s.prova||''}"></label>
   <label class="f">Meta de horas por semana<input type="number" id="cfHoras" min="1" max="60" value="${s.horasSemana}"></label>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><label class="f">Pomodoro — foco (min)<input type="number" id="cfPe" min="5" max="120" value="${s.pomEstudo}"></label><label class="f">Descanso (min)<input type="number" id="cfPd" min="1" max="60" value="${s.pomDescanso}"></label></div>
+  <button class="btn" data-act="calmo" aria-pressed="${document.body.classList.contains('calm')}" style="width:100%;margin-top:4px">${document.body.classList.contains('calm')?'Animações reduzidas: ligado':'Reduzir animações'}</button>
   <h4>Dados</h4><div class="btns"><button class="btn" data-act="export">${ic('download')}Exportar backup (JSON)</button><button class="btn danger" data-act="zerar">Zerar progresso</button><button class="btn" onclick="window.rumoSair&&confirm('Sair da conta neste aparelho?')&&rumoSair()">Sair da conta</button><button class="btn" data-act="importar">${ic('upload')}Importar backup</button><input type="file" id="impFile" accept="application/json,.json" hidden></div>
   <p style="font-size:12px;color:var(--muted)">Conteúdo: ${esc(C.plano?.meta?.titulo||'')} · versão ${esc(C.plano?.meta?.versao||'')}.</p>
   <button class="btn pri" style="width:100%;margin-top:8px" data-act="saveCfg">Salvar</button>`);}
@@ -1136,7 +1139,7 @@ function render(soft){
   const sh=$('#sheet'); if(soft&&sh.classList.contains('open')&&document.activeElement&&sh.contains(document.activeElement)&&['TEXTAREA','INPUT'].includes(document.activeElement.tagName)){ $('#tabs').innerHTML=navHTML(); return; }
   const y=scroller().scrollTop; lembraBarcos();
   if(!C.plano) $('#main').innerHTML=header('RUMO','PSCPP 2027','',true)+`<div class="card empty-state">${ic('database')}<br>Carregando o conteúdo…</div>`;
-  else $('#main').innerHTML={hoje:viewHoje,assuntos:viewAssuntos,atividades:viewAtividades,flash:viewFlash,progresso:viewProgresso,oracao:viewOracao,mais:viewMais,rota:()=>''}[tab]();
+  else $('#main').innerHTML={hoje:viewHoje,assuntos:viewAssuntos,atividades:viewAtividades,flash:viewFlash,progresso:viewProgresso,oracao:viewOracao,rota:()=>''}[tab]();
   $('#tabs').innerHTML=navHTML();$('#railBtns').innerHTML=navHTML();icons();requestAnimationFrame(placeBoats);
   if(soft) scroller().scrollTop=y;
   ponteDepois(soft);
