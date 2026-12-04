@@ -2715,10 +2715,10 @@
    "dif": "média",
    "enunciado": "Segundo Santos, por que é conveniente escrever as equações para uma origem O diferente do centro de gravidade?",
    "alts": {
-    "A": "Porque a origem fora do centro de gravidade é um referencial inercial, no qual os produtos de inércia são sempre nulos.",
+    "A": "Porque a origem fora do centro de gravidade constitui um referencial inercial, no qual os produtos de inércia do navio são sempre nulos, qualquer que seja o movimento.",
     "B": "Porque assim desaparecem os termos centrífugos e de Euler, simplificando as equações em seis graus de liberdade.",
     "C": "Porque as forças hidrostáticas e principalmente as hidrodinâmicas dependem da geometria do corpo, e uma origem arbitrária permite aproveitar as simetrias geométricas.",
-    "D": "Porque o centro de gravidade coincide sempre com o centro de carena, o que anula as forças hidrostáticas quando usado como origem.",
+    "D": "Porque o centro de gravidade coincide sempre com o centro de carena do navio, o que anula por completo as forças hidrostáticas quando ele é usado como origem das equações.",
     "E": "Porque as equações com origem no centro de gravidade não obedecem à segunda lei de Newton quando o navio guina em águas restritas."
    },
    "correta": "C",

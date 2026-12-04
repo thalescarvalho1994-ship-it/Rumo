@@ -625,6 +625,731 @@
    "fonte": "IMO SMCP, Res. A.918(22), Cap. General e Glossary (PDF 13-26) (Glossary 2)",
    "origem": "inedita",
    "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.1-01",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Segundo o Foreword do SMCP, a capacidade de usar e compreender o IMO SMCP é exigida pela STCW para a certificação de:",
+   "alts": {
+    "A": "Officers in charge of an engineering watch on ships of 750 kW propulsion or more.",
+    "B": "Officers in charge of a navigational watch on ships of 500 gross tonnage or more.",
+    "C": "All ratings forming part of a watch on ships of 300 gross tonnage or more.",
+    "D": "Masters only, on passenger ships of any size engaged on international voyages.",
+    "E": "Pilots and VTS operators working in ports open to international traffic."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: refere-se ao quarto de navegação.",
+    "B": "Correta: Foreword.",
+    "C": "Errado: refere-se a oficiais.",
+    "D": "Errado: não se limita a comandantes.",
+    "E": "Errado: não é o texto."
+   },
+   "fonte": "SMCP A.918(22), Foreword, PDF 3",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-02",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Assinale a opção que NÃO é finalidade com que o IMO SMCP foi compilado (Introduction 1).",
+   "alts": {
+    "A": "To standardize the language used on board vessels with multilingual crews.",
+    "B": "To assist maritime training institutions in meeting these objectives.",
+    "C": "To replace the radiotelephone procedures of the ITU Radio Regulations.",
+    "D": "To standardize the language used in communication for navigation at sea and in port approaches.",
+    "E": "To assist in the greater safety of navigation and of the conduct of the ship."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: consta.",
+    "B": "Errado: consta.",
+    "C": "Correta: o uso deve cumprir estritamente esses procedimentos.",
+    "D": "Errado: consta.",
+    "E": "Errado: consta."
+   },
+   "fonte": "SMCP A.918(22), Introduction 1, PDF 11",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-03",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Sobre a posição do SMCP na prática marítima, analise:\nI) As frases não pretendem suplantar ou contrariar o RIPEAM nem regras locais especiais.\nII) As frases pretendem substituir o Código Internacional de Sinais.\nIII) O conjunto de frases não deve ser considerado manual técnico de instruções operacionais.\nAssinale a opção correta:",
+   "alts": {
+    "A": "I, II e III são verdadeiras.",
+    "B": "Apenas I é verdadeira.",
+    "C": "Apenas II e III são verdadeiras.",
+    "D": "Apenas I e III são verdadeiras.",
+    "E": "Apenas I e II são verdadeiras."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: II é falsa.",
+    "B": "Errado: III também.",
+    "C": "Errado: II é falsa e I verdadeira.",
+    "D": "Correta: II é falsa: não pretendem substituir o Código.",
+    "E": "Errado: II é falsa."
+   },
+   "fonte": "SMCP A.918(22), Introduction 1, PDF 11",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-04",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Quanto à organização do SMCP, a Part A:",
+   "alts": {
+    "A": "Cobre frases de comunicação externa e pode ser vista como substituta do SMNV 1985.",
+    "B": "Cobre o Código Internacional de Sinais convertido em frases faladas.",
+    "C": "Cobre apenas frases de bordo e pode ser vista como complemento do SMNV 1985.",
+    "D": "Cobre apenas o glossário e as mensagens VTS, sem relação com o SMNV 1985.",
+    "E": "Cobre frases para instrução de inglês, sem exigência pelo Código STCW."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Introduction 2.",
+    "B": "Errado: não é o texto.",
+    "C": "Errado: isso se aproxima da Part B.",
+    "D": "Errado: não é o texto.",
+    "E": "Errado: a Part A é exigida."
+   },
+   "fonte": "SMCP A.918(22), Introduction 2, PDF 11",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-05",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que NÃO é uma característica comunicativa básica do SMCP.",
+   "alts": {
+    "A": "Providing fully worded answers to \"yes/no\" questions.",
+    "B": "Avoiding contracted forms.",
+    "C": "Providing one phrase for one event.",
+    "D": "Structuring phrases as identical invariable plus variable.",
+    "E": "Using several synonyms to make each phrase more natural."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: consta.",
+    "B": "Errado: consta.",
+    "C": "Errado: consta.",
+    "D": "Errado: consta.",
+    "E": "Correta: o SMCP evita sinônimos."
+   },
+   "fonte": "SMCP A.918(22), Introduction 4, PDF 12",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-06",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Em situações de emergência e em avisos aos navegantes, o SMCP usa uma “block language”, que:",
+   "alts": {
+    "A": "Groups numbers into blocks, such as one hundred and fifty for 150.",
+    "B": "Repeats every sentence twice, preceded by the word REPEAT.",
+    "C": "Uses only the phonetic alphabet to spell every key word of the message.",
+    "D": "Uses contracted forms such as don't and can't to shorten transmissions.",
+    "E": "Omits or uses sparingly function words such as the, a/an and is/are."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: números são ditos dígito a dígito.",
+    "B": "Errado: não é o conceito.",
+    "C": "Errado: não é o conceito.",
+    "D": "Errado: contrações são evitadas.",
+    "E": "Correta: Introduction 4."
+   },
+   "fonte": "SMCP A.918(22), Introduction 4, PDF 12",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-07",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Nas convenções tipográficas do SMCP, as barras oblíquas (/) indicam que:",
+   "alts": {
+    "A": "The kind of information requested is being described.",
+    "B": "Possible words may be used after or in association with the phrase.",
+    "C": "The enclosed part of the message may be added where relevant.",
+    "D": "The items on either side of the stroke are alternatives.",
+    "E": "The relevant information is to be filled in at that place."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: isso é o itálico.",
+    "B": "Errado: isso é o til.",
+    "C": "Errado: isso são os parênteses.",
+    "D": "Correta: Introduction 5.",
+    "E": "Errado: isso são as reticências."
+   },
+   "fonte": "SMCP A.918(22), Introduction 5, PDF 12",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-08",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Segundo a tabela de soletração, a pronúncia dos algarismos 3, 5 e 9 é, respectivamente:",
+   "alts": {
+    "A": "THREE, FIVE, NINE",
+    "B": "TREE, FIFE, NINER",
+    "C": "TERRA, PANTA, NOVE",
+    "D": "TREE, FIVE, NINA",
+    "E": "THRI, FIFE, NAIN"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: há pronúncia modificada.",
+    "B": "Correta: General 2.2.",
+    "C": "Errado: não é a tabela do SMCP.",
+    "D": "Errado: valores incorretos.",
+    "E": "Errado: valores incorretos."
+   },
+   "fonte": "SMCP A.918(22), General 2.2, PDF 13",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-09",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Assinale a opção que NÃO é um dos oito message markers do SMCP.",
+   "alts": {
+    "A": "Confirmation",
+    "B": "Request",
+    "C": "Instruction",
+    "D": "Advice",
+    "E": "Intention"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: não consta.",
+    "B": "Errado: consta.",
+    "C": "Errado: consta.",
+    "D": "Errado: consta.",
+    "E": "Errado: consta."
+   },
+   "fonte": "SMCP A.918(22), General 3, PDF 14",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-10",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Uma estação VTS transmite: “ADVICE. Do not overtake the vessel North of you.” A resposta afirmativa correta é:",
+   "alts": {
+    "A": "\"I cannot overtake the vessel North of you.\"",
+    "B": "\"Advice received, I might not overtake her.\"",
+    "C": "\"I will not overtake the vessel North of me.\"",
+    "D": "\"Roger, no overtaking. Standing by.\"",
+    "E": "\"Yes, I understand your advice. Over and out.\""
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: pronome e verbo inadequados.",
+    "B": "Errado: \"might\" é palavra ambígua.",
+    "C": "Correta: exemplo de 4.5.",
+    "D": "Errado: deve repetir por inteiro.",
+    "E": "Errado: deve repetir o conselho por inteiro."
+   },
+   "fonte": "SMCP A.918(22), General 4.5, PDF 14",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-11",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Quando a informação pedida não está imediatamente disponível, deve-se dizer:",
+   "alts": {
+    "A": "\"Wait one\", seguido do nome da estação que está chamando.",
+    "B": "\"Stand by\", seguido do intervalo em que a informação estará disponível.",
+    "C": "\"Negative\", seguido da razão pela qual não há informação.",
+    "D": "\"No information\", seguido do intervalo em que se voltará a chamar.",
+    "E": "\"Say again\", seguido do canal em que se aguardará a resposta."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a frase padrão.",
+    "B": "Correta: 4.3.",
+    "C": "Errado: não é a frase padrão.",
+    "D": "Errado: \"No information\" é quando não se pode obter.",
+    "E": "Errado: é pedido de repetição."
+   },
+   "fonte": "SMCP A.918(22), General 4.3, PDF 14",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-12",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Na escala de “How do you read (me)?”, a resposta “fair” corresponde à intensidade de sinal:",
+   "alts": {
+    "A": "Three (fairly good).",
+    "B": "Five (very good).",
+    "C": "One (barely perceptible).",
+    "D": "Two (weak).",
+    "E": "Four (good)."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: 6.1.1.",
+    "B": "Errado: é excellent.",
+    "C": "Errado: é bad.",
+    "D": "Errado: é poor.",
+    "E": "Errado: é good."
+   },
+   "fonte": "SMCP A.918(22), General 6.1, PDF 15",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-13",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "Para corrigir um erro cometido em uma mensagem, deve-se dizer:",
+   "alts": {
+    "A": "\"Disregard\", seguido de \"Out\" e de nova chamada.",
+    "B": "\"Wrong\", seguido de \"Repeat\" e da parte corrigida.",
+    "C": "\"Cancel\", seguido de \"New message\" e da parte corrigida.",
+    "D": "\"Error\", seguido de \"I say again\" e da mensagem completa.",
+    "E": "\"Mistake\", seguido de \"Correction\" e da parte corrigida."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a frase padrão.",
+    "B": "Errado: não é a frase padrão.",
+    "C": "Errado: não é a frase padrão.",
+    "D": "Errado: não é a frase padrão.",
+    "E": "Correta: General 7."
+   },
+   "fonte": "SMCP A.918(22), General 7, PDF 15",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-14",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Sobre a forma de dizer números, é correto afirmar:",
+   "alts": {
+    "A": "2,5 é dito \"two and a half\", e um ângulo de leme de 20 é dito \"two-zero\".",
+    "B": "150 é dito \"one-five-zero\", e um ângulo de leme de 15 é dito \"one-five\".",
+    "C": "Todos os números, inclusive ordens de leme, são ditos por extenso como no inglês comum.",
+    "D": "150 é dito \"one-five-zero\", mas um ângulo de leme de 15 é dito \"fifteen\".",
+    "E": "150 é dito \"one hundred fifty\", e um ângulo de leme de 15 é dito \"one-five\"."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: é \"two decimal five\" e \"twenty\".",
+    "B": "Errado: ordens de leme usam o número inteiro.",
+    "C": "Errado: não é a regra.",
+    "D": "Correta: General 10 e nota.",
+    "E": "Errado: o contrário."
+   },
+   "fonte": "SMCP A.918(22), General 10, PDF 16",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-15",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Complete: quando a posição é referida a uma marca, a marcação é tomada ______, em notação de 360° a partir do norte ______.",
+   "alts": {
+    "A": "FROM the mark ; magnético",
+    "B": "TO the mark ; verdadeiro",
+    "C": "FROM the mark ; verdadeiro",
+    "D": "TO the mark ; magnético",
+    "E": "FROM the vessel ; da agulha"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: é o norte verdadeiro.",
+    "B": "Errado: é a partir da marca.",
+    "C": "Correta: 11.2.",
+    "D": "Errado: ambos incorretos.",
+    "E": "Errado: é a partir da marca, norte verdadeiro."
+   },
+   "fonte": "SMCP A.918(22), General 11 e 12, PDF 16",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-16",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Analise, segundo o SMCP:\nI) Distâncias são expressas em milhas náuticas ou amarras, sempre declarando a unidade.\nII) Velocidade em nós, sem outra indicação, significa velocidade sobre o fundo.\nIII) Horas devem ser expressas em notação de 24 horas UTC.\nSão verdadeiras:",
+   "alts": {
+    "A": "Apenas I e II.",
+    "B": "Apenas I e III.",
+    "C": "I, II e III.",
+    "D": "Apenas III.",
+    "E": "Apenas II e III."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: II é falsa.",
+    "B": "Correta: II é falsa: sem indicação, é velocidade na água.",
+    "C": "Errado: II é falsa.",
+    "D": "Errado: I também.",
+    "E": "Errado: II é falsa."
+   },
+   "fonte": "SMCP A.918(22), General 14 a 16, PDF 17",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-17",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Segundo o SMCP, em lugar de “May I enter the fairway?” deve-se dizer:",
+   "alts": {
+    "A": "\"INTENTION. I might enter the fairway now.\"",
+    "B": "\"ADVICE. I should enter the fairway now.\"",
+    "C": "\"QUESTION. Do I have permission to enter the fairway?\"",
+    "D": "\"QUESTION. Can I enter the fairway at this time?\"",
+    "E": "\"REQUEST. Could I possibly enter the fairway?\""
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: \"might\" é ambíguo.",
+    "B": "Errado: \"should\" é ambíguo.",
+    "C": "Correta: 18.1.",
+    "D": "Errado: \"can\" é ambíguo para permissão.",
+    "E": "Errado: \"could\" é ambíguo."
+   },
+   "fonte": "SMCP A.918(22), General 18.1, PDF 17",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.1-18",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Associe a frase ambígua à forma recomendada pelo marcador e assinale a sequência:\n1) You should anchor...   2) You could be running into danger.   3) I might enter the fairway.\n( ) INTENTION.   ( ) ADVICE.   ( ) WARNING.",
+   "alts": {
+    "A": "1 – 2 – 3",
+    "B": "3 – 2 – 1",
+    "C": "2 – 1 – 3",
+    "D": "3 – 1 – 2",
+    "E": "1 – 3 – 2"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: associação incorreta.",
+    "B": "Errado: associação incorreta.",
+    "C": "Errado: associação incorreta.",
+    "D": "Correta: 18.1.",
+    "E": "Errado: associação incorreta."
+   },
+   "fonte": "SMCP A.918(22), General 18.1, PDF 17",
+   "origem": "inedita",
+   "s": "COM-01.1"
+  },
+  {
+   "id": "N-COM-01.2-01",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "No Glossary, “Dredging (of anchor)” difere de “Dragging (of anchor)” porque dredging é:",
+   "alts": {
+    "A": "Soltar mais amarra para aumentar o poder de unhar da âncora.",
+    "B": "Recolher a âncora com o molinete até que fique livre do escovém.",
+    "C": "Liberar a âncora enrascada na própria amarra ou em obstrução.",
+    "D": "Mover a âncora sobre o fundo involuntariamente, por ela não segurar o navio.",
+    "E": "Mover a âncora sobre o fundo para controlar o movimento do navio."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: isso é veer out.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: relaciona-se a foul.",
+    "D": "Errado: isso é dragging.",
+    "E": "Correta: dragging é involuntário."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 18–21",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-02",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "“Backing” e “veering”, referindo-se ao vento, significam, respectivamente:",
+   "alts": {
+    "A": "Mudança no sentido anti-horário e mudança no sentido horário.",
+    "B": "Rondar para o norte e rondar para o sul, em qualquer hemisfério.",
+    "C": "Mudança no sentido horário e mudança no sentido anti-horário.",
+    "D": "Diminuição e aumento da intensidade do vento.",
+    "E": "Vento pela popa e vento pela proa em relação ao navio."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Glossary.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: invertido.",
+    "D": "Errado: referem-se à direção.",
+    "E": "Errado: referem-se à direção que muda."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 18 e 25",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-03",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Quanto às unidades definidas no Glossary, é correto:",
+   "alts": {
+    "A": "\"Shackle\" é um lance de amarra de 25 braças e \"cable\", como medida, é um centésimo de milha.",
+    "B": "\"Shackle\" é um lance de amarra de 100 braças e \"cable\", como medida, são 15 braças.",
+    "C": "\"Shackle\" é um lance de amarra de 15 metros e \"cable\", como medida, é um quarto de milha náutica.",
+    "D": "\"Shackle\" é um lance de amarra de 6 pés e \"cable\", como medida, são mil braças.",
+    "E": "\"Shackle\" é um lance de amarra de 15 braças e \"cable\", como medida, é um décimo de milha náutica."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: valores incorretos.",
+    "B": "Errado: invertido.",
+    "C": "Errado: são braças e um décimo.",
+    "D": "Errado: 6 pés é fathom.",
+    "E": "Correta: Glossary."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 18 e 24",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-04",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Associe o termo à definição e assinale a sequência:\n1) Located   2) Reported   3) Unlit   4) Off station\n( ) Posição do objeto não confirmada.   ( ) Boia fora da posição cartografada.\n( ) Posição do objeto confirmada.   ( ) Luz de boia ou farol inoperante.",
+   "alts": {
+    "A": "2 – 4 – 3 – 1",
+    "B": "1 – 4 – 2 – 3",
+    "C": "2 – 4 – 1 – 3",
+    "D": "4 – 2 – 3 – 1",
+    "E": "2 – 3 – 1 – 4"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: associação incorreta.",
+    "B": "Errado: located é confirmada.",
+    "C": "Correta: Glossary.",
+    "D": "Errado: associação incorreta.",
+    "E": "Errado: unlit é a luz inoperante."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 20–24",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-05",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "No Glossary, “course made good” é:",
+   "alts": {
+    "A": "A derrota seguida ou a seguir entre uma posição e outra, desenhada na carta náutica.",
+    "B": "O rumo percorrido sobre o fundo, considerados os efeitos de corrente, maré e abatimento.",
+    "C": "A direção horizontal da proa em um dado instante, medida em graus a partir do norte.",
+    "D": "O rumo ordenado pelo coordenador na cena de ação para o início de uma busca.",
+    "E": "A direção pretendida do movimento do navio através da água, antes de qualquer efeito externo."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: isso é track.",
+    "B": "Correta: Glossary.",
+    "C": "Errado: isso é heading.",
+    "D": "Errado: isso é initial course.",
+    "E": "Errado: isso é course."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 19",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-06",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "“Not under command” refere-se a um navio que:",
+   "alts": {
+    "A": "Foi abandonado no mar e ainda flutua à deriva.",
+    "B": "Está avariado e incapaz de prosseguir em sua viagem.",
+    "C": "Está gravemente restrito pelo calado quanto à possibilidade de desviar.",
+    "D": "Por circunstâncias excepcionais não consegue manobrar como exige o RIPEAM.",
+    "E": "Pela natureza de seu trabalho tem restrita a capacidade de manobra."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: isso é derelict.",
+    "B": "Errado: isso é disabled.",
+    "C": "Errado: constrained by draught.",
+    "D": "Correta: Glossary.",
+    "E": "Errado: isso é hampered vessel."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 20 e 22",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-07",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Assinale a definição INCORRETA, segundo o Glossary.",
+   "alts": {
+    "A": "Jettison: transferir carga de um navio para outro fora do porto.",
+    "B": "Derelict: navio ainda flutuando, abandonado no mar.",
+    "C": "Leeward: no lado abrigado do navio ou em sua direção.",
+    "D": "Make water: ter água do mar entrando por avaria ou escotilhas mal fechadas.",
+    "E": "Refloat: puxar o navio após encalhe, fazendo-o flutuar."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: isso é transhipment.",
+    "B": "Errado: correto.",
+    "C": "Errado: correto.",
+    "D": "Errado: correto.",
+    "E": "Errado: correto."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 20–23",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-08",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "“Safe speed”, no Glossary, é a velocidade que:",
+   "alts": {
+    "A": "É obrigatória em um canal navegável, conforme a autoridade local.",
+    "B": "Dá tempo para ação eficaz para evitar abalroamento e parar em distância apropriada.",
+    "C": "É ajustada à da lancha para permitir o embarque ou desembarque seguro do prático.",
+    "D": "É exigida para a passagem por um canal ou via navegável.",
+    "E": "Permite usar a máquina em curto aviso, sendo reduzida em relação à de mar."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: isso é fairway speed.",
+    "B": "Correta: Glossary.",
+    "C": "Errado: isso é boarding speed.",
+    "D": "Errado: isso é transit speed.",
+    "E": "Errado: isso é manoeuvring speed."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 23–24",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-09",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "“Datum”, no Glossary, pode significar:",
+   "alts": {
+    "A": "A posição mais provável do objeto da busca em um dado momento, ou o plano de referência das sondagens.",
+    "B": "A hora estimada de chegada de uma unidade à área de busca, ou o horário de partida informado ao porto de destino.",
+    "C": "O ponto onde o navio deve alterar o rumo, ou onde deve se reportar ao VTS local.",
+    "D": "O curso inicial determinado pelo coordenador, ou a velocidade de busca do grupo.",
+    "E": "A área definida pelo observador para alarme de alvos, ou o setor cego do radar."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: Datum .1 e .2.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: são waypoint e reporting point.",
+    "D": "Errado: não é a definição.",
+    "E": "Errado: não é a definição."
+   },
+   "fonte": "SMCP A.918(22), Glossary 1, PDF 19 e 24",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-10",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "difícil",
+   "enunciado": "Nos termos especiais de VTS, “receiving point” é:",
+   "alts": {
+    "A": "Marca ou posição em que o navio deve se reportar à estação VTS local para estabelecer a sua posição.",
+    "B": "Linha exibida nos radares do VTS que separa o canal para navios entrando e saindo.",
+    "C": "Autorização do VTS para o navio prosseguir sob condições especificadas.",
+    "D": "Marca ou local em que o navio passa a estar sob procedimento obrigatório de entrada, trânsito ou escolta.",
+    "E": "Área designada entre o limite do esquema de separação de tráfego voltado para terra e a costa adjacente."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: isso é reporting point.",
+    "B": "Errado: isso é reference line.",
+    "C": "Errado: isso é traffic clearance.",
+    "D": "Correta: Glossary 2.",
+    "E": "Errado: isso é ITZ."
+   },
+   "fonte": "SMCP A.918(22), Glossary 2, PDF 25",
+   "origem": "inedita",
+   "s": "COM-01.2"
+  },
+  {
+   "id": "N-COM-01.2-11",
+   "unidade": "COM-01",
+   "disc": "COM",
+   "dif": "média",
+   "enunciado": "“Traffic lane” é definida como:",
+   "alts": {
+    "A": "Medida de roteamento entre o esquema de separação e a costa.",
+    "B": "Área controlada por um centro ou estação VTS.",
+    "C": "Parte navegável de uma via em que a velocidade é imposta pela autoridade.",
+    "D": "Zona ou linha que separa fluxos de navios em sentidos opostos ou quase opostos.",
+    "E": "Área de limites definidos em que se estabelece tráfego em um só sentido."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: isso é ITZ.",
+    "B": "Errado: isso é VTS area.",
+    "C": "Errado: isso se refere a fairway.",
+    "D": "Errado: isso é separation zone/line.",
+    "E": "Correta: Glossary 2."
+   },
+   "fonte": "SMCP A.918(22), Glossary 2, PDF 26",
+   "origem": "inedita",
+   "s": "COM-01.2"
   }
  ]
 }

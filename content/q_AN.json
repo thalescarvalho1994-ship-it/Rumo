@@ -1859,6 +1859,1606 @@
    "fonte": "PIANC Report 235 (2022, rev. 2025), Cap. 2 (PDF 9-19) (§2.3.6)",
    "origem": "inedita",
    "s": "AN-04.2"
+  },
+  {
+   "id": "N-AN-01.1-01",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Quanto à divisão do casco pelo plano de flutuação em plena carga, é correto afirmar:",
+   "alts": {
+    "A": "Obras vivas ficam acima dele e abrigam a tripulação; obras mortas são os tanques e porões abaixo dele.",
+    "B": "Obras vivas ficam abaixo dele, total ou quase totalmente imersas; obras mortas ficam acima, sempre emersas.",
+    "C": "Obras mortas ficam abaixo dele, total ou quase totalmente imersas; obras vivas ficam acima, sempre emersas.",
+    "D": "Obras vivas são o chapeamento do convés; obras mortas são o forro interior do fundo duplo.",
+    "E": "Obras vivas ficam abaixo da linha de flutuação leve; obras mortas, acima da borda do navio."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é o critério.",
+    "B": "Correta: arts. 1.11 e 1.12.",
+    "C": "Errado: conceitos invertidos.",
+    "D": "Errado: não é o critério.",
+    "E": "Errado: o critério é a flutuação em plena carga."
+   },
+   "fonte": "Arte Naval v.1, art. 1.11 e 1.12, PDF 27",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-02",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Associe e assinale a sequência correta:\n1) Bochechas   2) Alhetas   3) Almeida\n( ) Partes curvas do costado junto à popa.\n( ) Parte curva do costado na popa, logo abaixo do painel.\n( ) Partes curvas do costado junto à roda de proa.",
+   "alts": {
+    "A": "2 – 3 – 1",
+    "B": "2 – 1 – 3",
+    "C": "1 – 2 – 3",
+    "D": "3 – 2 – 1",
+    "E": "1 – 3 – 2"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: arts. 1.24, 1.27 e 1.19.",
+    "B": "Errado: associação incorreta.",
+    "C": "Errado: associação incorreta.",
+    "D": "Errado: alhetas e almeida trocadas.",
+    "E": "Errado: bochechas ficam na proa."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.19 a 1.27, PDF 28–31",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-03",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Uma construção sobre o convés principal cujas laterais distam do costado MAIS do que 4% da boca chama-se:",
+   "alts": {
+    "A": "Contrafeito",
+    "B": "Superestrutura (superstructure)",
+    "C": "Casaria (deckhouse)",
+    "D": "Tombadilho",
+    "E": "Castelo de proa"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: é parte rebaixada no costado.",
+    "B": "Errado: é até 4% da boca.",
+    "C": "Correta: art. 1.37.",
+    "D": "Errado: é superestrutura na popa.",
+    "E": "Errado: é superestrutura na proa."
+   },
+   "fonte": "Arte Naval v.1, art. 1.37, PDF 32",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-04",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A peça disposta no plano diametral, na parte mais baixa do navio, considerada sua “espinha dorsal”, é a:",
+   "alts": {
+    "A": "Longarina",
+    "B": "Chapa quilha",
+    "C": "Sicorda",
+    "D": "Trincaniz",
+    "E": "Quilha vertical"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é componente do fundo, não a peça central citada.",
+    "B": "Errado: é a fiada horizontal que forma o flange inferior.",
+    "C": "Errado: é viga longitudinal do convés.",
+    "D": "Errado: é a fiada do convés junto ao costado.",
+    "E": "Correta: art. 1.52a."
+   },
+   "fonte": "Arte Naval v.1, art. 1.52, PDF 36",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-05",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Assinale a opção que apresenta somente elementos LONGITUDINAIS da estrutura.",
+   "alts": {
+    "A": "Longarinas, hastilhas, trincaniz e cambotas.",
+    "B": "Trincaniz, cavernas gigantes, quilha e hastilhas.",
+    "C": "Quilha, cavernas, vaus e sicordas.",
+    "D": "Quilha, longarinas, trincaniz e sicordas.",
+    "E": "Sicordas, vaus, longarinas e roda de proa."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: hastilhas e cambotas são transversais.",
+    "B": "Errado: cavernas e hastilhas são transversais.",
+    "C": "Errado: cavernas e vaus são transversais.",
+    "D": "Correta: art. 1.52.",
+    "E": "Errado: vaus são transversais."
+   },
+   "fonte": "Arte Naval v.1, art. 1.52, PDF 36–37",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-06",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Associe a peça à função e assinale a sequência:\n1) Hastilha   2) Vau   3) Pé-de-carneiro   4) Buçarda\n( ) Pilar que suporta sicordas e vaus gigantes.\n( ) Peça horizontal que contorna por dentro a proa ou a popa.\n( ) Chapa vertical transversal no fundo, em cada caverna.\n( ) Elemento transversal que suporta o chapeamento do convés.",
+   "alts": {
+    "A": "4 – 3 – 1 – 2",
+    "B": "3 – 4 – 1 – 2",
+    "C": "2 – 4 – 1 – 3",
+    "D": "3 – 4 – 2 – 1",
+    "E": "3 – 1 – 4 – 2"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: pé-de-carneiro é o pilar.",
+    "B": "Correta: arts. 1.53 e 1.54.",
+    "C": "Errado: vau e pé-de-carneiro trocados.",
+    "D": "Errado: hastilha é a do fundo.",
+    "E": "Errado: hastilha e buçarda trocadas."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.53 e 1.54, PDF 37–39",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-07",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "As fiadas mais importantes do chapeamento exterior são:",
+   "alts": {
+    "A": "A da cinta, a do bojo e a do resbordo.",
+    "B": "A do resbordo, a do fundo duplo e a do tijupá.",
+    "C": "A da quilha, a da sicorda e a do trincaniz.",
+    "D": "A da cinta, a do convés e a da borda-falsa.",
+    "E": "A do bojo, a da antepara e a da amurada."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 1.55a.",
+    "B": "Errado: não é o texto.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: não é o texto.",
+    "E": "Errado: não é o texto."
+   },
+   "fonte": "Arte Naval v.1, art. 1.55a, PDF 41",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-08",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A primeira antepara transversal estanque a contar de vante é a:",
+   "alts": {
+    "A": "Antepara frontal",
+    "B": "Antepara da bucha do eixo",
+    "C": "Antepara de colisão AV",
+    "D": "Antepara diametral",
+    "E": "Antepara parcial"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: limita castelo, tombadilho ou superestrutura.",
+    "B": "Errado: fica a ré.",
+    "C": "Correta: art. 1.55d(1).",
+    "D": "Errado: fica no plano diametral.",
+    "E": "Errado: estende-se só em parte do compartimento."
+   },
+   "fonte": "Arte Naval v.1, art. 1.55d, PDF 42",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-09",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre os conveses, assinale a afirmativa INCORRETA.",
+   "alts": {
+    "A": "Convés resistente é considerado parte da estrutura resistente do casco no sentido longitudinal.",
+    "B": "Convés principal é o primeiro contínuo de proa a popa, de cima para baixo, descoberto no todo ou em parte.",
+    "C": "A parte de popa do convés principal chama-se tolda.",
+    "D": "Convés de compartimentagem é aquele a partir do qual se mede a borda-livre.",
+    "E": "O convés imediatamente abaixo do tijupá, de onde se dirige a manobra, é o passadiço."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Errado: correto.",
+    "D": "Correta: esse é o convés da borda-livre.",
+    "E": "Errado: correto."
+   },
+   "fonte": "Arte Naval v.1, art. 1.56, PDF 43–45",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-10",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "O espaço entre anteparas, hastilhas ou longarinas estanques próximas, que serve de isolante entre tanques e compartimentos, é o:",
+   "alts": {
+    "A": "Fundo duplo parcial",
+    "B": "Túnel de expansão",
+    "C": "Tanque de colisão",
+    "D": "Tanque profundo",
+    "E": "Coferdam"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é o que não ocupa todo o comprimento.",
+    "B": "Errado: é prolongamento do tanque para dilatação.",
+    "C": "Errado: é o compartimento extremo AV ou AR.",
+    "D": "Errado: serve para lastro adicional.",
+    "E": "Correta: art. 1.63."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.60 a 1.64, PDF 46–48",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.1-11",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O objetivo dos tanques fundos (deep tanks) é:",
+   "alts": {
+    "A": "Abaixar ao máximo o centro de gravidade para aumentar a estabilidade.",
+    "B": "Permitir lastro líquido adicional sem abaixar muito o centro de gravidade.",
+    "C": "Isolar tanques de óleo dos compartimentos habitáveis do navio.",
+    "D": "Receber exclusivamente o óleo diário já purificado para os motores.",
+    "E": "Permitir a dilatação da carga líquida quando a temperatura aumenta."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: o texto diz sem abaixar muito.",
+    "B": "Correta: art. 1.62.",
+    "C": "Errado: isso é o coferdam.",
+    "D": "Errado: são os tanques de uso diário.",
+    "E": "Errado: isso é o túnel de expansão."
+   },
+   "fonte": "Arte Naval v.1, art. 1.62, PDF 47–48",
+   "origem": "inedita",
+   "s": "AN-01.1"
+  },
+  {
+   "id": "N-AN-01.2-01",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "As aberturas retangulares na borda-falsa para saída de grandes massas de água embarcadas no convés são:",
+   "alts": {
+    "A": "Saídas de água (freeing ports)",
+    "B": "Gateiras (spurling pipes)",
+    "C": "Escovéns (hawse pipes)",
+    "D": "Bueiros (drain holes)",
+    "E": "Embornais (scuppers)"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 1.91.",
+    "B": "Errado: passam as amarras ao paiol.",
+    "C": "Errado: passam as amarras ao costado.",
+    "D": "Errado: são orifícios nas hastilhas e longarinas.",
+    "E": "Errado: escoam águas de baldeação e chuva junto à borda."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.80 a 1.91, PDF 51–53",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-02",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Associe e assinale a sequência:\n1) Enora   2) Gateira   3) Escovém   4) Embornal\n( ) Abertura por onde a amarra passa do convés ao paiol.\n( ) Abertura por onde enfurnam os mastros.\n( ) Abertura para escoar água, geralmente no convés junto à borda.\n( ) Tubo por onde a amarra gurne do convés para o costado.",
+   "alts": {
+    "A": "3 – 1 – 4 – 2",
+    "B": "1 – 2 – 4 – 3",
+    "C": "2 – 1 – 4 – 3",
+    "D": "2 – 1 – 3 – 4",
+    "E": "2 – 4 – 1 – 3"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: gateira e escovém trocados.",
+    "B": "Errado: associação incorreta.",
+    "C": "Correta: arts. 1.87 a 1.90.",
+    "D": "Errado: embornal e escovém trocados.",
+    "E": "Errado: enora e embornal trocados."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.87 a 1.90, PDF 52",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-03",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A bolina (bilge keel) tem a função de:",
+   "alts": {
+    "A": "Proteger os hélices disparados do casco.",
+    "B": "Apoiar os picadeiros durante a docagem.",
+    "C": "Proteger o aço contra a ação galvânica.",
+    "D": "Proteger o costado nas atracações.",
+    "E": "Amortecer a amplitude dos balanços."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é a guarda do hélice.",
+    "B": "Errado: são as quilhas de docagem.",
+    "C": "Errado: é o zinco protetor.",
+    "D": "Errado: é o verdugo.",
+    "E": "Correta: art. 1.103."
+   },
+   "fonte": "Arte Naval v.1, art. 1.103, PDF 56",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-04",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre o zinco protetor, é correto afirmar:",
+   "alts": {
+    "A": "Protege o hélice contra a cavitação e é fixado por solda contínua ao eixo.",
+    "B": "Protege o aço da ação galvânica da água do mar e deve ser fundido, nunca laminado.",
+    "C": "Isola eletricamente o casco da água, sendo corretamente chamado isolador de zinco.",
+    "D": "Protege o aço da ação galvânica da água do mar e deve ser laminado, nunca fundido.",
+    "E": "É colocado apenas na carena, não sendo usado no interior de tanques."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não é o texto.",
+    "B": "Errado: invertido.",
+    "C": "Errado: é chamado assim impropriamente.",
+    "D": "Correta: art. 1.104.",
+    "E": "Errado: também no interior de tanques."
+   },
+   "fonte": "Arte Naval v.1, art. 1.104, PDF 56",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-05",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O tubo por onde a madre do leme atravessa o casco, acomodando selos e mancais, é o:",
+   "alts": {
+    "A": "Tubulão do leme",
+    "B": "Tubo da gateira",
+    "C": "Pé-de-galinha",
+    "D": "Túnel do eixo",
+    "E": "Tubo telescópico"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 1.100.",
+    "B": "Errado: é o da amarra.",
+    "C": "Errado: suporta o eixo fora da carena.",
+    "D": "Errado: aloja a linha de eixo dentro do navio.",
+    "E": "Errado: é o do eixo do hélice."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.97 a 1.100, PDF 55",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-06",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "A peça fixada na borda, de forma elíptica, que serve de guia aos cabos de amarração, é a:",
+   "alts": {
+    "A": "Tamanca",
+    "B": "Escoteira",
+    "C": "Castanha",
+    "D": "Malagueta",
+    "E": "Buzina"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é a meia peça para passagem de cabos, fixada no convés ou borda.",
+    "B": "Errado: é peça em cruz para dar volta aos cabos.",
+    "C": "Errado: prende extremidades de peças removíveis.",
+    "D": "Errado: é pino vertical para dar volta aos cabos.",
+    "E": "Correta: art. 1.120."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.118 a 1.121, PDF 60",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-07",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Assinale a associação INCORRETA.",
+   "alts": {
+    "A": "Malagueta: pino preso verticalmente para dar volta aos cabos.",
+    "B": "Olhal: anel de metal em que se engata aparelho ou amarra cabo.",
+    "C": "Arganéu: coluna circular dupla de aço para dar volta às espias.",
+    "D": "Cunho: peça em forma de bigorna para dar volta aos cabos.",
+    "E": "Retorno: peça que muda a direção de um cabo sem forte atrito."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Correta: isso é cabeço.",
+    "D": "Errado: correto.",
+    "E": "Errado: correto."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.136 a 1.143, PDF 64–65",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-08",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A amarra é descrita como:",
+   "alts": {
+    "A": "Cabo de aço especial usado para dar volta nos cabeços do cais.",
+    "B": "Corrente especial de elos com malhete, usada para talingar a âncora.",
+    "C": "Tubo por onde a corrente passa do convés até o costado.",
+    "D": "Peça que, lançada ao fundo, faz presa nele e aguenta o navio.",
+    "E": "Cabo de fibra que liga o navio ao rebocador durante a manobra."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a amarra.",
+    "B": "Correta: art. 1.153.",
+    "C": "Errado: é o escovém.",
+    "D": "Errado: isso é a âncora.",
+    "E": "Errado: não é a amarra."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.150 a 1.153, PDF 66–67",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-09",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O paiol da amarra tem como seção horizontal ideal a forma:",
+   "alts": {
+    "A": "Quadrada, obrigatória em navios mercantes modernos.",
+    "B": "Retangular, presente na maioria das embarcações miúdas.",
+    "C": "Elíptica, usada somente em navios de guerra antigos.",
+    "D": "Circular, encontrada apenas em navios de grande porte.",
+    "E": "Triangular, acompanhando as linhas finas da proa."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o ideal é circular.",
+    "B": "Errado: o ideal é circular.",
+    "C": "Errado: o ideal é circular.",
+    "D": "Correta: art. 1.68.",
+    "E": "Errado: o ideal é circular."
+   },
+   "fonte": "Arte Naval v.1, art. 1.68, PDF 49",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-10",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A abita é:",
+   "alts": {
+    "A": "Peça de forma curva aberta em cima, fixada nos mastros para guiar cabos.",
+    "B": "Vaso de madeira fixado no convés para acondicionar cabo de manobra.",
+    "C": "Cabeço duplo montado aos pares junto à amurada, usado no reboque de emergência.",
+    "D": "Cabeço de aço singelo, com nervuras chamadas tetas, em que a espia dá uma volta redonda.",
+    "E": "Tambor horizontal manobrado à mão, no qual as espias ficam colhidas."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: é o reclamo.",
+    "B": "Errado: é a selha.",
+    "C": "Errado: são os cabeços.",
+    "D": "Correta: art. 1.159.",
+    "E": "Errado: é o sarilho."
+   },
+   "fonte": "Arte Naval v.1, art. 1.159, PDF 68",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-11",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Quanto à mastreação, assinale a afirmativa correta.",
+   "alts": {
+    "A": "Aparelho de laborar é o conjunto dos cabos fixos que aguentam os mastros.",
+    "B": "Nos navios de guerra com dois mastros, o de ré é o mastro de honra.",
+    "C": "O pau do jeque é o pequeno mastro colocado na popa.",
+    "D": "A Bandeira Nacional é içada no pau da bandeira de cruzeiro, na proa.",
+    "E": "Nos navios de guerra com dois mastros, o de vante é o mastro de honra."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: isso é aparelho fixo.",
+    "B": "Correta: art. 1.162.",
+    "C": "Errado: fica no bico de proa.",
+    "D": "Errado: ali se iça a bandeira de cruzeiro.",
+    "E": "Errado: é o de ré."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.161 a 1.166, PDF 68–69",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-01.2-12",
+   "unidade": "AN-01",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O cabo de aço ou viga colocada no plano diametral que suporta um toldo a meio é o:",
+   "alts": {
+    "A": "Estai da borda",
+    "B": "Fasquia",
+    "C": "Cabo de vaivém",
+    "D": "Vergueiro",
+    "E": "Espinhaço"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é coluna inclinada de apoio.",
+    "B": "Errado: é viga transversal dos paus do toldo.",
+    "C": "Errado: serve para o pessoal segurar-se.",
+    "D": "Errado: fica na borda ou antepara, para amarrar os fiéis.",
+    "E": "Correta: art. 1.170."
+   },
+   "fonte": "Arte Naval v.1, arts. 1.170 a 1.173, PDF 70",
+   "origem": "inedita",
+   "s": "AN-01.2"
+  },
+  {
+   "id": "N-AN-02.1-01",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Flutuações isocarenas são aquelas em que os planos de flutuação:",
+   "alts": {
+    "A": "Têm áreas iguais, ainda que os volumes sejam distintos.",
+    "B": "Passam pelo mesmo calado a meia-nau em qualquer carga.",
+    "C": "Limitam volumes iguais de água deslocada.",
+    "D": "Correspondem ao navio completamente carregado.",
+    "E": "São paralelos entre si, sem qualquer inclinação."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o critério é o volume.",
+    "B": "Errado: não é a definição.",
+    "C": "Correta: art. 2.4.",
+    "D": "Errado: é a flutuação carregada.",
+    "E": "Errado: essas são flutuações direitas."
+   },
+   "fonte": "Arte Naval v.1, art. 2.4, PDF 75–76",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-02",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A zona de flutuação (bootoping) é a parte das obras vivas compreendida entre:",
+   "alts": {
+    "A": "A flutuação carregada e a flutuação leve.",
+    "B": "A superfície moldada e a superfície molhada.",
+    "C": "A linha-d’água projetada e a borda.",
+    "D": "A flutuação normal e o convés principal.",
+    "E": "A flutuação leve e a quilha."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2.5.",
+    "B": "Errado: não é o texto.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: não é o texto.",
+    "E": "Errado: não é o texto."
+   },
+   "fonte": "Arte Naval v.1, art. 2.5, PDF 76",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-03",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "A maior distância entre a face superior do vau e a linha reta do vau, medida no plano diametral, é a:",
+   "alts": {
+    "A": "Curvatura do vau",
+    "B": "Flecha do vau",
+    "C": "Mediania",
+    "D": "Tosamento",
+    "E": "Linha reta do vau"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: é a forma curva em si.",
+    "B": "Correta: art. 2.17.",
+    "C": "Errado: é a interseção do pavimento com o plano diametral.",
+    "D": "Errado: é a curvatura longitudinal.",
+    "E": "Errado: é a linha de referência."
+   },
+   "fonte": "Arte Naval v.1, arts. 2.15 a 2.17, PDF 79–80",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-04",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Associe e assinale a sequência:\n1) Centro de gravidade   2) Centro de carena   3) Centro de flutuação\n( ) Centro de gravidade da área de flutuação.\n( ) Ponto de aplicação do empuxo.\n( ) Ponto de aplicação da resultante dos pesos de bordo.",
+   "alts": {
+    "A": "2 – 1 – 3",
+    "B": "1 – 2 – 3",
+    "C": "2 – 3 – 1",
+    "D": "3 – 1 – 2",
+    "E": "3 – 2 – 1"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: associação incorreta.",
+    "B": "Errado: associação incorreta.",
+    "C": "Errado: carena é o empuxo.",
+    "D": "Errado: gravidade é o peso.",
+    "E": "Correta: arts. 2.21 a 2.23."
+   },
+   "fonte": "Arte Naval v.1, arts. 2.21 a 2.23, PDF 81–82",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-05",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A reserva de flutuabilidade é:",
+   "alts": {
+    "A": "A diferença entre o deslocamento máximo e o mínimo, expressa em toneladas.",
+    "B": "O peso de lastro que o navio ainda pode admitir sem alterar o trim.",
+    "C": "A distância vertical da superfície da água ao convés da borda-livre, a meia-nau.",
+    "D": "O volume da parte do navio acima da superfície da água que pode ser tornada estanque.",
+    "E": "O volume da parte do navio abaixo da superfície da água ocupado por tanques vazios."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: isso é expoente de carga.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: isso é borda-livre.",
+    "D": "Correta: art. 2.27.",
+    "E": "Errado: é acima da água."
+   },
+   "fonte": "Arte Naval v.1, art. 2.27, PDF 84",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-06",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Segundo o texto, a reserva de flutuabilidade dos navios de guerra usuais e a de um submarino em deslocamento normal são, aproximadamente:",
+   "alts": {
+    "A": "30% e 50 a 75%",
+    "B": "50 a 75% e 5%",
+    "C": "80 a 95% e 50%",
+    "D": "20 a 30% e 70%",
+    "E": "50 a 75% e 30%"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: invertidos.",
+    "B": "Errado: submarino cerca de 30%.",
+    "C": "Errado: valores incorretos.",
+    "D": "Errado: valores incorretos.",
+    "E": "Correta: art. 2.27."
+   },
+   "fonte": "Arte Naval v.1, art. 2.27, PDF 84",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-07",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre o metacentro transversal, analise:\nI) Deve estar acima do centro de gravidade para haver equilíbrio estável.\nII) Na prática, é considerado invariável para inclinações até 10 graus nos navios de forma usual.\nIII) Se M estiver abaixo de G, surge um momento de endireitamento.\nAssinale a opção correta:",
+   "alts": {
+    "A": "Apenas I e II são verdadeiras.",
+    "B": "Apenas II e III são verdadeiras.",
+    "C": "I, II e III são verdadeiras.",
+    "D": "Apenas I e III são verdadeiras.",
+    "E": "Apenas I é verdadeira."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: III é falsa: surge momento de emborcamento.",
+    "B": "Errado: III é falsa.",
+    "C": "Errado: III é falsa.",
+    "D": "Errado: III é falsa.",
+    "E": "Errado: II também."
+   },
+   "fonte": "Arte Naval v.1, art. 2.29, PDF 85–86",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-08",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O momento de endireitamento (ME) é dado por:",
+   "alts": {
+    "A": "ME = W × GM, em que GM = GZ × sen θ.",
+    "B": "ME = W × MC, em que MC é o raio metacêntrico.",
+    "C": "ME = W × GZ, em que GZ = GM × sen θ.",
+    "D": "ME = W ÷ GZ, em que GZ = GM × cos θ.",
+    "E": "ME = GM × GZ, em que W = deslocamento ÷ sen θ."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o braço é GZ.",
+    "B": "Errado: usa GZ.",
+    "C": "Correta: art. 2.29.",
+    "D": "Errado: é produto e seno.",
+    "E": "Errado: não é a relação."
+   },
+   "fonte": "Arte Naval v.1, art. 2.29, PDF 86",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-09",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Assinale a afirmativa INCORRETA.",
+   "alts": {
+    "A": "Tosamento é a curvatura do canto superior do costado em sua interseção com o convés.",
+    "B": "Pode haver tosamento a vante e tosamento a ré.",
+    "C": "Raio metacêntrico transversal é a distância entre M e o centro de carena C.",
+    "D": "Alquebramento é a deformação temporária do casco com convexidade para baixo.",
+    "E": "Altura metacêntrica é a distância entre o centro de gravidade G e o metacentro M."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Errado: correto.",
+    "D": "Correta: é com convexidade para cima.",
+    "E": "Errado: correto."
+   },
+   "fonte": "Arte Naval v.1, arts. 2.31 a 2.35, PDF 86–87",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.1-10",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Associe a linha ao plano que a gera e assinale a sequência:\n1) Linhas-d’água   2) Linhas do alto   3) Linhas de balizas\n( ) Planos verticais transversais.\n( ) Planos horizontais.\n( ) Planos verticais longitudinais.",
+   "alts": {
+    "A": "1 – 3 – 2",
+    "B": "3 – 1 – 2",
+    "C": "3 – 2 – 1",
+    "D": "2 – 1 – 3",
+    "E": "1 – 2 – 3"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: associação incorreta.",
+    "B": "Correta: art. 2.42.",
+    "C": "Errado: águas são horizontais.",
+    "D": "Errado: associação incorreta.",
+    "E": "Errado: associação incorreta."
+   },
+   "fonte": "Arte Naval v.1, art. 2.42, PDF 89–90",
+   "origem": "inedita",
+   "s": "AN-02.1"
+  },
+  {
+   "id": "N-AN-02.2-01",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Nas embarcações com leme e hélice no plano diametral, a perpendicular a ré passa:",
+   "alts": {
+    "A": "Pela extremidade mais saliente da popa.",
+    "B": "Pelo ponto médio da clara do hélice.",
+    "C": "Pela interseção do convés com o painel.",
+    "D": "Pela face de ré do hélice.",
+    "E": "Pelo centro da madre do leme."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a PP-AR.",
+    "B": "Errado: não é o texto.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: não é o texto.",
+    "E": "Correta: art. 2.49."
+   },
+   "fonte": "Arte Naval v.1, art. 2.49, PDF 92",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-02",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "O comprimento de borda-livre corresponde a 96% do comprimento total numa linha-d’água a ______ do menor pontal moldado, ou à distância até o eixo da madre do leme nessa linha, se maior.",
+   "alts": {
+    "A": "96%",
+    "B": "97%",
+    "C": "90%",
+    "D": "85%",
+    "E": "75%"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: é a fração do comprimento.",
+    "B": "Errado: é limite do comprimento de escantilhão.",
+    "C": "Errado: é 85%.",
+    "D": "Correta: art. 2.51.",
+    "E": "Errado: é 85%."
+   },
+   "fonte": "Arte Naval v.1, art. 2.51, PDF 93",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-03",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre o comprimento alagável, é correto afirmar:",
+   "alts": {
+    "A": "É normalmente mínimo a meio-navio e máximo a um quarto do comprimento a partir da proa e da popa.",
+    "B": "É medido sem considerar linha marginal, que se aplica apenas à borda-livre.",
+    "C": "É normalmente máximo a meio-navio e mínimo a um quarto do comprimento a partir da proa e da popa.",
+    "D": "É constante ao longo do navio, pois depende apenas do pontal na seção mestra.",
+    "E": "É a soma dos comprimentos de todos os compartimentos que podem ser lastrados."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: invertido.",
+    "B": "Errado: a linha marginal define o limite.",
+    "C": "Correta: art. 2.56.",
+    "D": "Errado: varia ao longo do comprimento.",
+    "E": "Errado: não é a definição."
+   },
+   "fonte": "Arte Naval v.1, art. 2.56, PDF 94",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-04",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "A linha marginal é uma linha situada abaixo do convés principal a uma distância não inferior a:",
+   "alts": {
+    "A": "25 mm",
+    "B": "76 mm",
+    "C": "760 mm",
+    "D": "150 mm",
+    "E": "300 mm"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: são 76 mm.",
+    "B": "Correta: art. 2.56.",
+    "C": "Errado: são 76 mm.",
+    "D": "Errado: são 76 mm.",
+    "E": "Errado: são 76 mm."
+   },
+   "fonte": "Arte Naval v.1, art. 2.56, PDF 94",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-05",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "A diferença entre boca moldada e boca máxima é que a moldada:",
+   "alts": {
+    "A": "Exclui a espessura do chapeamento, e a máxima é a largura externa, incluindo verdugo ou couraça.",
+    "B": "Inclui a espessura do chapeamento do costado, e a máxima é a maior largura interna medida entre as cavernas.",
+    "C": "É medida na linha de flutuação leve, e a máxima, no convés principal.",
+    "D": "Inclui os apêndices, e a máxima é medida somente na seção mestra.",
+    "E": "É a metade da largura, e a máxima, a largura total."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: arts. 2.58 e 2.59.",
+    "B": "Errado: invertido.",
+    "C": "Errado: não é o critério.",
+    "D": "Errado: não é o critério.",
+    "E": "Errado: metade é meia-boca."
+   },
+   "fonte": "Arte Naval v.1, arts. 2.58 e 2.59, PDF 95",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-06",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Para entrada em diques e passagem em águas de pouco fundo, mede-se:",
+   "alts": {
+    "A": "O calado a meia-nau, na seção mestra.",
+    "B": "O calado moldado das curvas hidrostáticas.",
+    "C": "O calado de projeto indicado pelo estaleiro.",
+    "D": "O maior dos calados, geralmente o calado a ré.",
+    "E": "O calado médio entre as perpendiculares."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não é o indicado.",
+    "B": "Errado: interessa ao construtor.",
+    "C": "Errado: não é o indicado.",
+    "D": "Correta: art. 2.61.",
+    "E": "Errado: é usado para deslocamento."
+   },
+   "fonte": "Arte Naval v.1, art. 2.61, PDF 95–96",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-07",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Numa escala de calado em decímetros, com algarismos de um decímetro, a água rasa o limbo superior do número 58 (calado em metros). O calado é:",
+   "alts": {
+    "A": "5,85 m",
+    "B": "5,90 m",
+    "C": "5,70 m",
+    "D": "6,00 m",
+    "E": "5,80 m"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: seria o meio do algarismo.",
+    "B": "Correta: art. 2.65, exemplo.",
+    "C": "Errado: não corresponde.",
+    "D": "Errado: seria o limbo inferior do 60.",
+    "E": "Errado: seria o limbo inferior do 58."
+   },
+   "fonte": "Arte Naval v.1, art. 2.65, PDF 97",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-08",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "O coeficiente de bloco (CB) é a relação entre o volume deslocado e:",
+   "alts": {
+    "A": "A área do retângulo que circunscreve a área de flutuação.",
+    "B": "O volume do sólido de comprimento L e seção igual à parte imersa da seção mestra.",
+    "C": "A área do retângulo circunscrito à parte imersa da seção mestra.",
+    "D": "O volume dos espaços fechados abaixo do convés principal.",
+    "E": "O volume do paralelepípedo de arestas L, B e C."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: isso se refere à área de flutuação.",
+    "B": "Errado: isso é o prismático.",
+    "C": "Errado: isso se refere à seção mestra.",
+    "D": "Errado: relaciona-se à arqueação.",
+    "E": "Correta: art. 2.66a."
+   },
+   "fonte": "Arte Naval v.1, art. 2.66, PDF 98–99",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-09",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Segundo o texto, a relação entre o comprimento entre perpendiculares e a boca (L/B) varia aproximadamente de:",
+   "alts": {
+    "A": "4 a 10",
+    "B": "1,8 a 4",
+    "C": "12 a 20",
+    "D": "10 a 30",
+    "E": "2 a 3"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2.67a.",
+    "B": "Errado: é B/C.",
+    "C": "Errado: não consta.",
+    "D": "Errado: é L/C.",
+    "E": "Errado: não consta."
+   },
+   "fonte": "Arte Naval v.1, art. 2.67, PDF 99",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-10",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "O deslocamento que inclui armamento, munição, tripulação e provisões, mas nenhum combustível ou água de alimentação de reserva, é o:",
+   "alts": {
+    "A": "Deslocamento em plena carga",
+    "B": "Deslocamento normal",
+    "C": "Deslocamento padrão",
+    "D": "Deslocamento leve",
+    "E": "Deslocamento moldado"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: inclui tudo no máximo.",
+    "B": "Errado: inclui carga normal de combustível.",
+    "C": "Correta: art. 2.74.",
+    "D": "Errado: exclui também munição, provisões e tripulantes.",
+    "E": "Errado: é o referido à superfície moldada."
+   },
+   "fonte": "Arte Naval v.1, arts. 2.71 a 2.74, PDF 101–102",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-11",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O expoente de carga (deadweight) é:",
+   "alts": {
+    "A": "A diferença entre o deslocamento máximo e o deslocamento mínimo.",
+    "B": "O peso exclusivo da carga paga nos porões, tanques e convés.",
+    "C": "O volume dos espaços fechados do navio, sem dimensão de massa.",
+    "D": "O peso do navio vazio, sem consumíveis, tripulantes e passageiros.",
+    "E": "A soma do empuxo com a reserva de flutuabilidade."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2.76.",
+    "B": "Errado: a carga paga é só parte dele.",
+    "C": "Errado: isso é arqueação.",
+    "D": "Errado: isso é o leve.",
+    "E": "Errado: é o poder de flutuabilidade."
+   },
+   "fonte": "Arte Naval v.1, art. 2.76, PDF 103",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-12",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre a arqueação, assinale a afirmativa INCORRETA.",
+   "alts": {
+    "A": "Nem a AB nem a TAB são medidas de massa ou peso do navio.",
+    "B": "A arqueação bruta é um valor adimensional, proporcional ao volume interno.",
+    "C": "A AB é calculada sobre o volume moldado de todos os espaços fechados.",
+    "D": "A antiga tonelada de arqueação correspondia a 100 pés cúbicos, ou 2,83 m³.",
+    "E": "A arqueação líquida não deve ser inferior a 70% da arqueação bruta."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: correto.",
+    "B": "Errado: correto.",
+    "C": "Errado: correto.",
+    "D": "Errado: correto.",
+    "E": "Correta: o mínimo é 30%."
+   },
+   "fonte": "Arte Naval v.1, art. 2.78, PDF 104",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-13",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "A Convenção de Tonelagem de 1969 NÃO se aplica a:",
+   "alts": {
+    "A": "Navios de cabotagem, navios com menos de 500 de arqueação bruta e navios de bandeira de Estado não signatário.",
+    "B": "Navios de guerra, navios de comprimento inferior a 24 m e certos navios de águas sem acesso ao mar aberto.",
+    "C": "Navios de pesca, navios construídos antes de 1994 e plataformas de qualquer tipo.",
+    "D": "Navios-tanque, navios de comprimento inferior a 24 m e navios de passageiros.",
+    "E": "Navios de guerra, navios de comprimento inferior a 12 m e todos os rebocadores de porto."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é o texto.",
+    "B": "Correta: art. 2.79.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: não são exceções.",
+    "E": "Errado: o limite é 24 m."
+   },
+   "fonte": "Arte Naval v.1, art. 2.79, PDF 104–105",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.2-14",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Nos navios de carga geral, é prática adotar um fator de estiva médio de:",
+   "alts": {
+    "A": "3,29 m³/t",
+    "B": "0,975 m³/t",
+    "C": "1,025 m³/t",
+    "D": "1,39 m³/t",
+    "E": "2,83 m³/t"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não consta.",
+    "B": "Errado: não consta.",
+    "C": "Errado: refere-se ao peso específico da água salgada.",
+    "D": "Correta: art. 2.81.",
+    "E": "Errado: é o volume da antiga tonelada de arqueação."
+   },
+   "fonte": "Arte Naval v.1, art. 2.81, PDF 106",
+   "origem": "inedita",
+   "s": "AN-02.2"
+  },
+  {
+   "id": "N-AN-02.3-01",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Aprumar e compassar um navio significam, respectivamente:",
+   "alts": {
+    "A": "Tirar o trim e tirar a banda.",
+    "B": "Alinhar o leme e ajustar a agulha.",
+    "C": "Tirar a banda e tirar o trim.",
+    "D": "Colocar lastro e retirar lastro.",
+    "E": "Aumentar o calado e reduzir o calado."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: invertido.",
+    "B": "Errado: não é a definição.",
+    "C": "Correta: art. 2.82.",
+    "D": "Errado: não é a definição.",
+    "E": "Errado: não é a definição."
+   },
+   "fonte": "Arte Naval v.1, art. 2.82, PDF 107",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-02",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Quando há trim, é preferível que o navio esteja apopado, porque o navio abicado:",
+   "alts": {
+    "A": "Aumenta a eficiência dos propulsores, mas passa a perder reserva de flutuabilidade a ré e a embarcar água pela popa.",
+    "B": "Passa a ter banda permanente para o bordo de sotavento.",
+    "C": "Embarca mais água pela proa, tem propulsores menos eficientes e é mais difícil de governar.",
+    "D": "Governa com mais facilidade, porém consome mais lastro nos tanques de vante.",
+    "E": "Reduz o calado a vante e expõe o bulbo, aumentando a velocidade crítica."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o abicado prejudica a eficiência.",
+    "B": "Errado: trim não é banda.",
+    "C": "Correta: art. 2.82.",
+    "D": "Errado: é mais difícil de governar.",
+    "E": "Errado: abicado aumenta o calado a vante."
+   },
+   "fonte": "Arte Naval v.1, art. 2.82, PDF 107",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-03",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Sobre o lastro, é correto afirmar:",
+   "alts": {
+    "A": "O permanente é usado nas viagens em lastro para corrigir diariamente a banda do navio.",
+    "B": "O lastro reduz a estabilidade, mas melhora a reserva de flutuabilidade.",
+    "C": "O temporário só pode ser colocado nos tanques de colisão a vante e a ré.",
+    "D": "O temporário é sólido, em linguados de chumbo; o permanente é sempre água salgada em tanques.",
+    "E": "O temporário é sempre líquido; o permanente pode ser concreto, sucata ou linguados de ferro ou chumbo."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: serve para corrigir distribuição de pesos permanente.",
+    "B": "Errado: é para aumentar a estabilidade.",
+    "C": "Errado: pode ir em vários tanques.",
+    "D": "Errado: invertido.",
+    "E": "Correta: art. 2.83."
+   },
+   "fonte": "Arte Naval v.1, art. 2.83, PDF 108",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-04",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "As curvas hidrostáticas do deslocamento, para flutuações direitas, são aproximação considerada suficiente na prática para inclinações longitudinais:",
+   "alts": {
+    "A": "Até 0,1 grau apenas.",
+    "B": "Até 1 grau, inclusive.",
+    "C": "De qualquer valor, sem correção.",
+    "D": "Até 5 graus, inclusive.",
+    "E": "Até 10 graus, inclusive."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: é 1 grau.",
+    "B": "Correta: texto da curva 13.",
+    "C": "Errado: há correção.",
+    "D": "Errado: é 1 grau.",
+    "E": "Errado: 10° refere-se ao metacentro."
+   },
+   "fonte": "Arte Naval v.1, art. 2.84 (curva 13), PDF 112",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-05",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "No exemplo do contratorpedeiro: calados de 8,5 pés AV e 10,5 pés AR; deslocamento pela curva 1 de 1.120 t; correção de 2,5 t por pé de trim pela popa. O deslocamento corrigido é:",
+   "alts": {
+    "A": "1.145 t",
+    "B": "1.115 t",
+    "C": "1.130 t",
+    "D": "1.125 t",
+    "E": "1.122,5 t"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não corresponde.",
+    "B": "Errado: a correção é somada no exemplo.",
+    "C": "Errado: não corresponde.",
+    "D": "Correta: 1.120 + 2 × 2,5.",
+    "E": "Errado: o trim é de 2 pés."
+   },
+   "fonte": "Arte Naval v.1, art. 2.84 (curva 13), PDF 112",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-06",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Na escala de deslocamento de um navio mercante, o zero do expoente de carga corresponde ao:",
+   "alts": {
+    "A": "Deslocamento normal.",
+    "B": "Deslocamento moldado.",
+    "C": "Deslocamento padrão.",
+    "D": "Deslocamento leve.",
+    "E": "Deslocamento em plena carga."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: usado em navios de guerra.",
+    "B": "Errado: não é a referência.",
+    "C": "Errado: não é a referência.",
+    "D": "Correta: art. 2.85.",
+    "E": "Errado: é o extremo oposto."
+   },
+   "fonte": "Arte Naval v.1, art. 2.85, PDF 113",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-07",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Um navio flutua em água salgada com área do plano de flutuação de 2.000 m². Pela fórmula T = 0,01026 × AF, as toneladas por centímetro de imersão são:",
+   "alts": {
+    "A": "19,50 t/cm",
+    "B": "2,05 t/cm",
+    "C": "20,52 t/cm",
+    "D": "205,2 t/cm",
+    "E": "20,00 t/cm"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: cálculo incorreto.",
+    "B": "Errado: erro de uma casa decimal.",
+    "C": "Correta: 0,01026 × 2.000.",
+    "D": "Errado: erro de uma casa decimal.",
+    "E": "Errado: usa densidade da água doce."
+   },
+   "fonte": "Arte Naval v.1, art. 2.86a, PDF 115",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-08",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Um navio de forma ordinária (0,6 < CB < 0,7), em plena carga, tem L = 150 m e boca máxima na flutuação de 20 m. Pela regra de Baistrocchi (T = 0,0075 L.B), as toneladas por centímetro são:",
+   "alts": {
+    "A": "15,8 t/cm",
+    "B": "22,5 t/cm",
+    "C": "21,0 t/cm",
+    "D": "30,8 t/cm",
+    "E": "25,2 t/cm"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: cálculo incorreto.",
+    "B": "Correta: 0,0075 × 150 × 20.",
+    "C": "Errado: usa 0,0070, de formas finas.",
+    "D": "Errado: usa 0,01026 no retângulo.",
+    "E": "Errado: usa 0,0084, de formas cheias."
+   },
+   "fonte": "Arte Naval v.1, art. 2.86a, PDF 115",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-09",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Para obter as toneladas longas por polegada de imersão, divide-se a área do plano de flutuação, em pés quadrados, por:",
+   "alts": {
+    "A": "35 na água do mar e 36 na água doce.",
+    "B": "240 na água do mar e 252 na água doce.",
+    "C": "432 na água do mar e 420 na água doce.",
+    "D": "1.025 na água do mar e 1.000 na água doce.",
+    "E": "420 na água do mar e 432 na água doce."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: falta o fator 12.",
+    "B": "Errado: não consta.",
+    "C": "Errado: invertido.",
+    "D": "Errado: sistema métrico.",
+    "E": "Correta: art. 2.86b."
+   },
+   "fonte": "Arte Naval v.1, art. 2.86b, PDF 116",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-10",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Para que o embarque de um peso provoque apenas imersão paralela, sem alterar trim nem banda, o seu centro de gravidade deve ficar na vertical que passa pelo:",
+   "alts": {
+    "A": "Centro de flutuação",
+    "B": "Meio do comprimento total",
+    "C": "Centro de gravidade do navio",
+    "D": "Metacentro transversal",
+    "E": "Centro de carena"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: art. 2.88.",
+    "B": "Errado: nem sempre coincide com o CF.",
+    "C": "Errado: o texto indica o centro de flutuação.",
+    "D": "Errado: não é o critério.",
+    "E": "Errado: o texto indica o centro de flutuação."
+   },
+   "fonte": "Arte Naval v.1, art. 2.88, PDF 117",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-11",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Um navio com 20 toneladas por centímetro embarca 130 t na vertical do centro de flutuação. A variação do calado médio é:",
+   "alts": {
+    "A": "Aumento de 26 cm",
+    "B": "Redução de 6,5 cm",
+    "C": "Aumento de 6,5 cm",
+    "D": "Aumento de 13 cm",
+    "E": "Aumento de 2,6 cm"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: cálculo incorreto.",
+    "B": "Errado: embarque aumenta o calado.",
+    "C": "Correta: 130 ÷ 20.",
+    "D": "Errado: usa 10 t/cm.",
+    "E": "Errado: cálculo incorreto."
+   },
+   "fonte": "Arte Naval v.1, art. 2.88, PDF 117",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-12",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Um navio de 5.000 t de deslocamento, com 10 toneladas por centímetro, passa da água salgada (1,026) para a água doce (1,010). O calado aumentará aproximadamente:",
+   "alts": {
+    "A": "5 cm",
+    "B": "8 cm",
+    "C": "12,5 cm",
+    "D": "0,8 cm",
+    "E": "16 cm"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não aplica a diferença correta.",
+    "B": "Correta: 0,016 × 5.000 = 80 t; 80 ÷ 10.",
+    "C": "Errado: usa 0,025, até a água de densidade 1,000.",
+    "D": "Errado: erro de uma casa decimal.",
+    "E": "Errado: esquece de dividir corretamente."
+   },
+   "fonte": "Arte Naval v.1, art. 2.89, PDF 118",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-13",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Pela regra aproximada de 1,3 cm por metro de calado, um navio de formas ordinárias com 8 m de calado em plena carga, ao passar do mar para o rio:",
+   "alts": {
+    "A": "Imergirá cerca de 10,4 cm.",
+    "B": "Emergirá cerca de 10,4 cm.",
+    "C": "Imergirá cerca de 20,8 cm.",
+    "D": "Emergirá cerca de 6,2 cm.",
+    "E": "Imergirá cerca de 6,5 cm."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: 8 × 1,3.",
+    "B": "Errado: na água doce o calado aumenta.",
+    "C": "Errado: dobro.",
+    "D": "Errado: sentido e valor incorretos.",
+    "E": "Errado: valor do exemplo de 5 m."
+   },
+   "fonte": "Arte Naval v.1, art. 2.89, PDF 119",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-14",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "Um navio com calados 6,00 m AV e 7,00 m AR passa a ter 6,40 m AV e 6,70 m AR. A variação de trim foi de:",
+   "alts": {
+    "A": "0,30 m",
+    "B": "0,10 m",
+    "C": "0,35 m",
+    "D": "1,00 m",
+    "E": "0,70 m"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é o trim final.",
+    "B": "Errado: é a diferença entre as mudanças.",
+    "C": "Errado: é a média das mudanças.",
+    "D": "Errado: é o trim inicial.",
+    "E": "Correta: 0,40 + 0,30."
+   },
+   "fonte": "Arte Naval v.1, art. 2.90, PDF 119",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-15",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Pela regra de Baistrocchi para navios de guerra de proporções ordinárias, o momento para variar o trim de 1 cm, em metros-toneladas, é quase igual a:",
+   "alts": {
+    "A": "As toneladas por centímetro multiplicadas pela boca.",
+    "B": "O deslocamento dividido pela altura metacêntrica.",
+    "C": "Um décimo do deslocamento em toneladas.",
+    "D": "Um centésimo do deslocamento em toneladas.",
+    "E": "Um centésimo do comprimento entre perpendiculares."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não é a regra.",
+    "B": "Errado: não é a regra.",
+    "C": "Errado: é um centésimo.",
+    "D": "Correta: art. 2.90b.",
+    "E": "Errado: refere-se ao deslocamento."
+   },
+   "fonte": "Arte Naval v.1, art. 2.90b, PDF 120–121",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-16",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "média",
+   "enunciado": "O cálculo aproximado da variação de trim por embarque ou desembarque supõe que os pesos representem menos de:",
+   "alts": {
+    "A": "20% do deslocamento.",
+    "B": "1% do porte útil.",
+    "C": "10% do deslocamento.",
+    "D": "5% do expoente de carga.",
+    "E": "2% do deslocamento."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é 2%.",
+    "B": "Errado: é 2% do deslocamento.",
+    "C": "Errado: é 2%.",
+    "D": "Errado: é 2% do deslocamento.",
+    "E": "Correta: art. 2.90c."
+   },
+   "fonte": "Arte Naval v.1, art. 2.90c, PDF 121",
+   "origem": "inedita",
+   "s": "AN-02.3"
+  },
+  {
+   "id": "N-AN-02.3-17",
+   "unidade": "AN-02",
+   "disc": "AN",
+   "dif": "difícil",
+   "enunciado": "Calados: 8,20 m AV e 8,50 m AR; 20 t/cm; momento para variar 1 cm de trim: 150 mt. Embarca-se um peso de 60 t, 20 m a vante do centro de flutuação (considerado a meia-nau). Os novos calados serão:",
+   "alts": {
+    "A": "8,27 m AV e 8,49 m AR",
+    "B": "8,31 m AV e 8,45 m AR",
+    "C": "8,19 m AV e 8,57 m AR",
+    "D": "8,24 m AV e 8,46 m AR",
+    "E": "8,23 m AV e 8,53 m AR"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: imersão 3 cm; trim varia 8 cm (±4 cm).",
+    "B": "Errado: aplica 8 cm em cada extremidade.",
+    "C": "Errado: sentido do trim invertido.",
+    "D": "Errado: ignora a imersão paralela.",
+    "E": "Errado: ignora a variação de trim."
+   },
+   "fonte": "Arte Naval v.1, art. 2.90c, PDF 121",
+   "origem": "inedita",
+   "s": "AN-02.3"
   }
  ]
 }

@@ -1384,8 +1384,8 @@
    "dif": "média",
    "enunciado": "De acordo com a LESTA, a Inspeção Naval é atividade de cunho:",
    "alts": {
-    "A": "Administrativo, que fiscaliza exclusivamente a arrecadação de taxas e emolumentos portuários e a regularidade dos contratos de afretamento das embarcações.",
-    "B": "Judicial, exercida pelo Tribunal Marítimo, que apura acidentes e fatos da navegação e aplica as sanções previstas em lei às embarcações e aos tripulantes.",
+    "A": "Administrativo, que fiscaliza exclusivamente a arrecadação de taxas e emolumentos portuários, a regularidade dos contratos de afretamento e o registro das embarcações.",
+    "B": "Judicial, exercida pelo Tribunal Marítimo, que apura os acidentes e fatos da navegação e aplica as sanções previstas em lei às embarcações, aos armadores e aos tripulantes.",
     "C": "Administrativo, que fiscaliza o cumprimento da lei, das normas e dos atos internacionais ratificados, quanto à salvaguarda da vida humana, segurança da navegação e prevenção da poluição.",
     "D": "Técnico, eventual ou periódico, que verifica requisitos de normas nacionais e internacionais sobre poluição, segurança e habitabilidade de embarcações e plataformas.",
     "E": "Policial, que fiscaliza crimes ambientais e aduaneiros cometidos por embarcações no mar territorial e nas hidrovias interiores, em apoio à Polícia Federal."
@@ -1684,8 +1684,8 @@
    "dif": "difícil",
    "enunciado": "Pela redação vigente do art. 13, § 2º, a manutenção da habilitação do prático depende:",
    "alts": {
-    "A": "Dos cursos de aperfeiçoamento e de avaliação anual feita pela Antaq, dispensada a frequência mínima de manobras nas zonas de pouco movimento.",
-    "B": "Da frequência mínima de manobras, de novo exame de admissão a cada cinco anos e da filiação a uma entidade de praticagem da respectiva zona.",
+    "A": "Dos cursos de aperfeiçoamento e da avaliação anual feita pela Antaq, dispensada a frequência mínima de manobras nas zonas de praticagem com pouco movimento.",
+    "B": "Da frequência mínima de manobras, de novo exame de admissão a cada cinco anos e da filiação obrigatória a uma entidade de praticagem da respectiva zona.",
     "C": "Da frequência mínima de manobras, dos cursos de aperfeiçoamento determinados pela AM e do cumprimento das recomendações de organismos internacionais reconhecidas pela AM.",
     "D": "Da frequência mínima de manobras e do cumprimento automático de qualquer recomendação internacional, ainda que não reconhecida pela AM.",
     "E": "Somente da frequência mínima de manobras estabelecida pela AM, conforme a redação que não sofreu alteração pela Lei 14.813/2024."
@@ -2034,11 +2034,11 @@
    "dif": "média",
    "enunciado": "Nos termos do art. 34, no caso de infração envolvendo embarcação, respondem solidária e isoladamente:",
    "alts": {
-    "A": "O agente marítimo e o afretador, exclusivamente.",
+    "A": "O agente marítimo, o afretador e o proprietário da carga, apenas.",
     "B": "O armador e a sociedade classificadora da embarcação.",
     "C": "O Comandante e o prático, excluído o autor material.",
     "D": "O proprietário, o armador ou preposto, além do autor material.",
-    "E": "O proprietário da carga e o operador portuário."
+    "E": "O operador portuário, o proprietário da carga e a seguradora do navio."
    },
    "correta": "D",
    "coment": {
@@ -2209,11 +2209,11 @@
    "dif": "difícil",
    "enunciado": "A supervisão dos Agentes da Autoridade Marítima subordinados compete:",
    "alts": {
-    "A": "Ao Diretor-Geral de Navegação.",
+    "A": "Ao Diretor-Geral de Navegação, na área de sua competência normativa.",
     "B": "Ao Comandante de Operações Navais.",
     "C": "Aos Comandantes dos Distritos Navais aos quais estejam subordinados.",
     "D": "Ao Chefe do Estado-Maior da Armada.",
-    "E": "Ao Diretor de Portos e Costas."
+    "E": "Ao Diretor de Portos e Costas, por intermédio das Capitanias dos Portos."
    },
    "correta": "C",
    "coment": {
@@ -2236,9 +2236,9 @@
    "alts": {
     "A": "Propor os responsáveis por atribuições não especificadas na estrutura da AM e dirimir dúvidas sobre as atribuições.",
     "B": "Instaurar procedimentos, lavrar Autos de Infração e aplicar as penalidades da LESTA.",
-    "C": "Estabelecer as zonas de praticagem obrigatória e determinar a tripulação de segurança das embarcações.",
+    "C": "Estabelecer as zonas de praticagem obrigatória, especificar as dispensas e determinar a tripulação de segurança.",
     "D": "Julgar em última instância os recursos sobre multas relativas à segurança da navegação.",
-    "E": "Determinar a elaboração do Plano Cartográfico Náutico Brasileiro e dos Avisos aos Navegantes."
+    "E": "Determinar a elaboração do Plano Cartográfico Náutico Brasileiro, das cartas náuticas e dos Avisos aos Navegantes."
    },
    "correta": "A",
    "coment": {
@@ -2261,9 +2261,9 @@
    "alts": {
     "A": "O Comandante em Chefe da Esquadra e os Comandantes dos Distritos Navais.",
     "B": "O Comandante de Operações Navais e o Diretor-Geral de Navegação.",
-    "C": "O Diretor de Portos e Costas, o Diretor de Hidrografia e Navegação e os Comandantes dos Distritos Navais.",
+    "C": "O Diretor de Portos e Costas, o Diretor de Hidrografia e Navegação e os Comandantes dos Distritos Navais com jurisdição sobre portos.",
     "D": "O Diretor-Geral de Navegação, o Diretor de Portos e Costas e o Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
-    "E": "O Chefe do Estado-Maior da Armada, o Diretor de Portos e Costas e os Capitães dos Portos."
+    "E": "O Chefe do Estado-Maior da Armada, o Diretor de Portos e Costas, o Comandante de Operações Navais e os Capitães dos Portos."
    },
    "correta": "D",
    "coment": {
@@ -2309,10 +2309,10 @@
    "dif": "difícil",
    "enunciado": "Fornecer orientações aos navios de bandeira brasileira ou afretados por empresas brasileiras, com relação à sua proteção, compete ao:",
    "alts": {
-    "A": "Diretor de Portos e Costas.",
+    "A": "Diretor de Portos e Costas, na qualidade de Representante para o meio ambiente.",
     "B": "Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
     "C": "Diretor-Geral de Navegação.",
-    "D": "Comandante do Distrito Naval.",
+    "D": "Comandante do Distrito Naval da área em que o navio se encontrar navegando.",
     "E": "Comandante de Operações Navais."
    },
    "correta": "B",
@@ -2360,10 +2360,10 @@
    "enunciado": "São Representantes da AM para a segurança da navegação:",
    "alts": {
     "A": "O Diretor de Portos e Costas, o Diretor de Hidrografia e Navegação e os Comandantes dos Distritos Navais.",
-    "B": "O Comandante de Operações Navais, o Diretor de Hidrografia e Navegação e o CEMA.",
+    "B": "O Comandante de Operações Navais, o Diretor de Hidrografia e Navegação e o Chefe do Estado-Maior da Armada.",
     "C": "O Diretor-Geral de Navegação e o Comandante de Operações Navais.",
     "D": "Somente o Diretor de Portos e Costas e os Comandantes dos Distritos Navais.",
-    "E": "O Diretor de Portos e Costas, o Diretor-Geral de Navegação e os Capitães dos Portos."
+    "E": "O Diretor de Portos e Costas, o Diretor-Geral de Navegação e os Capitães dos Portos das áreas de jurisdição."
    },
    "correta": "A",
    "coment": {
@@ -2510,9 +2510,9 @@
    "enunciado": "O Representante da AM para a Antártica e os Recursos do Mar é:",
    "alts": {
     "A": "O Secretário da Comissão Interministerial para os Recursos do Mar.",
-    "B": "O Diretor de Portos e Costas.",
+    "B": "O Diretor de Portos e Costas, na função de Secretário-Executivo da CCA-IMO.",
     "C": "O Chefe do Estado-Maior da Armada.",
-    "D": "O Diretor de Hidrografia e Navegação.",
+    "D": "O Diretor de Hidrografia e Navegação, na função de coordenador da pesquisa antártica.",
     "E": "O Diretor-Geral de Navegação."
    },
    "correta": "A",

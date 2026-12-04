@@ -3064,7 +3064,7 @@
    "alts": {
     "A": "Navios de guerra, auxiliares navais e outros navios de governo usados só em serviço não comercial, e os que navegam somente nos Grandes Lagos da América do Norte.",
     "B": "Navios de pesca de qualquer porte e os navios de carga com menos de 500 de arqueação bruta que não realizem viagens internacionais.",
-    "C": "Navios que operam exclusivamente em águas interiores às linhas de base e as unidades rígidas compostas de empurrador e embarcação empurrada.",
+    "C": "Navios que operam exclusivamente em águas interiores às linhas de base e as unidades rígidas compostas de empurrador e embarcação empurrada projetadas como conjunto integrado.",
     "D": "Navios de passageiros em viagens curtas e navios de carga com menos de 150 de arqueação bruta em qualquer tipo de viagem.",
     "E": "Navios sem propulsão mecânica e plataformas móveis de perfuração, quando rebocados em viagens internacionais."
    },
@@ -3413,7 +3413,7 @@
    "enunciado": "Assinale a opção que apresenta somente itens exigidos de TODOS os navios, independentemente do porte (Regulation 19.2.1).",
    "alts": {
     "A": "Agulha magnética padrão, AIS, VDR e receptor de navegação por satélite ou terrestre.",
-    "B": "Agulha magnética padrão, ecobatímetro, cartas e publicações náuticas e receptor de navegação por satélite ou terrestre.",
+    "B": "Agulha magnética padrão, ecobatímetro, cartas e publicações náuticas e receptor de navegação por satélite ou de radionavegação terrestre, com atualização automática.",
     "C": "Agulha giroscópica, meios para tomar marcações em 360°, cartas e publicações náuticas e radar de 9 GHz.",
     "D": "Agulha magnética padrão, agulha magnética sobressalente, lâmpada de sinalização diurna e cartas náuticas.",
     "E": "Agulha magnética padrão, meios para tomar marcações em 360°, cartas e publicações náuticas e receptor de navegação por satélite ou terrestre."
@@ -3465,8 +3465,8 @@
     "A": "Segundo radar de 9 GHz, controle automático de rumo, indicadores de leme e VDR.",
     "B": "Repetidora da giroscópica, auxílio de acompanhamento automático, LRIT e BNWAS.",
     "C": "Ecobatímetro, radar de 9 GHz, auxílio de plotagem eletrônica e medidor de velocidade e distância na água.",
-    "D": "Ecobatímetro, radar de 3 GHz, ECDIS e medidor de velocidade e distância no fundo.",
-    "E": "Agulha giroscópica, radar de 3 GHz, ARPA para 20 alvos e indicador de razão de guinada."
+    "D": "Ecobatímetro, radar de 3 GHz, sistema de cartas eletrônicas ECDIS e medidor de velocidade e distância sobre o fundo.",
+    "E": "Agulha giroscópica, radar de 3 GHz, auxílio ARPA para pelo menos 20 alvos e indicador de razão de guinada."
    },
    "correta": "C",
    "coment": {
@@ -3612,10 +3612,10 @@
    "dif": "difícil",
    "enunciado": "As informações transmitidas automaticamente pelo LRIT são:",
    "alts": {
-    "A": "Identidade do navio, rumo, velocidade e condição de navegação.",
+    "A": "Identidade do navio, rumo, velocidade sobre o fundo e condição de navegação no momento.",
     "B": "Posição, rumo, ângulo de leme e rotação do hélice.",
     "C": "Identidade do navio, posição (latitude e longitude) e data e hora da posição.",
-    "D": "Posição, porto de destino, tipo de carga e número de tripulantes.",
+    "D": "Posição do navio, porto de destino, tipo de carga transportada e número de pessoas a bordo.",
     "E": "Identidade do navio, calado, carga perigosa e rota planejada."
    },
    "correta": "C",
@@ -3639,8 +3639,8 @@
    "alts": {
     "A": "Comunicar o VTS mais próximo, que assume a transmissão dos dados.",
     "B": "Manter o AIS desligado pelo mesmo período e registrar no plano de viagem.",
-    "C": "Pedir autorização prévia à Organização e aguardar a resposta antes de desligar.",
-    "D": "Informar apenas a companhia no próximo porto, sem necessidade de registro a bordo.",
+    "C": "Pedir autorização prévia à Organização, por intermédio da companhia, e aguardar a resposta antes de desligar o equipamento.",
+    "D": "Informar apenas a companhia no próximo porto de escala, sem necessidade de registrar a ocorrência ou o período a bordo.",
     "E": "Informar a Administração sem demora e registrar as razões e o período no registro de atividades de navegação."
    },
    "correta": "E",
@@ -3788,8 +3788,8 @@
    "enunciado": "A armação dos arranjos de transferência e o embarque do prático devem ser supervisionados por:",
    "alts": {
     "A": "O chefe de máquinas, quando houver içador mecânico de prático em uso.",
-    "B": "Um marinheiro experiente sem necessidade de comunicação, que aguarda o prático no passadiço.",
-    "C": "O comandante pessoalmente, que não pode delegar a supervisão a nenhum oficial.",
+    "B": "Um marinheiro experiente, sem necessidade de meios de comunicação, que depois aguarda e recepciona o prático somente no passadiço.",
+    "C": "O comandante pessoalmente, que não pode delegar a supervisão a oficial algum e deve ele próprio escoltar o prático até o passadiço.",
     "D": "O agente marítimo, embarcado na lancha, por meio de rádio com o convés.",
     "E": "Um oficial responsável com meios de comunicação com o passadiço, que também providencia a escolta do prático por rota segura."
    },
@@ -3838,10 +3838,10 @@
    "enunciado": "No arranjo combinado, a escada de portaló deve:",
    "alts": {
     "A": "Ficar transversal ao navio, e a escada de prático ser fixada cerca de 3 m acima da plataforma inferior.",
-    "B": "Ficar voltada para vante, e a escada de prático ser fixada ao costado cerca de 1,5 m abaixo da plataforma inferior.",
+    "B": "Ficar voltada para vante, e a escada de prático e os cabos de mão ser fixados ao costado cerca de 1,5 m abaixo da plataforma inferior.",
     "C": "Ficar voltada para ré, e a escada de prático e os cabos de mão ser fixados ao costado cerca de 1,5 m acima da plataforma inferior.",
     "D": "Ficar voltada para vante, e os cabos de mão ser dispensados quando houver alçapão na plataforma.",
-    "E": "Ficar voltada para ré, e a escada de prático ser fixada somente no convés, sem prender ao costado."
+    "E": "Ficar voltada para ré, e a escada de prático e os cabos de mão ser fixados somente no convés do navio, sem qualquer fixação no costado."
    },
    "correta": "C",
    "coment": {
@@ -3887,9 +3887,9 @@
    "dif": "média",
    "enunciado": "O equipamento associado que deve estar à mão na transferência de pessoas inclui:",
    "alts": {
-    "A": "Dois cabos de mão de 28 a 32 mm, rede de resgate e rádio VHF portátil para o marinheiro.",
+    "A": "Dois cabos de mão de 28 a 32 mm, sempre passados mesmo sem pedido do prático, rede de resgate e rádio VHF portátil para o marinheiro.",
     "B": "Dois cabos de mão de qualquer diâmetro, boia sem facho e croque de abordagem.",
-    "C": "Dois cabos de mão de 18 a 22 mm, balsa salva-vidas pronta para lançamento e pistola lança-retinida.",
+    "C": "Dois cabos de mão de 18 a 22 mm, passados permanentemente pela borda, balsa salva-vidas pronta para lançamento e pistola lança-retinida.",
     "D": "Um cabo de mão de 40 mm, colete salva-vidas para o prático e boia com sinal fumígeno.",
     "E": "Dois cabos de mão de 28 a 32 mm, se exigidos pelo prático, boia salva-vidas com facho de acendimento automático e retinida."
    },
@@ -3987,8 +3987,8 @@
    "dif": "difícil",
    "enunciado": "O relatório diário à companhia é exigido de navios:",
    "alts": {
-    "A": "De qualquer porte em viagens internacionais de mais de 72 horas, contendo apenas a posição ao meio-dia.",
-    "B": "De 500 AB ou mais em viagens de cabotagem de mais de 12 horas, contendo posição e previsão de chegada.",
+    "A": "De qualquer porte em viagens internacionais de mais de 72 horas, contendo apenas a posição ao meio-dia e a previsão de chegada ao próximo porto.",
+    "B": "De 500 AB ou mais em viagens de cabotagem de mais de 12 horas, contendo posição, previsão de chegada, consumo de combustível e carga a bordo.",
     "C": "De 500 AB ou mais em viagens internacionais de mais de 48 horas, contendo posição, rumo e velocidade e condições que afetem a viagem.",
     "D": "De 300 AB ou mais em qualquer viagem de mais de 24 horas, contendo posição, consumo e carga a bordo.",
     "E": "De passageiros de qualquer porte em viagens de mais de 48 horas, contendo o número de pessoas a bordo."
@@ -4013,7 +4013,7 @@
    "enunciado": "Após informar um ciclone tropical, é desejável que o comandante transmita novas observações:",
    "alts": {
     "A": "De hora em hora, se praticável, e em intervalos não superiores a 3 horas enquanto sob influência da tempestade.",
-    "B": "A cada 6 horas, se praticável, e em intervalos não superiores a 12 horas até a chegada ao porto.",
+    "B": "A cada 6 horas, se praticável, e em intervalos não superiores a 12 horas, até que o navio chegue ao porto de destino ou de arribada.",
     "C": "Apenas quando a pressão barométrica cair mais de 10 hPa em relação à primeira.",
     "D": "Uma única vez ao dia, no horário sinótico principal, enquanto durar o ciclone.",
     "E": "De 30 em 30 minutos, obrigatoriamente, até que a estação costeira dispense."
@@ -4088,9 +4088,9 @@
    "enunciado": "O plano de viagem (voyage plan) deve identificar uma rota que, EXCETO:",
    "alts": {
     "A": "Antecipe os perigos à navegação conhecidos e o mau tempo.",
-    "B": "Leve em conta os sistemas de roteamento pertinentes.",
+    "B": "Leve em conta quaisquer sistemas de roteamento de navios que sejam pertinentes à viagem.",
     "C": "Minimize o consumo de combustível, ainda que reduza a margem de manobra disponível.",
-    "D": "Garanta espaço de mar suficiente para a passagem segura.",
+    "D": "Garanta espaço de mar suficiente para a passagem segura do navio durante toda a viagem planejada.",
     "E": "Considere as medidas de proteção do meio ambiente marinho."
    },
    "correta": "C",
@@ -4104,6 +4104,881 @@
    "fonte": "SOLAS Cap. V, Reg. 34.1 e 34.2, PDF 239",
    "origem": "inedita",
    "s": "NAR-01.2"
+  },
+  {
+   "id": "N-NAR-02.1-01",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Em águas confinadas, a quarta dimensão de folga que o navio deve ter, além de longitudinal, de través e sob a quilha, é:",
+   "alts": {
+    "A": "Swinging clearance, ligada ao diâmetro da bacia de evolução.",
+    "B": "Headroom clearance, ligada ao calado aéreo sob pontes e guindastes.",
+    "C": "Stopping clearance, ligada à distância de parada com máquina atrás.",
+    "D": "Berthing clearance, ligada ao comprimento disponível no berço.",
+    "E": "Towing clearance, ligada ao espaço para os rebocadores."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a quarta dimensão.",
+    "B": "Correta: Increased degree of restrictions.",
+    "C": "Errado: não é a quarta dimensão.",
+    "D": "Errado: não é a quarta dimensão.",
+    "E": "Errado: não é a quarta dimensão."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 65–66",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-02",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Dentro dos limites do porto, segundo Nayak, o elemento geralmente mais restritivo é:",
+   "alts": {
+    "A": "Athwartship clearance, medida pelo set e drift do navio.",
+    "B": "Longitudinal clearance, medida pela distância de parada.",
+    "C": "Longitudinal clearance, medida pela velocidade no fundo do GPS.",
+    "D": "Under keel clearance, medida apenas pela maré prevista.",
+    "E": "Headroom clearance, medida pelo calado aéreo sob as pontes."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: texto da seção.",
+    "B": "Errado: costuma ficar relativamente aberta.",
+    "C": "Errado: costuma ficar relativamente aberta.",
+    "D": "Errado: não é apontada como a mais restritiva no porto.",
+    "E": "Errado: restrita sobretudo sob pontes e no berço."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 66",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-03",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Assinale a opção que NÃO está relacionada entre os efeitos de águas rasas sobre a manobra.",
+   "alts": {
+    "A": "Squat e canal effect.",
+    "B": "Sluggishness e dificuldade de governo.",
+    "C": "Smelling the ground.",
+    "D": "Bank effects, como bow cushion e bank suction.",
+    "E": "Increase of turning and stopping ability."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: consta.",
+    "B": "Errado: consta.",
+    "C": "Errado: consta.",
+    "D": "Errado: consta.",
+    "E": "Correta: as capacidades de giro e parada diminuem."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 66–67",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-04",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre correntes e vento em águas confinadas, é correto afirmar:",
+   "alts": {
+    "A": "O vento é sempre mais imprevisível que a corrente, que segue exatamente as tábuas de maré.",
+    "B": "A chuva na foz dos rios não altera as correntes, que dependem apenas da maré astronômica.",
+    "C": "O padrão local de vento é igual em todos os portos e dispensa registro pelos práticos.",
+    "D": "A direção e a velocidade das correntes são relativamente imprevisíveis em comparação com o vento.",
+    "E": "A corrente tem o mesmo efeito em águas abertas e confinadas, podendo ser desprezada em rios."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: o contrário.",
+    "B": "Errado: a chuva é um dos fatores.",
+    "C": "Errado: recomenda-se registrar.",
+    "D": "Correta: item 6.",
+    "E": "Errado: é mais importante em águas confinadas."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 67",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-05",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Segundo Nayak, os portos são normalmente dragados para os maiores navios esperados com uma folga abaixo da quilha de:",
+   "alts": {
+    "A": "3 a 4 metros.",
+    "B": "5 a 6 metros.",
+    "C": "1 a 2 metros.",
+    "D": "0,2 a 0,5 metro.",
+    "E": "20% a 30% do calado."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: o texto cita 1 a 2 m.",
+    "B": "Errado: o texto cita 1 a 2 m.",
+    "C": "Correta: item 8.",
+    "D": "Errado: o texto cita 1 a 2 m.",
+    "E": "Errado: a razão é de 5 a 10%."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 68",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-06",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre os Abort Points, assinale a afirmativa correta.",
+   "alts": {
+    "A": "Dispensam marcação na carta, pois são decididos durante a manobra pelo prático.",
+    "B": "Depois deles a passagem ainda deve ser abortada sempre que houver desconforto do comandante ou do prático.",
+    "C": "São os pontos marcados na derrota em que o navio pode largar o ferro em emergência para ganhar algum tempo.",
+    "D": "Depois deles o navio não consegue mudar ou reverter o rumo para águas abertas sem ajuda externa.",
+    "E": "São os pontos a partir dos quais o comandante pode dispensar o prático e voltar."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: devem ser bem marcados.",
+    "B": "Errado: depois deles segue-se, administrando os riscos.",
+    "C": "Errado: são os contingency anchorages.",
+    "D": "Correta: item 2.",
+    "E": "Errado: não é a definição."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 69",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-07",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Por que Nayak recomenda navegar em velocidade menor, mantendo reserva de máquina?",
+   "alts": {
+    "A": "Para que a máquina atrás possa ser usada sem qualquer guinada do navio.",
+    "B": "Para reduzir o consumo de combustível e evitar que o motor principal atinja a rotação crítica durante a travessia do canal.",
+    "C": "Para eliminar o squat, que desaparece em velocidades abaixo de quatro nós.",
+    "D": "Para que o auxílio de rebocadores possa ser dispensado com segurança em qualquer condição de tempo reinante no porto.",
+    "E": "Para poder dar uma ordem de máquina maior e obter efeito imediato de leme se o navio perder o governo."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a razão dada.",
+    "B": "Errado: não é a razão dada.",
+    "C": "Errado: não é o que o item afirma.",
+    "D": "Errado: com mau tempo é preciso rebocador.",
+    "E": "Correta: item 3."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 69–70",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-08",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Quanto à relação entre informações visuais e eletrônicas dentro do porto:",
+   "alts": {
+    "A": "As visuais têm atraso crítico, por dependerem da percepção do prático sobre objetos fixos.",
+    "B": "As visuais são o melhor auxílio; as eletrônicas, com atraso, servem para comparar e verificar o erro.",
+    "C": "As duas têm o mesmo atraso, e basta escolher uma delas como fonte única.",
+    "D": "As eletrônicas dispensam verificação cruzada em portos bem desenvolvidos.",
+    "E": "As eletrônicas são o melhor auxílio; as visuais servem apenas como reserva em caso de falha."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: o atraso crítico é do eletrônico.",
+    "B": "Correta: itens 4 e 5.",
+    "C": "Errado: deve haver verificação cruzada.",
+    "D": "Errado: não dispensam.",
+    "E": "Errado: o contrário."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 70",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-09",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Na falta de diretrizes locais, a potência total de rebocadores (em toneladas), para vento de 10 m/s, pode ser estimada por:",
+   "alts": {
+    "A": "0,060 × DWT elevado a 0,75, com 75 HP equivalendo a 1 tonelada.",
+    "B": "0,075 × DWT elevado a 1,6, com 100 HP equivalendo a 1 tonelada.",
+    "C": "0,075 × DWT elevado a 0,6, com 100 HP equivalendo a 1 tonelada.",
+    "D": "0,75 × DWT elevado a 0,6, com 10 HP equivalendo a 1 tonelada.",
+    "E": "0,075 × arqueação bruta elevada a 0,6, com 1.000 HP por tonelada."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: valores trocados.",
+    "B": "Errado: expoente incorreto.",
+    "C": "Correta: item 2.",
+    "D": "Errado: coeficiente e equivalência incorretos.",
+    "E": "Errado: usa DWT e 100 HP."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 72",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-10",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Ao navegar em canal sem rebocadores sob vento, o prático deve saber se consegue manter o rumo com ângulo máximo de leme de:",
+   "alts": {
+    "A": "30 graus",
+    "B": "45 graus",
+    "C": "15 graus",
+    "D": "20 graus",
+    "E": "35 graus"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: item 4.",
+    "B": "Errado: o critério é 30°.",
+    "C": "Errado: o critério é 30°.",
+    "D": "Errado: o critério é 30°.",
+    "E": "Errado: o critério é 30°."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 72",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-11",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Segundo a análise apresentada, com o navio a 4 nós dentro do porto, não se mantém o rumo, mesmo com 30° de leme, com vento de:",
+   "alts": {
+    "A": "10 nós, em ângulo relativo de 150° a 180°.",
+    "B": "16 nós, em ângulo relativo de 45° a 135°.",
+    "C": "8 nós, em ângulo relativo de 0° a 30°.",
+    "D": "12 nós, em qualquer ângulo relativo.",
+    "E": "30 nós, apenas em ângulo relativo de 90°."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: valores incorretos.",
+    "B": "Correta: texto após a Fig. 5.6.",
+    "C": "Errado: valores incorretos.",
+    "D": "Errado: valores incorretos.",
+    "E": "Errado: valores incorretos."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 74",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-12",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Entre os valores de UKC/d sugeridos pelo ICORELS, o correspondente a áreas de manobra e atracação abrigadas é cerca de:",
+   "alts": {
+    "A": "0,02",
+    "B": "0,20",
+    "C": "0,15",
+    "D": "0,07",
+    "E": "0,10"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não consta.",
+    "B": "Errado: mar aberto com forte ondulação.",
+    "C": "Errado: áreas de espera e canal exposto.",
+    "D": "Correta: lista do ICORELS.",
+    "E": "Errado: canal menos exposto."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 75",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-13",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Associe a área ao UKC/d sugerido e assinale a sequência:\n1) 0,20   2) 0,15   3) 0,10\n( ) Canal menos exposto à ondulação.\n( ) Mar aberto exposto a forte ondulação de popa ou alheta, com velocidade alta.\n( ) Áreas de espera expostas a ondulação forte e longa.",
+   "alts": {
+    "A": "3 – 2 – 1",
+    "B": "2 – 1 – 3",
+    "C": "2 – 3 – 1",
+    "D": "1 – 3 – 2",
+    "E": "3 – 1 – 2"
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: associação incorreta.",
+    "B": "Errado: associação incorreta.",
+    "C": "Errado: associação incorreta.",
+    "D": "Errado: associação incorreta.",
+    "E": "Correta: lista do ICORELS."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 75",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-14",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "No exemplo de Nayak (LOA 300 m, calado 17,00 m, afundamento de 0,2% do LOA, squat de 0,35 m, margem de carta 0,3 m, UKC de 15%), a profundidade mínima requerida é de aproximadamente:",
+   "alts": {
+    "A": "20,25 m",
+    "B": "19,64 m",
+    "C": "20,94 m",
+    "D": "21,55 m",
+    "E": "18,25 m"
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: faltam parcelas.",
+    "B": "Errado: omite o UKC de 15% corretamente calculado.",
+    "C": "Correta: 17,95 + 0,30 + 2,69.",
+    "D": "Errado: não corresponde à soma.",
+    "E": "Errado: considera só calado, afundamento e squat com margem."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 75",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-15",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Quanto ao alinhamento antes de entrar no canal, Nayak recomenda que o navio:",
+   "alts": {
+    "A": "Se alinhe à linha de centro antes de uma distância de 4 a 5 comprimentos.",
+    "B": "Se alinhe à boia verde antes de uma distância de 1 a 2 comprimentos.",
+    "C": "Se alinhe à linha de centro somente após passar o primeiro par de boias.",
+    "D": "Entre no canal em ângulo reto e corrija o rumo já dentro dele.",
+    "E": "Se alinhe a cerca de 10 comprimentos, sem aumentar a velocidade depois."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: item a.",
+    "B": "Errado: é à linha de centro, 4L–5L.",
+    "C": "Errado: o alinhamento é prévio.",
+    "D": "Errado: o ângulo deve ser agudo.",
+    "E": "Errado: o texto cita 4L–5L e permite aumentar."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 76–77",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-16",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A Channel Entry Management Area (CEMA) é:",
+   "alts": {
+    "A": "A área de embarque do prático, onde ocorre a troca de informações com o comandante.",
+    "B": "A área da bacia de evolução onde o navio perde o seguimento e é girado, com auxílio de rebocadores, antes de se aproximar do berço.",
+    "C": "A área próxima à entrada do canal onde se determina o erro por forças externas e limitações do navio e se corrige o rumo.",
+    "D": "O fundeadouro de contingência marcado na derrota para ganhar tempo em emergência.",
+    "E": "A zona junto às margens do canal em que a profundidade não é mantida regularmente pela dragagem, devido ao assoreamento do fundo."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: é o pilot boarding point.",
+    "B": "Errado: não é a CEMA.",
+    "C": "Correta: definição.",
+    "D": "Errado: é contingency anchorage.",
+    "E": "Errado: é a blue margin."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 77–78",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-17",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "A forma preferida de entrar no canal inclui, na aproximação final, entrar em ângulo agudo de no máximo:",
+   "alts": {
+    "A": "5 a 15 graus",
+    "B": "20 a 30 graus",
+    "C": "80 a 90 graus",
+    "D": "30 a 40 graus",
+    "E": "45 a 60 graus"
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: lista da CEMA.",
+    "B": "Errado: o máximo é 5–15°.",
+    "C": "Errado: é a aproximação ao longe.",
+    "D": "Errado: é o aspecto das boias a 2–5 amarras.",
+    "E": "Errado: o máximo é 5–15°."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 78",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.1-18",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Sob vento forte ou corrente de superfície, a visão das boias do canal pode enganar porque:",
+   "alts": {
+    "A": "As luzes das boias mudam de cor, e o navegante inverte os bordos do canal.",
+    "B": "As boias se deslocam de 20 a 30 m para o lado, e o canal parece ter se deslocado.",
+    "C": "As boias afundam parcialmente, e o canal parece mais distante da proa.",
+    "D": "O canal dragado se desloca com a corrente, enquanto as boias ficam fixas.",
+    "E": "As boias se aproximam entre si, e o canal parece mais largo do que o dragado."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é a causa.",
+    "B": "Correta: Skewed view.",
+    "C": "Errado: não é a causa.",
+    "D": "Errado: o contrário.",
+    "E": "Errado: ambas se deslocam para o mesmo lado."
+   },
+   "fonte": "Nayak, Entering Pilotage Waters, PDF 79–80",
+   "origem": "inedita",
+   "s": "NAR-02.1"
+  },
+  {
+   "id": "N-NAR-02.2-01",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A “blue margin” é a zona:",
+   "alts": {
+    "A": "Externa ao canal, reservada ao tráfego de embarcações miúdas.",
+    "B": "De entrada do canal onde se corrige o abatimento antes de alinhar.",
+    "C": "Segura do canal, em cada bordo, dentro da qual a proa e a popa do navio podem ser posicionadas durante a travessia.",
+    "D": "Central do canal onde se espera a máxima profundidade e o menor erro lateral.",
+    "E": "Junto a cada borda do canal onde a profundidade não é mantida regularmente pela dragagem."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: não é a definição.",
+    "B": "Errado: é a CEMA.",
+    "C": "Errado: é a white margin.",
+    "D": "Errado: não é a blue margin.",
+    "E": "Correta: item a."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 81",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-02",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "A white margin é calculada por:",
+   "alts": {
+    "A": "½ (largura do canal − blue margin − comprimento do navio)",
+    "B": "2 × (largura do canal − blue margin − largura do navio)",
+    "C": "½ (largura do canal + 2 × blue margin − largura do navio)",
+    "D": "½ (largura do canal − 2 × blue margin − largura do navio)",
+    "E": "largura do canal − 2 × blue margin − largura do navio"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: usa 2 BM e a largura.",
+    "B": "Errado: fórmula incorreta.",
+    "C": "Errado: as margens são subtraídas.",
+    "D": "Correta: fórmula do item b.",
+    "E": "Errado: falta dividir por 2."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 82",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-03",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Canal de 150 m, navio com LOA de 300 m e boca de 50 m, blue margin de 20 m em cada lado. A white margin em cada bordo, com o navio no centro, é:",
+   "alts": {
+    "A": "40 m",
+    "B": "50 m",
+    "C": "60 m",
+    "D": "30 m",
+    "E": "20 m"
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: não corresponde à fórmula.",
+    "B": "Errado: não corresponde à fórmula.",
+    "C": "Errado: falta dividir por 2.",
+    "D": "Correta: (150 − 40 − 50)/2.",
+    "E": "Errado: não corresponde à fórmula."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 93–94",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-04",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "No mesmo exemplo (white margin de 30 m e LOA de 300 m), o set tolerável a partir da linha de centro é aproximadamente:",
+   "alts": {
+    "A": "17,0°",
+    "B": "5,7°",
+    "C": "8,5°",
+    "D": "11,3°",
+    "E": "3,8°"
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não corresponde.",
+    "B": "Correta: tan⁻¹(30/300).",
+    "C": "Errado: não corresponde.",
+    "D": "Errado: é o valor máximo de emergência do exemplo.",
+    "E": "Errado: não corresponde."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 93–94",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-05",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Para Nayak, o “Dash” corresponde a:",
+   "alts": {
+    "A": "Dash = distância lateral em metros entre o passadiço e a linha de centro.",
+    "B": "Dash = COG ± declinação magnética ± desvio da agulha, obtido com o passadiço sobre a linha de centro do canal.",
+    "C": "Dash = velocidade na água ± componente longitudinal da corrente, expressa em nós ao longo do eixo do canal.",
+    "D": "Dash = ângulo de leme necessário para anular o momento do vento sobre o casco.",
+    "E": "Dash = Set ± Leeway ± erro da giro, ou a diferença entre a proa estabilizada e o COG correspondente."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: é o cross track.",
+    "B": "Errado: não é a definição.",
+    "C": "Errado: é medido em graus.",
+    "D": "Errado: não é a definição.",
+    "E": "Correta: definição."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 83",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-06",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Com tempo vindo de bombordo, o navio abate para boreste. Para manter COG paralelo à linha de centro, deve:",
+   "alts": {
+    "A": "Governar numa proa maior que a direção geral do canal.",
+    "B": "Posicionar o passadiço na linha de centro com proa igual ao COG.",
+    "C": "Governar numa proa menor que a direção geral do canal.",
+    "D": "Governar numa proa 90° para barlavento até voltar ao centro.",
+    "E": "Governar exatamente na direção geral do canal e aumentar a velocidade."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: é o caso de tempo por boreste.",
+    "B": "Errado: só com efeito desprezível.",
+    "C": "Correta: scenario-2.",
+    "D": "Errado: não é a regra.",
+    "E": "Errado: há abatimento a compensar."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 84",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-07",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Aproando um canal por luzes de alinhamento, o navegante vê a luz inferior à DIREITA da superior. Isso indica que o navio está:",
+   "alts": {
+    "A": "Fora da linha de centro, no lado de bombordo do canal.",
+    "B": "Exatamente na linha de centro, com a proa para bombordo.",
+    "C": "Em qualquer lado, pois a posição relativa depende apenas da proa.",
+    "D": "Fora da linha de centro, no lado de boreste do canal.",
+    "E": "Exatamente na linha de centro, com a proa para boreste."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: scenario-1.",
+    "B": "Errado: posição não depende da proa.",
+    "C": "Errado: a posição não se confunde com a proa.",
+    "D": "Errado: nesse caso a inferior aparece à esquerda.",
+    "E": "Errado: no centro, ficam na vertical."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 85",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-08",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Pela relação X = (d + L) × A / 57,3, para um afastamento lateral fixo, o ângulo A entre as luzes de alinhamento:",
+   "alts": {
+    "A": "Permanece constante em qualquer distância, pois depende só do afastamento.",
+    "B": "Varia com a proa do navio, e não com a distância às luzes.",
+    "C": "Aumenta somente quando a distância entre as duas luzes é reduzida a zero.",
+    "D": "Aumenta à medida que diminui a distância do navio à extremidade interna do canal.",
+    "E": "Diminui à medida que diminui a distância do navio à extremidade interna do canal."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: depende da distância.",
+    "B": "Errado: não depende da proa.",
+    "C": "Errado: não é a relação.",
+    "D": "Correta: texto.",
+    "E": "Errado: o contrário."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 86–87",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-09",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "A principal limitação das luzes de alinhamento é:",
+   "alts": {
+    "A": "Deslocarem-se com o vento como as boias.",
+    "B": "Dependerem do funcionamento do GPS do navio.",
+    "C": "Tornarem-se inúteis em visibilidade restrita.",
+    "D": "Exigirem a medição exata do ângulo com o sextante.",
+    "E": "Só poderem ser usadas durante o período noturno."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: são fixas.",
+    "B": "Errado: são visuais.",
+    "C": "Correta: Limitations.",
+    "D": "Errado: o ângulo é estimado.",
+    "E": "Errado: não é a limitação apontada."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 87",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-10",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Observando as linhas de boias com bom tempo, se a série de boias vermelhas parece mais oblíqua e a verde menos oblíqua, o navio está:",
+   "alts": {
+    "A": "No lado de boreste do canal.",
+    "B": "Exatamente na linha de centro.",
+    "C": "Com erro de giro, e não deslocado lateralmente.",
+    "D": "No lado de bombordo do canal.",
+    "E": "Fora do canal pelo lado da linha vermelha."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: scenario-1.",
+    "B": "Errado: no centro há simetria.",
+    "C": "Errado: a obliquidade indica posição.",
+    "D": "Errado: nesse caso a verde parece mais oblíqua.",
+    "E": "Errado: não é o indicado."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 87",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-11",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre a indexação paralela no canal, Nayak indica:",
+   "alts": {
+    "A": "Qualquer escala, pois a precisão não depende do alcance selecionado.",
+    "B": "Escalas de 0,75 ou 1,5 milha, atentando ao erro de 30 a 40 m quando se usam boias.",
+    "C": "Escalas abaixo de 0,25 milha, somente com plataformas flutuantes como referência.",
+    "D": "Escalas de 6 ou 12 milhas, usando apenas boias, que não têm erro de posição.",
+    "E": "Escalas de 3 ou 6 milhas, com erro desprezível das boias em qualquer tempo."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: o alcance é crucial.",
+    "B": "Correta: seção RADAR.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: boias têm erro.",
+    "E": "Errado: valores incorretos."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 89",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-12",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Nayak admite o ECDIS com GPS para posicionamento no canal:",
+   "alts": {
+    "A": "Para mostrar exatamente a posição da proa e da popa em relação às margens.",
+    "B": "Somente quando houver luzes de setor para validar cada posição.",
+    "C": "Apenas fora dos canais, sendo vedado o seu uso em águas restritas.",
+    "D": "Como fonte principal em qualquer condição, pois a posição corrigida por DGPS já não apresenta erro de localização.",
+    "E": "Como reserva, conhecendo o erro de posição local, especialmente com mau tempo e má visibilidade."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: mostra a posição do passadiço.",
+    "B": "Errado: serve nos dual extremes.",
+    "C": "Errado: não é o texto.",
+    "D": "Errado: sempre há location error.",
+    "E": "Correta: seção ECDIS & GPS."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 89–90",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-13",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Sobre o erro de giro e o Dash, analise:\nI) O prático, ao embarcar, deve confirmar o erro da giro na primeira oportunidade.\nII) A informação do comandante sobre o erro da giro dispensa verificação.\nIII) Na prática, o navegante em canal estreito trabalha com o valor realista do Dash.\nAssinale a opção correta:",
+   "alts": {
+    "A": "Apenas I é verdadeira.",
+    "B": "Apenas II e III são verdadeiras.",
+    "C": "Apenas I e II são verdadeiras.",
+    "D": "Apenas I e III são verdadeiras.",
+    "E": "I, II e III são verdadeiras."
+   },
+   "correta": "D",
+   "coment": {
+    "A": "Errado: III também.",
+    "B": "Errado: II é falsa.",
+    "C": "Errado: II é falsa.",
+    "D": "Correta: II é falsa: muitas vezes está errada.",
+    "E": "Errado: II é falsa."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 90–91",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-14",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "No Method 1 para determinar o erro da giro, o prático:",
+   "alts": {
+    "A": "Compara a marcação radar de uma boia à deriva com a leitura do odômetro.",
+    "B": "Posiciona o navio no alinhamento, aproa às luzes e compara a proa da giro com a marcação do alinhamento.",
+    "C": "Pede à lancha de prático que obtenha o azimute do sol e o compara com o rumo verdadeiro indicado no ECDIS do navio.",
+    "D": "Calcula o set pela tábua de correntes e o subtrai do ângulo de leme.",
+    "E": "Compara o COG fornecido pelo GPS com a proa da agulha magnética enquanto ainda navega fora do canal de aproximação."
+   },
+   "correta": "B",
+   "coment": {
+    "A": "Errado: não é o método.",
+    "B": "Correta: Method-1.",
+    "C": "Errado: não é o método.",
+    "D": "Errado: não é o método.",
+    "E": "Errado: não é o método."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 91–92",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-15",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "Se, durante a travessia, o set se aproxima do máximo tolerável, o navegante deve:",
+   "alts": {
+    "A": "Reduzir o set aumentando a velocidade ou com auxílio externo.",
+    "B": "Largar um ferro imediatamente no eixo do canal.",
+    "C": "Reduzir a velocidade ao mínimo e guinar para sotavento.",
+    "D": "Encostar na blue margin de barlavento para ganhar margem.",
+    "E": "Manter a velocidade e confiar apenas no ECDIS."
+   },
+   "correta": "A",
+   "coment": {
+    "A": "Correta: texto após o exemplo.",
+    "B": "Errado: não é a recomendação.",
+    "C": "Errado: aumenta o efeito do set.",
+    "D": "Errado: a blue margin não é segura.",
+    "E": "Errado: deve agir."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 94",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-16",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "difícil",
+   "enunciado": "No fenômeno “bow kissing the buoys”, o erro típico a evitar é:",
+   "alts": {
+    "A": "Manter o rumo calculado, ainda que a imagem na proa pareça assustadora.",
+    "B": "Considerar que a série de boias de barlavento se deslocou alguns metros para dentro do canal, por efeito do tempo.",
+    "C": "Guinar para longe das boias, aumentando a deriva para sotavento e aproximando a popa dessa margem.",
+    "D": "Lembrar que o canal dragado permanece na posição original.",
+    "E": "Reconhecer que o efeito é mais pronunciado em grandes navios leves."
+   },
+   "correta": "C",
+   "coment": {
+    "A": "Errado: é a conduta dos experientes.",
+    "B": "Errado: é o que de fato ocorre.",
+    "C": "Correta: texto.",
+    "D": "Errado: correto, não é erro.",
+    "E": "Errado: correto, não é erro."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 94–95",
+   "origem": "inedita",
+   "s": "NAR-02.2"
+  },
+  {
+   "id": "N-NAR-02.2-17",
+   "unidade": "NAR-02",
+   "disc": "NAR",
+   "dif": "média",
+   "enunciado": "Assinale a boa prática que NÃO é recomendada para manter o navio em segurança no canal balizado.",
+   "alts": {
+    "A": "Completar o closed loop de comunicação nas ordens de passadiço.",
+    "B": "Confirmar a posição por pelo menos dois meios disponíveis, se possível.",
+    "C": "Chamar rebocadores com antecedência se a deriva for excessiva.",
+    "D": "Manter velocidade suficiente para reduzir o efeito dos fatores externos.",
+    "E": "Adotar os meios eletrônicos como fonte primária e os visuais como reserva."
+   },
+   "correta": "E",
+   "coment": {
+    "A": "Errado: recomendada.",
+    "B": "Errado: recomendada.",
+    "C": "Errado: recomendada.",
+    "D": "Errado: recomendada.",
+    "E": "Correta: o eletrônico é backup do visual."
+   },
+   "fonte": "Nayak, Safe Positioning, PDF 95–96",
+   "origem": "inedita",
+   "s": "NAR-02.2"
   }
  ]
 }
