@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#050E1F">
 
 <script src="shim.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
 <style>
 /* ===== Tema padrão: noite náutica (escuro, neon) ===== */
@@ -344,12 +344,14 @@ label.f{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;fo
 .fchips{display:flex;flex-wrap:wrap;gap:5px}.fchip{font:inherit;font-size:12px;font-family:'JetBrains Mono',ui-monospace,monospace;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink)}
 .fchip.late{border-color:var(--late);color:var(--late)}.fchip.rec{border-color:var(--warn);color:var(--warn)}
 </style>
+<link rel="stylesheet" href="ponte.css">
 </head>
 <body>
 <div class="app">
   <aside class="rail" aria-label="Navegação"><div class="brand"><img src="icons/logo.png" alt="RUMO"></div><div id="railBtns"></div></aside>
   <div class="col">
     <div id="scroller"><main id="main"><div class="loading"><img src="icons/icon-180.png" alt=""><br>Carregando o RUMO…</div></main></div>
+    <section id="rotaView" aria-label="Rota do ano" hidden><canvas id="sea" aria-label="Rota do ano em 3D"></canvas><div id="fb"></div><div class="hud"><h1>Rota 2027</h1><small>Arraste, aproxime com dois dedos e toque.</small></div><div class="zoom"><button id="zi" aria-label="Aproximar">+</button><button id="zo" aria-label="Afastar">−</button><button id="flat">Mapa</button></div><div id="chips"></div><div class="tip" id="tip" aria-live="polite"></div></section>
     <nav class="tabs" id="tabs" aria-label="Abas"></nav>
   </div>
 </div>
@@ -357,6 +359,7 @@ label.f{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:13px;fo
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="ponte.js"></script>
 <script>
 /* =====================================================================
    RUMO v2 — conteúdo: content/plano, content_q/{DISC}, content_fc/{DISC}
@@ -385,7 +388,7 @@ const C={plano:null,edital:null,q:{},fc:{}}; const U={};
 let db=null,uid=null,canEdit=false,downloads=null,sample=null,ready=false,dbOk=false;
 let tab='hoje';
 const ui={dia:null,open:{},filtro:'todos',busca:'',atv:'questoes',qf:{disc:'todas',origem:'todas',status:'todas'},qIdx:0,qSel:null,qDone:false,qStart:Date.now(),motivo:null,qOnly:null,
-  sim:null,fcFlip:false,fcDeck:'todos',fcSeed:0,notaCode:null,calMes:null,semanaAberta:true,concAberta:false,atrAberta:false,gen:{}};
+  sim:null,fcFlip:false,fcDeck:'todos',fcSeed:0,notaCode:null,calMes:null,semanaAberta:false,concAberta:false,atrAberta:false,gen:{}};
 const scroller=()=>document.getElementById('scroller');
 const toTop=()=>scroller().scrollTo(0,0);
 
@@ -576,21 +579,15 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const tic=(k,cls='')=>`<img class="tic ${cls}" src="img/ico/${k}.png" alt="" width="26" height="26">`;
 const ic=(n,extra='')=>`<i data-lucide="${n}" ${extra}></i>`;
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._);toast._=setTimeout(()=>t.classList.remove('on'),2300);}
-const navHTML=()=>TABS.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('');
+const NAV=[['hoje','Hoje','hoje'],['rota','Rota','rota'],['atividades','Atividades','atividades'],['flash','Flashcards','flash'],['mais','Mais','mais']];
+const navHTML=()=>NAV.map(([k,l,i])=>`<button data-tab="${k}" ${tab===k||(k==='mais'&&['assuntos','progresso','oracao'].includes(tab))?'aria-current="page"':''}>${tic(i)}<span>${l}</span></button>`).join('');
 function header(title,sub,extra='',withLogo=false){
   return `<header class="top"><div class="t">${withLogo?`<img class="logo" src="${LOGO}" alt="RUMO">`:''}<div class="sub">${sub}</div><h1>${title}</h1></div>
-  <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button><button class="iconbtn menubtn" data-act="menu" aria-label="Menu" aria-expanded="${ui.menu?'true':'false'}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
-  ${ui.menu?`<div class="menupop" role="menu">${TABS.map(([k,l,i])=>`<button role="menuitem" data-tab="${k}" ${tab===k?'aria-current="page"':''}>${tic(k)}<span>${l}</span></button>`).join('')}</div>`:''}
+  <div class="hbtns">${extra}<button class="iconbtn" data-act="settings" aria-label="Configurações">${ic('settings')}</button></div></header>
   ${dbOk?'':'<div class="note"><b>Sem banco nesta visualização.</b> Abra o RUMO pelo link do claude.ai para salvar e sincronizar.</div>'}`;
 }
 /* navio cargueiro (porta-contêineres), proa para a direita */
-const shipSVG=()=>`<svg width="64" height="34" viewBox="0 0 64 34" aria-hidden="true">
- <path d="M2 21h56l-6 10H8z" fill="#39FF88"/><path d="M2 21h56l-1.2 2H3.1z" fill="#B8FFD6"/>
- <rect x="8" y="7" width="7" height="14" rx="1" fill="#1FD86E"/><rect x="9.5" y="9" width="4" height="2" fill="#03140A"/><rect x="9.5" y="13" width="4" height="2" fill="#03140A"/>
- <rect x="10" y="3" width="3" height="4" fill="#39FF88"/>
- <g fill="#2AF07E" stroke="#03140A" stroke-width=".6"><rect x="17" y="15" width="7" height="6"/><rect x="24" y="15" width="7" height="6"/><rect x="31" y="15" width="7" height="6"/><rect x="38" y="15" width="7" height="6"/><rect x="45" y="15" width="7" height="6"/>
- <rect x="17" y="10" width="7" height="5"/><rect x="24" y="10" width="7" height="5"/><rect x="31" y="10" width="7" height="5"/><rect x="38" y="10" width="7" height="5"/></g>
- <path d="M52 21h6l-3-4h-3z" fill="#39FF88"/></svg>`;
+const shipSVG=()=>`<img src="img/navio.webp" alt="" width="48" height="20">`;
 const waveSVG=(cls,fill,op)=>`<svg class="waves ${cls}" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 Q 25 0 50 8 T 100 8 T 150 8 T 200 8 T 250 8 T 300 8 T 350 8 T 400 8 V 24 H 0 Z" fill="${fill}" opacity="${op}"/></svg>`;
 function voyage(label,p,emptyMsg,extra=''){
   const has=p.total>0,pct=has?Math.min(100,Math.round(100*p.feito/p.total)):0;
@@ -601,7 +598,7 @@ function voyage(label,p,emptyMsg,extra=''){
    <div class="boat ${has?'':'anchored'}" data-pct="${pct}" data-k="${esc(label)}" style="left:${Math.round(BOATX[label]??4)}px">${shipSVG()}</div>${has?'':`<div class="empty">${emptyMsg}</div>`}</div></div>`;
 }
 const BOATX={};
-function placeBoats(){document.querySelectorAll('.river').forEach(r=>{const b=r.querySelector('.boat'),t=r.querySelector('.trail');if(!b)return;const w=r.clientWidth,pct=+b.dataset.pct/100,span=w-4-64-30;
+function placeBoats(){document.querySelectorAll('.river').forEach(r=>{const b=r.querySelector('.boat'),t=r.querySelector('.trail');if(!b)return;const w=r.clientWidth,pct=+b.dataset.pct/100,span=w-4-48-30;
   const x=Math.round(4+pct*span);void b.offsetLeft;if(t)void t.offsetWidth;b.style.left=x+'px';if(t)t.style.width=Math.max(0,x+8)+'px';BOATX[b.dataset.k]=x;});}
 /* guarda a posição VISÍVEL do navio antes de redesenhar, para ele continuar a viagem de onde está */
 function lembraBarcos(){document.querySelectorAll('.river').forEach(r=>{const b=r.querySelector('.boat');if(b)BOATX[b.dataset.k]=b.getBoundingClientRect().left-r.getBoundingClientRect().left;});}
@@ -680,9 +677,16 @@ function viewHoje(){
   const daynav=`<div class="daynav"><button data-act="dia" data-v="-1" aria-label="Dia anterior">${ic('chevron-left')}</button>${dia!==hoje?`<button class="today" data-act="dia" data-v="0">Hoje</button>`:''}<button data-act="dia" data-v="1" aria-label="Próximo dia">${ic('chevron-right')}</button></div>`;
   const hs=horas(daSemana), metaH=settings().horasSemana;
   const tarefaAtual=t.tarefa?all.find(s=>s.id===t.tarefa):null;
+  const itens=propriasTodas;
   return header(dia===hoje?'Hoje':ddmm(dia),label.charAt(0).toUpperCase()+label.slice(1),daynav,true)+`
-  <div class="hoje2"><div class="hl"><div class="grid2">
+  <div class="hoje2"><div class="hl">
    <section class="card hero" aria-label="Progresso">${voyage('Dia',horas(propriasTodas.filter(s=>origem(s)>=dia)),emptyDia)}${voyage(`Semana ${semAtual}${antes?' (adiantando)':''}`,hs,'Sem meta nesta semana')}</section>
+   ${radarHTML(itens,emptyDia)}</div><div class="hr">
+  <div class="sec"><h2>${dia===hoje?'Hoje':'Neste dia'}</h2></div>
+  <div class="list">${proprias.length?proprias.map(linhaSessao).join(''):`<div class="card empty-state">${ic('anchor')}<br>${feitasDia.length?'Tudo do dia concluído.':emptyDia+'.'}</div>`}
+   ${prox?`<button class="adiantar" data-act="puxar" data-id="${esc(prox.id)}">${ic('fast-forward')}<span style="flex:1"><b>Adiantar: ${esc(codigoSess(prox))}</b><br><span style="font-size:12.5px;color:var(--muted)">${esc(titulo(prox))} · sugerida para ${ddmm(prox.data)} · ${hfmt(prox.horas)}</span></span>${ic('plus')}</button>`:''}</div>
+  ${paraRecuperar(recs)}
+  <div class="sec"><h2>Cronômetro</h2></div>
    <section class="card timer" aria-label="Cronômetro">
     <div class="trow"><div style="display:flex;align-items:center;gap:12px">${tic('cronometro','cron')}<div><div class="clock mono" id="clock">${fmtClock(pomo?target-elapsed():elapsed())}</div>
      <div class="tasklabel">${pomo?(t.fase==='descanso'?'Descanso':'Foco')+` · ${settings().pomEstudo}/${settings().pomDescanso} min`:'Cronômetro livre'}${tarefaAtual?` · ${esc(codigoSess(tarefaAtual))}`:''}${outro?' · rodando em outro aparelho':''}</div></div></div>
@@ -693,14 +697,11 @@ function viewHoje(){
      ${paused?`<button class="btn pri block" data-act="tstart">${ic('play')}Continuar</button>`:''}
      ${run||paused?`<button class="btn danger" data-act="tstop">${ic('square')}Finalizar</button>`:''}</div>
     <div class="chips3"><div class="stat"><b>${fmtHM(liquidoDia(hoje))}</b><span>líquido hoje</span></div><div class="stat"><b>${fmtHM(liquidoSemana(hoje))}</b><span>na semana · meta ${metaH} h</span></div><div class="stat"><b>${due}</b><span>cartões hoje</span></div></div>
-   </section></div></div><div class="hr">
-  <div class="sec" style="margin-top:6px"><h2>${dia===hoje?'Hoje':'Neste dia'}</h2></div>
-  <div class="list">${proprias.length?proprias.map(taskCard).join(''):`<div class="card empty-state">${ic('anchor')}<br>${feitasDia.length?'Tudo do dia concluído.':emptyDia+'.'}</div>`}
-   ${prox?`<button class="adiantar" data-act="puxar" data-id="${esc(prox.id)}">${ic('fast-forward')}<span style="flex:1"><b>Adiantar: ${esc(codigoSess(prox))}</b><br><span style="font-size:12.5px;color:var(--muted)">${esc(titulo(prox))} · sugerida para ${ddmm(prox.data)} · ${hfmt(prox.horas)}</span></span>${ic('plus')}</button>`:''}</div>
+   </section>
   ${late.length?`<div class="sec"><h2 style="color:var(--late)">Atrasadas (${late.length}) · ${hfmt(horas(late).total-horas(late).feito)}</h2><span class="secbtns"><button class="act" data-act="togatr">${ui.atrAberta?'Recolher':'Ver lista'}</button><button class="act" data-act="redist">Redistribuir</button></span></div>${ui.atrAberta?`<div class="list">${late.map(taskCard).join('')}</div>`:`<button class="card latesum" data-act="togatr">${[...new Set(late.map(s=>s.unidade||s.disc))].slice(0,8).map(esc).join(' · ')}${late.length>8?' …':''}</button>`}`:''}
   ${feitasDia.length?`<div class="sec"><h2>Concluídas (${feitasDia.length})</h2><span class="secbtns"><button class="act" data-act="togconc">${ui.concAberta?'Recolher':'Ver lista'}</button></span></div>${ui.concAberta?`<div class="list">${feitasDia.map(taskCard).join('')}</div>`:''}`:''}
   <div class="sec"><h2>Meta da semana ${semAtual}</h2><span class="secbtns">${recs.length?`<button class="act warnchip" data-act="recvlist" aria-label="${recs.length} para recuperar no fim de semana">${WARN(16)}</button>`:''}<button class="act" data-act="togsem">${ui.semanaAberta?'Recolher':'Ver tudo'}</button></span></div>
-  <div class="card" style="padding:0">${ui.semanaAberta?(daSemana.length?semanaPorDia(daSemana):'<div class="empty-state">Sem meta nesta semana.</div>'):`<div class="weekrow">${hfmt(hs.feito)} de ${hfmt(hs.total)} feitos</div>`}</div>
+  ${semanaBarras(daSemana)}<div class="card" style="padding:0">${ui.semanaAberta?(daSemana.length?semanaPorDia(daSemana):'<div class="empty-state">Sem meta nesta semana.</div>'):`<div class="weekrow">${hfmt(hs.feito)} de ${hfmt(hs.total)} feitos</div>`}</div>
   <div class="sec"><h2>Revisão espaçada</h2></div>
   <button class="review" data-act="gotab" data-v="flash">${ic('layers')}<span style="flex:1"><b>${due} cartões para hoje</b><br><span style="font-size:12px;color:var(--muted)">Contam à parte do progresso das tarefas</span></span>${ic('chevron-right')}</button></div></div>`;
 }
@@ -993,7 +994,7 @@ function viewProgresso(){
 }
 
 /* ---------- folhas ---------- */
-function openSheet(html){$('#sheet').style.transform='';$('#sheet').innerHTML=`<div class="sheethead"><div class="grab"></div><button class="sheetx" data-act="close" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`+html;$('#sheet').classList.add('open');$('#scrim').classList.add('open');$('#sheet').scrollTop=0;icons();}
+function openSheet(html){ui.onde=null;$('#sheet').style.transform='';$('#sheet').innerHTML=`<div class="sheethead"><div class="grab"></div><button class="sheetx" data-act="close" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`+html;$('#sheet').classList.add('open');$('#scrim').classList.add('open');$('#sheet').scrollTop=0;icons();}
 function sheetRecup(){const recs=sessoes().filter(aRecuperar).sort((a,b)=>a.data<b.data?-1:1);ui.recSheet=true;ui.notaCode=null;
   openSheet(`<h3 id="sheetTitle" style="display:flex;align-items:center;gap:8px;color:var(--warn)">${WARN(22)} Para recuperar (${recs.length})</h3>
   <div style="font-size:13px;color:var(--muted);margin-bottom:12px">Matérias que você marcou com o triângulo. Reveja no sábado ou no domingo e toque no ✓ ao terminar.</div>
@@ -1135,13 +1136,14 @@ function render(soft){
   const sh=$('#sheet'); if(soft&&sh.classList.contains('open')&&document.activeElement&&sh.contains(document.activeElement)&&['TEXTAREA','INPUT'].includes(document.activeElement.tagName)){ $('#tabs').innerHTML=navHTML(); return; }
   const y=scroller().scrollTop; lembraBarcos();
   if(!C.plano) $('#main').innerHTML=header('RUMO','PSCPP 2027','',true)+`<div class="card empty-state">${ic('database')}<br>Carregando o conteúdo…</div>`;
-  else $('#main').innerHTML={hoje:viewHoje,assuntos:viewAssuntos,atividades:viewAtividades,flash:viewFlash,progresso:viewProgresso,oracao:viewOracao}[tab]();
+  else $('#main').innerHTML={hoje:viewHoje,assuntos:viewAssuntos,atividades:viewAtividades,flash:viewFlash,progresso:viewProgresso,oracao:viewOracao,mais:viewMais,rota:()=>''}[tab]();
   $('#tabs').innerHTML=navHTML();$('#railBtns').innerHTML=navHTML();icons();requestAnimationFrame(placeBoats);
   if(soft) scroller().scrollTop=y;
+  ponteDepois(soft);
   const bi=$('#busca');if(bi)bi.oninput=e=>{ui.busca=e.target.value;const p=e.target.selectionStart;render();const n=$('#busca');n.focus();n.setSelectionRange(p,p);};
   aplicaTema();
 }
-function reopenIfSess(id){ if($('#sheet').classList.contains('open')&&ui.notaCode===id&&$('#sheetTitle')) sheetSess(id); }
+function reopenIfSess(id){ if($('#sheet').classList.contains('open')&&ui.onde===id&&!$('#sheet').querySelector('#nota')){sheetOnde(id);return;} if($('#sheet').classList.contains('open')&&ui.notaCode===id&&$('#sheetTitle')) sheetSess(id); }
 
 /* ---------- ações ---------- */
 document.addEventListener('click',async e=>{
