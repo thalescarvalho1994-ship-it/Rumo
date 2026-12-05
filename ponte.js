@@ -88,9 +88,17 @@ function semanaBarras(lista){if(!lista.length)return'';const dias=[...new Set(li
 
 /* ---------- Rota ---------- */
 let rotaApi=null,rotaCarregando=false;
+/* matérias de um ciclo: sessões carregadas (com progresso) + calendário para o que vem depois */
+function cicloMaterias(i){const c=(C.plano?.ciclos||[])[i];if(!c)return null;const off=offset(),fimMes=C.plano.meta?.fimMes||'9999',T=C.plano.titulosUnidades||{},U={},vistos=new Set(),aulas=new Set();
+  const soma=(cod,chave,feita,data,ref)=>{if(vistos.has(chave))return;vistos.add(chave);const u=U[cod]||(U[cod]={cod,titulo:T[cod]||unidade(cod)?.titulo||cod,total:0,feitas:0,sessoes:[]});u.total++;if(feita)u.feitas++;const n=+chave.split('.').pop();u.sessoes.push({n,feita,data:ddmm(data),ord:data,ref:ref||unidade(cod)?.sessoes?.find(x=>x.n===n)?.ref||''});};
+  sessoes().filter(s=>s.dataOrig>=addDays(c.ini,off)&&s.dataOrig<=addDays(c.fim,off)).forEach(s=>{if(s.tipo==='bloco')soma(s.unidade,s.unidade+'.'+s.n,done(s),s.data,s.ref);else if(s.tipo==='ingles'&&s.aula&&!String(s.aula.cod).includes('◆'))aulas.add(s.aula.cod);});
+  let sim='';Object.entries(C.plano.calendario||{}).filter(([d])=>d>=c.ini&&d<=c.fim).sort().forEach(([d,e])=>{if(e.k==='sim')sim=ddmm(addDays(d,off));if(d<=fimMes)return;(e.i||[]).forEach(x=>{const k=x.split('~')[0];soma(k.replace(/\.\d+$/,''),k,false,addDays(d,off))});if(e.e)aulas.add(e.e);});
+  const nomes=C.plano.disciplinas||[],g={};Object.values(U).forEach(u=>u.sessoes.sort((a,b)=>a.ord<b.ord?-1:1));Object.values(U).forEach(u=>(g[u.cod.split('-')[0]]||(g[u.cod.split('-')[0]]=[])).push(u));
+  const materias=Object.keys(g).sort((a,b)=>(nomes.find(d=>d.codigo===a)?.ordem||99)-(nomes.find(d=>d.codigo===b)?.ordem||99)).map(k=>({cod:k,nome:discNome(k),cor:CORH[k]||'#FF5FB0',unidades:g[k].sort((a,b)=>a.cod<b.cod?-1:1)}));
+  const l=[...aulas].sort();return{materias,sim,ingles:l.length?{n:l.length,de:l[0],ate:l[l.length-1]}:null};}
 function rotaDados(){const cs=C.plano?.ciclos||[],h=todayISO(),all=sessoes();let a=cs.findIndex(c=>h<=addDays(c.fim,offset()));if(a<0)a=cs.length-1;
   const c=cs[a],ini=addDays(c.ini,offset()),fim=addDays(c.fim,offset()),l=all.filter(s=>s.dataOrig>=ini&&s.dataOrig<=fim),p=horas(l);
-  return{atual:a,frac:p.total?p.feito/p.total:0,feito:p.feito,total:p.total,ciclos:cs.map((c,i)=>({datas:`${ddmm(addDays(c.ini,offset()))} a ${ddmm(addDays(c.fim,offset()))}`,farol:'SIM-'+String(i+1).padStart(2,'0')}))};}
+  return{atual:a,materias:cicloMaterias,frac:p.total?p.feito/p.total:0,feito:p.feito,total:p.total,ciclos:cs.map((c,i)=>{const x=all.filter(s=>s.dataOrig>=addDays(c.ini,offset())&&s.dataOrig<=addDays(c.fim,offset()));return{datas:`${ddmm(addDays(c.ini,offset()))} a ${ddmm(addDays(c.fim,offset()))}`,farol:'SIM-'+String(i+1).padStart(2,'0'),feito:c.fim<=(C.plano.meta?.fimMes||'')&&x.length>0&&x.every(done)}})};}
 async function rotaMostra(){const box=document.getElementById('rotaView'),on=tab==='rota'&&ready&&!!C.plano;box.hidden=tab!=='rota';scroller().hidden=tab==='rota';
   document.getElementById('rotaTop').innerHTML=tab==='rota'?menuBtn()+menuPop():'';
   if(!on){rotaApi&&rotaApi.hide();return}
