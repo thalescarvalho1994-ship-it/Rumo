@@ -90,7 +90,7 @@ function semanaBarras(lista){if(!lista.length)return'';const dias=[...new Set(li
 let rotaApi=null,rotaCarregando=false;
 function rotaDados(){const cs=C.plano?.ciclos||[],h=todayISO(),all=sessoes();let a=cs.findIndex(c=>h<=addDays(c.fim,offset()));if(a<0)a=cs.length-1;
   const c=cs[a],ini=addDays(c.ini,offset()),fim=addDays(c.fim,offset()),l=all.filter(s=>s.dataOrig>=ini&&s.dataOrig<=fim),p=horas(l);
-  return{atual:a,frac:p.total?p.feito/p.total:0,ciclos:cs.map((c,i)=>({datas:`${ddmm(addDays(c.ini,offset()))} a ${ddmm(addDays(c.fim,offset()))}`,farol:'SIM-'+String(i+1).padStart(2,'0')}))};}
+  return{atual:a,frac:p.total?p.feito/p.total:0,feito:p.feito,total:p.total,ciclos:cs.map((c,i)=>({datas:`${ddmm(addDays(c.ini,offset()))} a ${ddmm(addDays(c.fim,offset()))}`,farol:'SIM-'+String(i+1).padStart(2,'0')}))};}
 async function rotaMostra(){const box=document.getElementById('rotaView'),on=tab==='rota'&&ready&&!!C.plano;box.hidden=tab!=='rota';scroller().hidden=tab==='rota';
   document.getElementById('rotaTop').innerHTML=tab==='rota'?menuBtn()+menuPop():'';
   if(!on){rotaApi&&rotaApi.hide();return}
