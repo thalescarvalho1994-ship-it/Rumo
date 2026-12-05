@@ -952,11 +952,13 @@ function itensDia(d){
       else if(s.tipo==='simulado') add({t:'★ SIM',bg:'#FF4D5E',done:done(s),id:s.id,tit:titulo(s)});
       else if(s.tipo==='correcao') add({t:'✎ COR',bg:'#FF8A3D',done:done(s),id:s.id,tit:titulo(s)});
     });
-    return out;
+    if(d<=(C.plano?.meta?.fimMes||'9999')) return out;
   }
+  /* depois do mês carregado: junta o calendário com sessões já remarcadas para lá */
+  const ja=new Set(live.map(s=>s.tipo==='bloco'?s.unidade+'.'+s.n:''));
   const e=(C.plano?.calendario||{})[addDays(d,-offset())]; if(!e) return out;
   const T=C.plano?.titulosUnidades||{};
-  (e.i||[]).forEach(x=>{const [u,h]=x.split('~'),cod=u.replace(/\.\d+$/,'');add({t:u+(h?'½':''),disc:u.split('-')[0],tit:(T[cod]||cod)+(h?` (${h}ª metade)`:'')});});
+  (e.i||[]).filter(x=>!ja.has(x)).forEach(x=>{const [u,h]=x.split('~'),cod=u.replace(/\.\d+$/,'');add({t:u+(h?'½':''),disc:u.split('-')[0],tit:(T[cod]||cod)+(h?` (${h}ª metade)`:'')});});
   if(e.k==='rev') add({t:'↻ REV',disc:'REV',tit:(e.l||'Revisão')+((e.u||[]).length?': '+e.u.join(', '):'')});
   if(e.k==='sim') add({t:'★ '+String(e.t||'SIM').replace('-',' '),bg:'#FF4D5E',tit:'Simulado do ciclo'+(e.n?' — '+e.n:'')});
   if(e.k==='cor') add({t:'✎ COR',bg:'#FF8A3D',tit:'Correção do '+(e.t||'simulado')});
