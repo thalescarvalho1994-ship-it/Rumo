@@ -36,7 +36,7 @@ let trail=null;
 {let r=11;const rnd=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<70;i++){const u=i/70,s=side(u),k=(i%2?1:-1)*(8+rnd()*13),c=at(u).clone().addScaledVector(s,k),rad=1.4+rnd()*3.2;for(let l=0;l<3;l++){const g=new T.CylinderGeometry(rad*(1-l*.3)*.85,rad*(1-l*.3),.45,7);const o=mesh(g,M(l?0x12395a:0x0c2a45),c.x,.2+l*.42,c.z);o.rotation.y=i;const e=new T.LineSegments(new T.EdgesGeometry(g),new T.LineBasicMaterial({color:0x1d7fb8,transparent:true,opacity:.45}));o.add(e);if(l>=(rnd()*3|0))break}}}
 const label=(a,b,col)=>{const t=tex(320,128,x=>{x.fillStyle='rgba(3,12,28,.9)';x.strokeStyle=col;x.lineWidth=4;x.beginPath();x.roundRect(4,4,312,120,16);x.fill();x.stroke();x.textAlign='center';x.fillStyle='#fff';x.font="700 48px 'Chakra Petch',sans-serif";x.fillText(a,160,58);x.fillStyle=col;x.font="600 32px 'Chakra Petch',sans-serif";x.fillText(b,160,102)});const s=new T.Sprite(new T.SpriteMaterial({map:t,depthTest:false,fog:false}));s.scale.set(3.6,1.44,1);s.renderOrder=5;return s};
 const hits=[],spots=[],CC=[0xff8a3d,0xff4d5e,0x3d8bff,0x2ee87a,0xffd23f,0xa26bff,0x19d3e6];
-const beams=[];
+const beams=[],farois=[];
 const conc=M(0x3a516e),dark=M(0x16273f),white=M(0xe8f1ff),red=M(0xe0404f),yellow=M(0xffb63d,{emissive:0x5a3200});
 function port(i){const u=.085+i*.075,c=at(u),s=side(u),g=new T.Group();g.position.copy(c).addScaledVector(s,-4.6);g.rotation.y=Math.atan2(-tan(u).z,tan(u).x);S.add(g);
  B(7,.6,3.6,conc,0,.45,0,g);B(7.1,.08,.12,E(0x00c2ff),0,.78,1.8,g);
@@ -49,7 +49,7 @@ function port(i){const u=.085+i*.075,c=at(u),s=side(u),g=new T.Group();g.positio
 function farol(i){const u=.122+i*.075,c=at(u),s=side(u),g=new T.Group();g.position.copy(c).addScaledVector(s,-5);S.add(g);
  const rock=mesh(new T.DodecahedronGeometry(1.35,0),M(0x1b3550),0,.15,0,g);rock.scale.y=.55;
  for(let k=0;k<5;k++)mesh(new T.CylinderGeometry(.5-k*.045-.045,.5-k*.045,.62,14),k%2?red:white,0,1.1+k*.62,0,g);
- mesh(new T.CylinderGeometry(.46,.46,.1,14),dark,0,4,0,g);mesh(new T.CylinderGeometry(.24,.24,.42,10),E(0xffe2a0),0,4.26,0,g);mesh(new T.ConeGeometry(.36,.42,12),red,0,4.7,0,g);glow(0xffc24d,3.4,0,4.26,0,g,.85);
+ mesh(new T.CylinderGeometry(.46,.46,.1,14),dark,0,4,0,g);mesh(new T.CylinderGeometry(.24,.24,.42,10),E(0xffe2a0),0,4.26,0,g);mesh(new T.ConeGeometry(.36,.42,12),red,0,4.7,0,g);farois.push({g,simples:g.children.slice()});glow(0xffc24d,3.4,0,4.26,0,g,.85);
  const bm=new T.Group();bm.position.y=4.26;g.add(bm);const cg=new T.ConeGeometry(1.1,8,20,1,true);cg.translate(0,-4,0);cg.rotateZ(Math.PI/2);const mm=new T.MeshBasicMaterial({color:0xffd98a,transparent:true,opacity:i===D.atual?.16:.05,blending:T.AdditiveBlending,depthWrite:false,side:T.DoubleSide});mesh(cg,mm,0,0,0,bm);bm.rotation.y=i*1.7;beams.push(bm);
  const h=B(2,5,2,new T.MeshBasicMaterial({visible:false}),0,2.5,0,g);h.userData={i,t:D.ciclos[i].farol,d:'Farol: simulado do ciclo '+(i+1)+', feito fora do app'};hits.push(h)}
 for(let i=0;i<N;i++){port(i);farol(i)}
@@ -67,14 +67,38 @@ const ship=new T.Group();S.add(ship);
  B(.05,.7,.05,E(0x39ff88),3.05,1.3,0,ship);glow(0x39ff88,.7,3.05,1.68,0,ship);glow(0x39ff88,7,0,.4,0,ship,.14);}
 const PROA=Math.PI/2,velho=ship.children.slice();
 /* navio 3D (arquivo .glb gerado no Tripo); se não carregar, fica o desenho simples */
-async function navioReal(){const buf=await (await fetch('img/navio.glb')).arrayBuffer(),dv=new DataView(buf),n=dv.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,20,n))),ini=28+n;
+async function lerGLB(url){const buf=await (await fetch(url)).arrayBuffer(),dv=new DataView(buf),n=dv.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,20,n))),ini=28+n;
  const vista=i=>{const v=j.bufferViews[i];return[ini+(v.byteOffset||0),v.byteLength]};
  const atr=(i,k)=>{const a=j.accessors[i],[o]=vista(a.bufferView),Tipo={5126:Float32Array,5125:Uint32Array,5123:Uint16Array}[a.componentType];return new T.BufferAttribute(new Tipo(buf,o+(a.byteOffset||0),a.count*k),k)};
- const p=j.meshes[0].primitives[0],g=new T.BufferGeometry();g.setAttribute('position',atr(p.attributes.POSITION,3));g.setAttribute('normal',atr(p.attributes.NORMAL,3));g.setAttribute('uv',atr(p.attributes.TEXCOORD_0,2));g.setIndex(atr(p.indices,1));
+ const p=j.meshes[0].primitives[0],g=new T.BufferGeometry();g.setAttribute('position',atr(p.attributes.POSITION,3));g.setAttribute('normal',atr(p.attributes.NORMAL,3));if(p.attributes.TEXCOORD_0!=null)g.setAttribute('uv',atr(p.attributes.TEXCOORD_0,2));g.setIndex(atr(p.indices,1));
+ return{buf,j,vista,p,g}}
+async function navioReal(){const{buf,j,vista,p,g}=await lerGLB('img/navio.glb');
  const mat=j.materials[p.material||0],foto=async(ref,cor)=>{const im=j.images[j.textures[ref.index].source],[o,l]=vista(im.bufferView),t=new T.Texture(await createImageBitmap(new Blob([new Uint8Array(buf,o,l)],{type:im.mimeType})));t.flipY=false;t.anisotropy=8;if(cor)t.colorSpace=T.SRGBColorSpace;t.needsUpdate=true;return t};
  const[base,rel]=await Promise.all([foto(mat.pbrMetallicRoughness.baseColorTexture,true),foto(mat.normalTexture)]);
  const casco=new T.Mesh(g,new T.MeshStandardMaterial({map:base,normalMap:rel,roughness:.6,metalness:.12,emissive:0xffffff,emissiveMap:base,emissiveIntensity:.22}));
  casco.scale.setScalar(7.4);casco.rotation.y=PROA;casco.position.y=-.18;velho.forEach(o=>ship.remove(o));ship.add(casco);glow(0x39ff88,7,0,.4,0,ship,.14);if(on)wake();else R.render(S,cam)}
+/* o farol veio do Tripo sem cor: pintado aqui por altura e posição */
+function pintaFarol(g){const P=g.attributes.position,n=P.count,C=new Float32Array(n*3),cor=h=>new T.Color(h),k={pedra:cor('#6d655b'),pedra2:cor('#4e4a45'),branco:cor('#e9e4d8'),verm:cor('#a82a24'),ferro:cor('#24272b'),vidro:cor('#f3d58a'),telhado:cor('#7c241f'),porta:cor('#4a2c18'),janela:cor('#16212c'),cantaria:cor('#bdb4a2')},c=new T.Color();
+ const ruido=(x,y,z)=>{const v=Math.sin(x*127.1+y*311.7+z*74.7)*43758.5453;return v-Math.floor(v)},bloco=(x,y,z,f)=>ruido(Math.floor(x*f),Math.floor(y*f),Math.floor(z*f));
+ /* [lado, centro x, metade da largura, base, topo] */
+ const janelas=[[1,.055,.021,.610,.662],[1,.057,.022,.425,.480],[1,.115,.019,.200,.254],[-1,0,.022,.425,.478],[-1,0,.022,.200,.254]];
+ for(let i=0;i<n;i++){const x=P.getX(i),y=P.getY(i),z=P.getZ(i),r=Math.hypot(x,z);let m=1;
+  if(y<.095||(y<.108&&r>.185)){c.copy(k.pedra).lerp(k.pedra2,bloco(x,y,z,17));m=.85+.3*bloco(x,y,z,90)}
+  else if(y<.690){c.copy(Math.floor((y-.095)/.119)%2?k.branco:k.verm);
+   if(z>0&&Math.abs(x+.075)<.043&&y<.238)c.copy(Math.abs(x+.075)<.031&&y<.222?k.porta:k.cantaria);
+   for(const[l,cx,w,a,b]of janelas){const dx=Math.abs(x-(l>0?cx:-cx));if(z*l>0&&dx<w+.008&&y>a-.016&&y<b+.008)c.copy(dx<w*.72&&y>a&&y<b-.005?k.janela:k.cantaria)}
+   m=.93+.07*bloco(x,y,z,45)-.10*Math.max(0,.2-y)*bloco(x,0,z,60)*4}
+  else if(y<.787)c.copy(k.ferro);
+  else if(y<.876)c.copy(r>.0815||y<.797||y>.868?k.ferro:k.vidro);
+  else if(y<.945)c.copy(k.telhado);
+  else c.copy(k.ferro);
+  C[i*3]=c.r*m;C[i*3+1]=c.g*m;C[i*3+2]=c.b*m}
+ g.setAttribute('color',new T.BufferAttribute(C,3))}
+const reais=[];
+async function farolReal(){const{g}=await lerGLB('img/farol.glb');pintaFarol(g);const m=new T.MeshStandardMaterial({vertexColors:true,roughness:.78,metalness:.05,emissive:0x0a0c10});
+ for(let k=0;k<2;k++){const o=new T.Mesh(g,m);o.scale.setScalar(5.1);o.position.y=-.06;reais.push(o)}if(on)wake();else{trocaFarois();R.render(S,cam)}}
+/* o modelo detalhado é pesado: aparece só nos dois faróis mais próximos da vista */
+function trocaFarois(){if(!reais.length)return;const perto=farois.map(f=>[f.g.position.distanceToSquared(cur.tg),f]).sort((a,b)=>a[0]-b[0]);perto.forEach(([,f],i)=>{const real=i<2;f.simples.forEach(o=>o.visible=!real);if(real&&reais[i].parent!==f.g)f.g.add(reais[i])})}
 const wk=tex(256,64,x=>{const g=x.createLinearGradient(256,0,0,0);g.addColorStop(0,'rgba(220,250,255,.75)');g.addColorStop(1,'rgba(220,250,255,0)');x.fillStyle=g;x.beginPath();x.moveTo(256,26);x.lineTo(0,0);x.lineTo(0,14);x.lineTo(220,32);x.lineTo(0,50);x.lineTo(0,64);x.lineTo(256,38);x.fill()});
 {const w=mesh(new T.PlaneGeometry(7,2.6),new T.MeshBasicMaterial({map:wk,transparent:true,blending:T.AdditiveBlending,depthWrite:false}),-6.6,.34,0,ship);w.rotation.x=-Math.PI/2}
 const alvo=()=>.085+D.atual*.075+D.frac*.037;let prog=alvo(),goal=prog;
@@ -84,7 +108,7 @@ const cur={yaw:.55,pit:.5,dist:23,tg:new T.Vector3()},to={yaw:.55,pit:.5,dist:23
 const infoAtual=()=>`<b>Ciclo ${D.atual+1} · ${Math.round(D.frac*100)}%</b><p>${CIC[D.atual]} · farol: ${D.ciclos[D.atual].farol}</p>`;$('#tip').innerHTML=infoAtual();
 const calm=()=>document.body.classList.contains('calm')||matchMedia('(prefers-reduced-motion:reduce)').matches;
 function draw(dt){const k=calm()?1:Math.min(1,dt*.006);if(Math.abs(goal-prog)>.0004){prog+=(goal-prog)*k*.5;place()}if(follow)to.tg.copy(ship.position);cur.yaw+=(to.yaw-cur.yaw)*k;cur.pit+=(to.pit-cur.pit)*k;cur.dist+=(to.dist-cur.dist)*k;cur.tg.lerp(to.tg,k);
- const p=cur.pit,d=cur.dist*(cam.aspect<.8?1.18:1);cam.position.set(cur.tg.x+Math.sin(cur.yaw)*Math.cos(p)*d,Math.sin(p)*d,cur.tg.z+Math.cos(cur.yaw)*Math.cos(p)*d);cam.lookAt(cur.tg.x,cur.tg.y+1.2,cur.tg.z);
+ const p=cur.pit,d=cur.dist*(cam.aspect<.8?1.18:1);cam.position.set(cur.tg.x+Math.sin(cur.yaw)*Math.cos(p)*d,Math.sin(p)*d,cur.tg.z+Math.cos(cur.yaw)*Math.cos(p)*d);cam.lookAt(cur.tg.x,cur.tg.y+1.2,cur.tg.z);trocaFarois();
  if(!calm()){U.t.value+=dt*.0012;flow.offset.x-=dt*.00018;beams.forEach(b=>b.rotation.y+=dt*.0009);ship.position.y=Math.sin(U.t.value*1.6)*.06;ship.rotation.z=Math.sin(U.t.value*1.1)*.012}R.render(S,cam)}
 function loop(n){raf=0;if(!on||document.hidden)return;if(n-last>31){draw(Math.min(60,n-last));last=n}if(!calm()&&n<idle)raf=requestAnimationFrame(loop)}
 function wake(){idle=performance.now()+25000;if(calm()){for(let i=0;i<3;i++)draw(1000);return}if(!raf&&on){last=performance.now()-33;raf=requestAnimationFrame(loop)}}
@@ -102,5 +126,6 @@ $('#flat').onclick=e=>{flat=!flat;to.pit=flat?1.45:.5;to.yaw=flat?0:.55;to.dist=
 cv.addEventListener('webglcontextlost',()=>{on=false;fallback()});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&on)wake()});
 place();cur.tg.copy(ship.position);
 navioReal().catch(e=>console.warn('navio 3D',e));
+farolReal().catch(e=>console.warn('farol 3D',e));
 return{show(){on=true;resize();wake()},hide(){on=false},resize,update(n){const mudou=n.frac!==D.frac||n.atual!==D.atual;Object.assign(D,n);if(!mudou)return;goal=alvo();$('#tip').innerHTML=infoAtual();if(on)wake();else{prog=goal;place()}}};
 }
