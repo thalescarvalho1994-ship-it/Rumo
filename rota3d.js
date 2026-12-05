@@ -78,24 +78,28 @@ async function navioReal(){const{buf,j,vista,p,g}=await lerGLB('img/navio.glb');
  const casco=new T.Mesh(g,new T.MeshStandardMaterial({map:base,normalMap:rel,roughness:.6,metalness:.12,emissive:0xffffff,emissiveMap:base,emissiveIntensity:.22}));
  casco.scale.setScalar(7.4);casco.rotation.y=PROA;casco.position.y=-.18;velho.forEach(o=>ship.remove(o));ship.add(casco);glow(0x39ff88,7,0,.4,0,ship,.14);if(on)wake();else R.render(S,cam)}
 /* o farol veio do Tripo sem cor: pintado aqui por altura e posição */
-function pintaFarol(g){const P=g.attributes.position,n=P.count,C=new Float32Array(n*3),cor=h=>new T.Color(h),k={pedra:cor('#6d655b'),pedra2:cor('#4e4a45'),branco:cor('#e9e4d8'),verm:cor('#a82a24'),ferro:cor('#24272b'),vidro:cor('#f3d58a'),telhado:cor('#7c241f'),porta:cor('#4a2c18'),janela:cor('#16212c'),cantaria:cor('#bdb4a2')},c=new T.Color();
- const ruido=(x,y,z)=>{const v=Math.sin(x*127.1+y*311.7+z*74.7)*43758.5453;return v-Math.floor(v)},bloco=(x,y,z,f)=>ruido(Math.floor(x*f),Math.floor(y*f),Math.floor(z*f));
- /* [lado, centro x, metade da largura, base, topo] */
- const janelas=[[1,.055,.021,.610,.662],[1,.057,.022,.425,.480],[1,.115,.019,.200,.254],[-1,0,.022,.425,.478],[-1,0,.022,.200,.254]];
- for(let i=0;i<n;i++){const x=P.getX(i),y=P.getY(i),z=P.getZ(i),r=Math.hypot(x,z);let m=1;
-  if(y<.095||(y<.108&&r>.185)){c.copy(k.pedra).lerp(k.pedra2,bloco(x,y,z,17));m=.85+.3*bloco(x,y,z,90)}
-  else if(y<.690){c.copy(Math.floor((y-.095)/.119)%2?k.branco:k.verm);
-   if(z>0&&Math.abs(x+.075)<.043&&y<.238)c.copy(Math.abs(x+.075)<.031&&y<.222?k.porta:k.cantaria);
-   for(const[l,cx,w,a,b]of janelas){const dx=Math.abs(x-(l>0?cx:-cx));if(z*l>0&&dx<w+.008&&y>a-.016&&y<b+.008)c.copy(dx<w*.72&&y>a&&y<b-.005?k.janela:k.cantaria)}
-   m=.93+.07*bloco(x,y,z,45)-.10*Math.max(0,.2-y)*bloco(x,0,z,60)*4}
-  else if(y<.787)c.copy(k.ferro);
-  else if(y<.876)c.copy(r>.0815||y<.797||y>.868?k.ferro:k.vidro);
-  else if(y<.945)c.copy(k.telhado);
-  else c.copy(k.ferro);
-  C[i*3]=c.r*m;C[i*3+1]=c.g*m;C[i*3+2]=c.b*m}
- g.setAttribute('color',new T.BufferAttribute(C,3))}
+function pintaFarol(m){const v=h=>{const c=new T.Color(h);return`vec3(${c.r.toFixed(5)},${c.g.toFixed(5)},${c.b.toFixed(5)})`};
+ /* lado, centro x, metade da largura, base, topo */
+ const janelas=[[1,.055,.021,.610,.662],[1,.057,.022,.425,.480],[1,.115,.019,.200,.254],[-1,0,.022,.425,.478],[-1,0,.022,.200,.254]]
+  .map(([l,cx,w,a,b])=>`janela(p,c,${l.toFixed(1)},${(l>0?cx:-cx).toFixed(3)},${w},${a},${b});`).join('');
+ const fn=`varying vec3 vFarol;
+ float ruido(vec3 q){return fract(sin(dot(q,vec3(127.1,311.7,74.7)))*43758.5453);}
+ void janela(vec3 p,inout vec3 c,float l,float cx,float w,float a,float b){float dx=abs(p.x-cx);if(p.z*l>0.&&dx<w+.008&&p.y>a-.016&&p.y<b+.008)c=(dx<w*.72&&p.y>a&&p.y<b-.005)?${v('#16212c')}:${v('#bdb4a2')};}
+ vec3 corFarol(vec3 p){float r=length(p.xz),y=p.y;vec3 c;
+  if(y<.095||(y<.108&&r>.185))return mix(${v('#6d655b')},${v('#4e4a45')},ruido(floor(p*17.)))*(.85+.3*ruido(floor(p*90.)));
+  if(y<.690){c=mod(floor((y-.095)/.119),2.)>.5?${v('#e9e4d8')}:${v('#a82a24')};
+   if(p.z>0.&&abs(p.x+.075)<.043&&y<.238)c=(abs(p.x+.075)<.031&&y<.222)?${v('#4a2c18')}:${v('#bdb4a2')};
+   ${janelas}
+   return c*(.93+.07*ruido(floor(p*45.))-.4*max(0.,.2-y)*ruido(floor(vec3(p.x,0.,p.z)*60.)));}
+  if(y<.787)return ${v('#24272b')};
+  if(y<.876)return (r>.0815||y<.797||y>.868)?${v('#24272b')}:${v('#f3d58a')};
+  if(y<.945)return ${v('#7c241f')};
+  return ${v('#24272b')};}
+`;
+ m.onBeforeCompile=s=>{s.vertexShader='varying vec3 vFarol;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvFarol=position;');
+  s.fragmentShader=fn+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.rgb=corFarol(vFarol);')}}
 const reais=[];
-async function farolReal(){const{g}=await lerGLB('img/farol.glb');pintaFarol(g);const m=new T.MeshStandardMaterial({vertexColors:true,roughness:.78,metalness:.05,emissive:0x0a0c10});
+async function farolReal(){const{g}=await lerGLB('img/farol.glb');const m=new T.MeshStandardMaterial({roughness:.78,metalness:.05,emissive:0x0a0c10});pintaFarol(m);
  for(let k=0;k<2;k++){const o=new T.Mesh(g,m);o.scale.setScalar(5.1);o.position.y=-.06;reais.push(o)}if(on)wake();else{trocaFarois();R.render(S,cam)}}
 /* o modelo detalhado é pesado: aparece só nos dois faróis mais próximos da vista */
 function trocaFarois(){if(!reais.length)return;const perto=farois.map(f=>[f.g.position.distanceToSquared(cur.tg),f]).sort((a,b)=>a[0]-b[0]);perto.forEach(([,f],i)=>{const real=i<2;f.simples.forEach(o=>o.visible=!real);if(real&&reais[i].parent!==f.g)f.g.add(reais[i])})}
