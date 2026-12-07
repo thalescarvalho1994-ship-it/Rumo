@@ -488,8 +488,11 @@ const intercala=(xs,seed)=>{const g={};embaralha(xs,seed).forEach(x=>(g[x.disc]=
     const x=g[d].splice(i,1)[0];lastU[d]=x.unidade;last=d;out.push(x);}
   return out;};
 const byOrder=(a,b)=>(DISC_ORDER.indexOf(a.disc)-DISC_ORDER.indexOf(b.disc))||(a.unidade<b.unidade?-1:a.unidade>b.unidade?1:0)||(a.id<b.id?-1:1);
-const allCards=()=>Object.values(C.fc).flat().sort(byOrder);
-const allQ=()=>Object.values(C.q).flat().sort(byOrder);
+/* Inglês fora dos flashcards e das Atividades (pedido de 07/12/2026). Só esconde: nada é apagado, o progresso fica guardado.
+   Para voltar: SEM_ING=false. */
+const SEM_ING=true;
+const allCards=()=>Object.values(C.fc).flat().filter(c=>!(SEM_ING&&c.disc==='ING')).sort(byOrder);
+const allQ=()=>Object.values(C.q).flat().filter(q=>!(SEM_ING&&q.disc==='ING')).sort(byOrder);
 const srsOf=card=>uget('srs-'+card.disc,{}).cards?.[card.id];
 const logs=pref=>Object.entries(U).filter(([k])=>k.startsWith(pref)).flatMap(([,d])=>Object.entries(d.itens||{}).map(([id,r])=>({id,...r})));
 /* liberação: o cartão entra quando você marca a parte da sessão a que ele pertence (ou a sessão inteira); os de inglês, quando faz a aula */
@@ -547,7 +550,7 @@ function revisoesHoje(){
   return {fila,due:nDue,novos:nNovos,feitos:feitos.size,lim,bloqueados};
 }
 const fila=()=>revisoesHoje().fila;
-function retencao(){const lim=addDays(todayISO(),-30);const rs=logs('revisoes-').filter(r=>r.rep>0&&r.dia>=lim);return rs.length?Math.round(100*rs.filter(r=>r.nota>1).length/rs.length):null;}
+function retencao(){const lim=addDays(todayISO(),-30);const vis=new Set(allCards().map(c=>c.id));const rs=logs('revisoes-').filter(r=>r.rep>0&&r.dia>=lim&&vis.has(r.card));return rs.length?Math.round(100*rs.filter(r=>r.nota>1).length/rs.length):null;}
 
 /* ---------- questões ---------- */
 const respostas=()=>logs('respostas-');
@@ -891,7 +894,7 @@ function viewOracao(){
 /* ---------- FLASHCARDS ---------- */
 function viewFlash(){
   const r=revisoesHoje(),f=r.fila,c=f[0];
-  const srsAll=Object.entries(U).filter(([k])=>k.startsWith('srs-')).flatMap(([,d])=>Object.values(d.cards||{}));
+  const srsAll=Object.entries(U).filter(([k])=>k.startsWith('srs-')&&!(SEM_ING&&k==='srs-ING')).flatMap(([,d])=>Object.values(d.cards||{}));
   const aprend=srsAll.filter(x=>x.rep>=2).length,ret=retencao(),discs=[...new Set(allCards().map(c=>c.disc))];
   let h=header('Flashcards','Revisão espaçada')+`<div class="filters" role="group" aria-label="Baralho"><button class="fchip" aria-pressed="${ui.fcDeck==='todos'}" data-act="deck" data-v="todos">Todos</button>${discs.map(d=>`<button class="fchip" aria-pressed="${ui.fcDeck===d}" data-act="deck" data-v="${d}"><span class="dot" style="width:8px;height:8px;background:var(--${d})"></span>${d}</button>`).join('')}</div>
   <div class="fcstats"><div class="stat"><b>${r.novos}</b><span>novos liberados</span></div><div class="stat"><b>${r.due}</b><span>para rever</span></div><div class="stat"><b>${aprend}</b><span>aprendidos</span></div><div class="stat"><b>${ret==null?'—':ret+'%'}</b><span>retenção 30 d</span></div></div>`;
