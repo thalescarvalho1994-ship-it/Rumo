@@ -577,7 +577,9 @@ async function startTimer(tarefa){
 }
 
 /* ===================== UI ===================== */
-const TABS=[['hoje','Hoje','compass'],['rota','Rota','map'],['assuntos','Assuntos','book-open'],['atividades','Atividades','list-checks'],['flash','Flashcards','layers'],['progresso','Progresso','chart-no-axes-column'],['oracao','Oração','heart']];
+const URL_QUESTOES='https://thalescarvalho1994-ship-it.github.io/rumo-questoes/';   /* questões e flashcards agora ficam no app RUMO Questões */
+const abreQuestoes=()=>{const w=window.open(URL_QUESTOES,'_blank');if(!w)location.href=URL_QUESTOES;};
+const TABS=[['hoje','Hoje','compass'],['rota','Rota','map'],['assuntos','Assuntos','book-open'],['questoes','Questões','external-link'],['progresso','Progresso','chart-no-axes-column'],['oracao','Oração','heart']];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tic=(k,cls='')=>`<img class="tic ${cls}" src="img/ico/${k}.png" alt="" width="26" height="26">`;
@@ -676,7 +678,7 @@ function viewHoje(){
   const recs=all.filter(aRecuperar).sort((a,b)=>a.data<b.data?-1:1);
   const t=timer(),run=t.estado==='rodando',paused=t.estado==='pausado',pomo=t.modo==='pomodoro';
   const target=(t.fase==='descanso'?settings().pomDescanso:settings().pomEstudo)*60000;
-  const outro=run&&t.disp&&t.disp!==DEVICE, due=fila().length;
+  const outro=run&&t.disp&&t.disp!==DEVICE;
   const fer=C.plano?.meta?.feriados?.[addDays(dia,-offset())];
   const label=new Date(dia+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'short'})+(fer?' · ⚑ '+fer:'');
   const antes=semanaDe(dia)<1, prox=proximaParaAdiantar(dia,all);
@@ -702,14 +704,14 @@ function viewHoje(){
      ${run?`<button class="btn block" data-act="tpause">${ic('pause')}Pausar</button>`:''}
      ${paused?`<button class="btn pri block" data-act="tstart">${ic('play')}Continuar</button>`:''}
      ${run||paused?`<button class="btn danger" data-act="tstop">${ic('square')}Finalizar</button>`:''}</div>
-    <div class="chips3"><div class="stat"><b>${fmtHM(liquidoDia(hoje))}</b><span>líquido hoje</span></div><div class="stat"><b>${fmtHM(liquidoSemana(hoje))}</b><span>na semana · meta ${metaH} h</span></div><div class="stat"><b>${due}</b><span>cartões hoje</span></div></div>
+    <div class="chips3"><div class="stat"><b>${fmtHM(liquidoDia(hoje))}</b><span>líquido hoje</span></div><div class="stat"><b>${fmtHM(liquidoSemana(hoje))}</b><span>na semana · meta ${metaH} h</span></div></div>
    </section>
   ${late.length?`<div class="sec"><h2 style="color:var(--late)">Atrasadas (${late.length}) · ${hfmt(horas(late).total-horas(late).feito)}</h2><span class="secbtns"><button class="act" data-act="togatr">${ui.atrAberta?'Recolher':'Ver lista'}</button><button class="act" data-act="redist">Redistribuir</button></span></div>${ui.atrAberta?`<div class="list">${late.map(taskCard).join('')}</div>`:`<button class="card latesum" data-act="togatr">${[...new Set(late.map(s=>s.unidade||s.disc))].slice(0,8).map(esc).join(' · ')}${late.length>8?' …':''}</button>`}`:''}
   ${feitasDia.length?`<div class="sec"><h2>Concluídas (${feitasDia.length})</h2><span class="secbtns"><button class="act" data-act="togconc">${ui.concAberta?'Recolher':'Ver lista'}</button></span></div>${ui.concAberta?`<div class="list">${feitasDia.map(taskCard).join('')}</div>`:''}`:''}
   <div class="sec"><h2>Meta da semana ${semAtual}</h2><span class="secbtns">${recs.length?`<button class="act warnchip" data-act="recvlist" aria-label="${recs.length} para recuperar no fim de semana">${WARN(16)}</button>`:''}<button class="act" data-act="togsem">${ui.semanaAberta?'Recolher':'Ver tudo'}</button></span></div>
   ${semanaBarras(daSemana)}${ui.semanaAberta?`<div class="card" style="padding:0">${daSemana.length?semanaPorDia(daSemana):'<div class="empty-state">Sem meta nesta semana.</div>'}</div>`:''}
-  <div class="sec"><h2>Revisão espaçada</h2></div>
-  <button class="review" data-act="gotab" data-v="flash">${ic('layers')}<span style="flex:1"><b>${due} cartões para hoje</b><br><span style="font-size:12px;color:var(--muted)">Contam à parte do progresso das tarefas</span></span>${ic('chevron-right')}</button></div></div>`;
+  <div class="sec"><h2>Questões e flashcards</h2></div>
+  <button class="review" data-act="abreQ">${tic('questoes')}<span style="flex:1"><b>Abrir RUMO Questões</b><br><span style="font-size:12px;color:var(--muted)">Banco de questões e flashcards do que você já estudou</span></span>${ic('external-link')}</button></div></div>`;
 }
 
 /* ---------- ASSUNTOS ---------- */
@@ -1003,18 +1005,15 @@ function sheetDia(d){
 }
 function viewProgresso(){
   const all=sessoes(),bl=all.filter(s=>s.tipo==='bloco'),hb=horas(bl);
-  const rs=respostas().filter(r=>!r.simulado),acc=rs.length?Math.round(100*rs.filter(r=>r.certa).length/rs.length)+'%':'—',ret=retencao();
   const mes=ui.calMes||monthKey(todayISO()<inicioPlano()?inicioPlano():todayISO());
   const [y,m]=mes.split('-').map(Number),first=(new Date(y,m-1,1).getDay()+6)%7,days=new Date(y,m,0).getDate();
   const byDay={};sessoesEstudo().forEach(s=>byDay[s.dia]=(byDay[s.dia]||0)+s.ms);
-  const er=respostas().filter(r=>!r.certa),errU={};er.forEach(r=>{const q=allQ().find(x=>x.id===r.q);if(q)errU[q.unidade]=(errU[q.unidade]||0)+1;});
   const sem=Math.max(1,semanaHoje()),ws=all.filter(s=>s.semana===sem),hw=horas(ws);
   const real=sessoesEstudo().reduce((a,s)=>a+s.ms,0)/36e5;
   return header('Progresso','Execução, desempenho e retenção')+`
   <div class="kpis"><div class="card kpi hero"><b>${hb.total?Math.round(100*hb.feito/hb.total):0}%</b><span>Execução do plano</span><small>${hfmt(hb.feito)} de ${hfmt(hb.total)}</small></div>
-   <div class="card kpi hero"><b>${acc}</b><span>Acerto em questões</span><small>${rs.length} respostas</small></div>
-   <div class="card kpi hero"><b>${ret==null?'—':ret+'%'}</b><span>Retenção flashcards</span><small>30 dias</small></div></div>
-  <p style="font-size:12px;color:var(--muted);margin:8px 2px 0">Três medidas separadas: concluir uma sessão não é o mesmo que dominar o conteúdo.</p>
+   <button class="card kpi hero" data-act="abreQ" style="text-align:left;font:inherit;color:inherit;cursor:pointer"><b>${tic('questoes')}</b><span>Acerto e retenção</span><small>no RUMO Questões</small></button></div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 2px 0">Concluir uma sessão não é o mesmo que dominar o conteúdo: o desempenho em questões e flashcards fica no RUMO Questões.</p>
   ${faltaHTML(all)}
   <div class="sec"><h2>Semana ${sem}</h2></div>
   <div class="card" style="padding:14px;font-size:14px;line-height:1.6">Meta da semana: <b>${hfmt(hw.feito)}</b> de ${hfmt(hw.total)} · tempo líquido no cronômetro: <b>${fmtHM(liquidoSemana(todayISO()))}</b> (meta ${settings().horasSemana} h)
@@ -1022,8 +1021,6 @@ function viewProgresso(){
   <div class="sec"><h2>Por disciplina (plano, em horas)</h2></div>
   <div class="card" style="padding:10px 14px">${DISC_ORDER.filter(d=>bl.some(s=>s.disc===d)).map(d=>{const hh=horas(bl.filter(s=>s.disc===d)),p=Math.round(100*hh.feito/hh.total);
     return `<div class="dbar"><span class="mono" style="color:var(--${d}-t);font-weight:700">${d}</span><span class="prog"><i style="width:${p}%;background:var(--${d})"></i></span><span style="text-align:right">${hfmt(hh.feito)}/${hfmt(hh.total)}</span></div>`;}).join('')}</div>
-  <div class="sec"><h2>Erros por unidade</h2><button class="act" data-act="goerros">Caderno de erros</button></div>
-  <div class="card" style="padding:12px 14px;font-size:14px;line-height:1.7">${Object.keys(errU).length?Object.entries(errU).sort((a,b)=>b[1]-a[1]).map(([u,n])=>`<span class="mono">${u}</span>: ${n}`).join(' · '):'<span style="color:var(--muted)">Sem erros registrados.</span>'}</div>
   <div class="sec"><h2 style="text-transform:capitalize">${new Date(y,m-1,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}</h2><div class="daynav"><button data-act="mes" data-v="-1" aria-label="Mês anterior">${ic('chevron-left')}</button><button data-act="mes" data-v="1" aria-label="Próximo mês">${ic('chevron-right')}</button></div></div>
   <div class="card" style="padding:10px">${calPlano(mes)}</div>
   <p style="font-size:12px;color:var(--muted)">Tempo total registrado: ${real.toFixed(1).replace('.',',')} h.</p>`;
@@ -1056,14 +1053,14 @@ function sheetSess(id){
    ${aRecuperar(s)?`<div class="note" style="margin-top:12px;border-color:var(--warn-line);background:var(--warn-bg)">${QSVG} <b>Marcada para recuperar</b> (estudada em ${ddmm(recRec(s).dia)}). Não entra nos dias seguintes: fica na lista “Para recuperar” e aparece no sábado e no domingo.</div>`:''}
    <div class="btns" style="margin-top:8px">${aRecuperar(s)?`<button class="btn" data-act="recok" data-id="${esc(id)}" style="color:var(--warn);border-color:var(--warn-line)">${ic('check')} Recuperação feita</button>`:''}<button class="btn" data-act="recup" data-id="${esc(id)}">${QSVG} ${aRecuperar(s)?'Tirar da recuperação':'Fiz, mas preciso recuperar'}</button></div>
    <div class="btns" style="margin-top:12px">${st!=='concluido'?`<button class="btn go block" data-act="estudar" data-id="${esc(id)}">${ic('play')}Estudar agora</button>`:''}${s.puxada?`<button class="btn" data-act="devolver" data-id="${esc(id)}">${ic('undo-2')}Devolver ao dia sugerido</button>`:(st!=='concluido'&&s.data!==todayISO()?`<button class="btn" data-act="puxar" data-id="${esc(id)}">${ic('fast-forward')}Fazer hoje</button>`:'')}</div>
-   ${u&&u.material==='falta'?`<div class="note" style="margin-top:12px">✖ <b>Falta o material desta sessão.</b> ${esc(s.ref)}. Sem ele, use as questões e os cartões já cadastrados da unidade.</div>`:''}
+   ${u&&u.material==='falta'?`<div class="note" style="margin-top:12px">✖ <b>Falta o material desta sessão.</b> ${esc(s.ref)}. Sem ele, use as questões e os cartões da unidade no RUMO Questões.</div>`:''}
    ${s.tipo==='ingles'?`${s.liga?`<p style="font-size:13px;color:var(--muted);margin:10px 0 0">Ligado a <button class="linkbtn" data-act="open" data-id="${esc(s.liga)}">${esc(s.liga.replace('.',' sessão '))}</button> — a matéria do dia.</p>`:''}
    ${s.objetivo?`<h4>Objetivo da aula</h4><ul><li>${esc(s.objetivo)}</li></ul><h4>Roteiro (30 min)</h4><ul>${(s.roteiro||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:`<h4>O que fazer</h4><ul><li>${esc(s.ref)}</li></ul>`}
    <div class="btns" style="margin-top:8px"><button class="btn pri" data-act="copiarAula" data-id="${esc(id)}">${ic('copy')}Copiar pedido da aula para o Claude</button></div>
    ${s.e1&&(s.e1.en||s.e1.revisao)?`<h4>Termo do dia (${esc((s.unidade||'').replace('ING-','')||'E')})</h4>${engBloco(s)}${s.objetivo?`<ul><li>${esc(s.ref)}</li></ul>`:''}`:''}
    ${(s.vocab||[]).length?`<h4>Inglês de ${esc(discNome(s.ligaDisc))} (aparece no texto de hoje)</h4>${vocabHTML(s.vocab)}`:''}
    `:''}
-   ${s.tipo==='rev30'?`<h4>O que fazer</h4><ul><li>${esc(s.rev30||'')}</li></ul><div class="btns" style="margin-top:8px"><button class="btn" data-act="gotab" data-v="flash">${ic('layers')}Cartões para hoje</button></div>${revAb.length?`<div class="btns" style="margin-top:8px">${revAb.map(x=>`<button class="btn" data-act="open" data-id="${esc(x.id)}">${ic('file-text')}Abertura de ${esc(codigoSess(x))}</button>`).join('')}</div>`:(revCodes.length?'<p style="font-size:12.5px;color:var(--muted)">As perguntas de abertura aparecem aqui depois que você gerá-las nas sessões.</p>':'')}`:''}
+   ${s.tipo==='rev30'?`<h4>O que fazer</h4><ul><li>${esc(s.rev30||'')}</li></ul><div class="btns" style="margin-top:8px"><button class="btn" data-act="abreQ">${ic('external-link')}Flashcards no RUMO Questões</button></div>${revAb.length?`<div class="btns" style="margin-top:8px">${revAb.map(x=>`<button class="btn" data-act="open" data-id="${esc(x.id)}">${ic('file-text')}Abertura de ${esc(codigoSess(x))}</button>`).join('')}</div>`:(revCodes.length?'<p style="font-size:12.5px;color:var(--muted)">As perguntas de abertura aparecem aqui depois que você gerá-las nas sessões.</p>':'')}`:''}
    ${s.partes?`<h4>Partes</h4><div class="card" style="padding:0;overflow:hidden">${s.partes.map((p,i)=>{const f=parteFeita(s,p.k);return `<div class="prow ${f?'pdone':''}" style="${i?'':'border-top:0'}"><div class="ptxt"><b>${esc(p.t)}</b>${p.ref?`<span>${esc(p.ref)}</span>`:''}<span class="pmin">Parte ${i+1} · ${esc(p.nota||(p.min+' min'))}</span></div><button class="check" role="checkbox" aria-checked="${f}" data-act="tpart" data-id="${esc(id)}" data-p="${esc(p.k)}"><span>${f?ic('check'):''}</span></button></div>`;}).join('')}</div>`:''}
    ${isB?`<h4>Leitura desta sessão</h4><ul><li>${esc(s.ref)}</li></ul><h4>Foco</h4><ul><li>${esc(u.foco)}</li></ul>
    ${(s.vocab||[]).length?`<h4>Inglês desta matéria</h4>${vocabHTML(s.vocab)}`:''}
@@ -1173,7 +1170,7 @@ function render(soft){
   const sh=$('#sheet'); if(soft&&sh.classList.contains('open')&&document.activeElement&&sh.contains(document.activeElement)&&['TEXTAREA','INPUT'].includes(document.activeElement.tagName)){ $('#tabs').innerHTML=navHTML(); return; }
   const y=scroller().scrollTop; lembraBarcos();
   if(!C.plano) $('#main').innerHTML=header('RUMO','PSCPP 2027','',true)+`<div class="card empty-state">${ic('database')}<br>Carregando o conteúdo…</div>`;
-  else $('#main').innerHTML={hoje:viewHoje,assuntos:viewAssuntos,atividades:viewAtividades,flash:viewFlash,progresso:viewProgresso,oracao:viewOracao,rota:()=>''}[tab]();
+  else $('#main').innerHTML=({hoje:viewHoje,assuntos:viewAssuntos,progresso:viewProgresso,oracao:viewOracao,rota:()=>''}[tab]||viewHoje)();
   $('#tabs').innerHTML=navHTML();$('#railBtns').innerHTML=navHTML();icons();requestAnimationFrame(placeBoats);
   if(soft) scroller().scrollTop=y;
   ponteDepois(soft);
@@ -1185,6 +1182,7 @@ function reopenIfSess(id){ if($('#sheet').classList.contains('open')&&ui.onde===
 /* ---------- ações ---------- */
 document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-tab],[data-act]'); if(!t) return;
+  if(t.dataset.tab==='questoes'){ui.menu=false;abreQuestoes();render(true);return;}
   if(t.dataset.tab){tab=t.dataset.tab;ui.qOnly=null;ui.menu=false;toTop();render();return;}
   const a=t.dataset.act,v=t.dataset.v,id=t.dataset.id;
   switch(a){
@@ -1241,10 +1239,11 @@ document.addEventListener('click',async e=>{
    case 'export': {const blob=JSON.stringify({exportadoEm:new Date().toISOString(),usuario:U},null,1);
      if(!downloads){toast('Download indisponível nesta visualização');break;}
      try{await downloads.save({filename:`rumo-backup-${todayISO()}.json`,data:blob});toast('Backup salvo');}catch(err){if(err.code!=='declined')toast('Não foi possível salvar');}break;}
-   case 'gotab': closeSheet(); tab=v; toTop(); render(); break;
-   case 'goerros': tab='atividades'; ui.atv='erros'; toTop(); render(); break;
-   case 'goq': closeSheet();tab='atividades';ui.atv='questoes';ui.qSet=null;ui.qDisc=v;ui.qOnly=null;ui.qf={disc:v,origem:'todas',status:'todas'};ui.qIdx=0;ui.qSel=null;ui.qDone=false;toTop();render();break;
-   case 'gofc': closeSheet();tab='flash';ui.fcDeck=v;ui.fcFlip=false;toTop();render();break;
+   case 'abreQ': closeSheet(); abreQuestoes(); break;
+   case 'gotab': closeSheet(); if(v==='flash'||v==='atividades'){abreQuestoes();break;} tab=v; toTop(); render(); break;
+   case 'goerros': abreQuestoes(); break;
+   case 'goq': closeSheet(); abreQuestoes(); break;
+   case 'gofc': closeSheet(); abreQuestoes(); break;
    case 'mode': if(timer().estado==='parado')await usave('timer',{modo:v,fase:'estudo'});else toast('Finalize a sessão para trocar o modo');break;
    case 'tstart': await startTimer(); break;
    case 'tpause': await usave('timer',{acumuladoMs:elapsed(),estado:'pausado',inicioTrecho:null}); break;
@@ -1344,8 +1343,6 @@ async function init(){
   db=dbx;downloads=dl;sample=sm;uid=user?await user.id():null;canEdit=user?await user.canEdit():false;dbOk=!!(db&&uid);ready=true;
   if(!db){render();return;}
   db.collection('content').onSnapshot(s=>{s.docs.forEach(d=>{if(d.id==='plano')C.plano=d.data();if(d.id==='edital')C.edital=d.data();});migraFc();render(true);},err=>toast('Erro ao ler o conteúdo: '+err.code));
-  db.collection('content_q').onSnapshot(s=>{C.q={};s.docs.forEach(d=>C.q[d.id]=d.data().itens||[]);render(true);});
-  db.collection('content_fc').onSnapshot(s=>{C.fc={};s.docs.forEach(d=>C.fc[d.id]=d.data().cards||[]);render(true);});
   if(uid)db.collection(`data/users/${uid}`).onSnapshot(s=>{s.docs.forEach(d=>{U[d.id]=structuredClone(d.data());});uCarregado=true;migraFc();render(true);},err=>toast('Erro ao ler seus dados: '+err.code));
 }
 init();
